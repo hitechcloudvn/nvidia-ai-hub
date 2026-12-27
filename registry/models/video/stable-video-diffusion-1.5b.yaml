@@ -1,0 +1,43 @@
+schema_version: 1
+slug: stable-video-diffusion-1.5b
+name: Stable Video Diffusion 1.5B
+family: Stable-Video-Diffusion
+publisher: Stability AI
+category: video
+task: video-generation
+params_b: 1.5
+context_window: 2048
+license: stability-noncommercial
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: stabilityai/stable-video-diffusion-img2vid-xt
+hf_repo_gguf: ''
+ollama_tag: svd:1.5b
+capabilities:
+- video-generation
+- image-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'Stable Video Diffusion 1.5B — Video generation or video understanding
+  model. Family: Stable-Video-Diffusion, 1.5B parameters.'
+description_vi: 'Stable Video Diffusion 1.5B — Mô hình sinh video hoặc hiểu video.
+  Họ: Stable-Video-Diffusion, 1.5B tham số.'
+upstream: https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt

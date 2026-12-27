@@ -1,0 +1,51 @@
+schema_version: 1
+slug: minicpm-v-8b-2-6
+name: MiniCPM V 8B 2 6
+family: MiniCPM-V
+publisher: OpenBMB
+category: vision
+task: image-text-to-text
+params_b: 8.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: openbmb/MiniCPM-V-8B-2_6
+hf_repo_gguf: openbmb/MiniCPM-V-8B-2_6-GGUF
+ollama_tag: minicpm-v:8b
+capabilities:
+- chat
+- vision
+- video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'MiniCPM V 8B 2 6 — Vision-language model for image understanding, OCR
+  and visual Q&A. Family: MiniCPM-V, 8B parameters.'
+description_vi: 'MiniCPM V 8B 2 6 — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và
+  hỏi đáp hình ảnh. Họ: MiniCPM-V, 8B tham số.'
+upstream: https://huggingface.co/openbmb/MiniCPM-V-8B-2_6

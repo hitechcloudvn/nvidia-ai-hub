@@ -1,0 +1,52 @@
+schema_version: 1
+slug: internvl3-38b
+name: InternVL3 38B
+family: InternVL3
+publisher: OpenGVLab
+category: vision
+task: image-text-to-text
+params_b: 38.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: OpenGVLab/InternVL3-38B
+hf_repo_gguf: bartowski/InternVL3-38B-GGUF
+ollama_tag: internvl:38b
+capabilities:
+- chat
+- vision
+- video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 48
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'InternVL3 38B — Vision-language model for image understanding, OCR and
+  visual Q&A. Family: InternVL3, 38B parameters.'
+description_vi: 'InternVL3 38B — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và hỏi
+  đáp hình ảnh. Họ: InternVL3, 38B tham số.'
+upstream: https://huggingface.co/OpenGVLab/InternVL3-38B

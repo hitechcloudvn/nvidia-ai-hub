@@ -1,0 +1,50 @@
+schema_version: 1
+slug: deepseek-vl2-4.5b
+name: DeepSeek VL2 4.5B
+family: DeepSeek-VL2
+publisher: DeepSeek
+category: vision
+task: image-text-to-text
+params_b: 4.5
+context_window: 4096
+license: deepseek
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: deepseek-ai/DeepSeek-VL2-Tiny
+hf_repo_gguf: ''
+ollama_tag: deepseek-vl2:4.5b
+capabilities:
+- chat
+- vision
+- video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 7
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'DeepSeek VL2 4.5B — Vision-language model for image understanding, OCR
+  and visual Q&A. Family: DeepSeek-VL2, 4.5B parameters.'
+description_vi: 'DeepSeek VL2 4.5B — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và
+  hỏi đáp hình ảnh. Họ: DeepSeek-VL2, 4.5B tham số.'
+upstream: https://huggingface.co/deepseek-ai/DeepSeek-VL2-Tiny

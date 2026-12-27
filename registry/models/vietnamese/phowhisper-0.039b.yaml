@@ -1,0 +1,44 @@
+schema_version: 1
+slug: phowhisper-0.039b
+name: PhoWhisper 0.039B
+family: PhoWhisper
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: 0.039
+context_window: 448
+license: apache-2.0
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: vinai/PhoWhisper-tiny
+hf_repo_gguf: ''
+ollama_tag: phowhisper:0.039b
+capabilities:
+- asr
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'PhoWhisper 0.039B — Vietnamese language model tuned for local NLP workloads.
+  Family: PhoWhisper, 0.039B parameters.'
+description_vi: 'PhoWhisper 0.039B — Mô hình tiếng Việt tinh chỉnh cho các tác vụ
+  NLP bản địa. Họ: PhoWhisper, 0.039B tham số.'
+upstream: https://huggingface.co/vinai/PhoWhisper-tiny

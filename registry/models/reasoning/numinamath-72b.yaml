@@ -1,0 +1,49 @@
+schema_version: 1
+slug: numinamath-72b
+name: NuminaMath 72B
+family: NuminaMath
+publisher: Numina
+category: reasoning
+task: text-generation
+params_b: 72.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: AI-MO/NuminaMath-72B-TIR
+hf_repo_gguf: bartowski/NuminaMath-72B-TIR-GGUF
+ollama_tag: naminath:72b
+capabilities:
+- chat
+- math
+- reasoning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 88
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: 'NuminaMath 72B — Reasoning-tuned model with long chain-of-thought for
+  math, science and planning. Family: NuminaMath, 72B parameters.'
+description_vi: 'NuminaMath 72B — Mô hình tinh chỉnh suy luận chuỗi tư duy dài cho
+  toán, khoa học và lập kế hoạch. Họ: NuminaMath, 72B tham số.'
+upstream: https://huggingface.co/AI-MO/NuminaMath-72B-TIR

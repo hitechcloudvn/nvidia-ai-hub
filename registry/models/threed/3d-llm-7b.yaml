@@ -1,0 +1,48 @@
+schema_version: 1
+slug: 3d-llm-7b
+name: 3D LLM 7B
+family: 3D-LLM
+publisher: 3D-LLM
+category: threed
+task: 3d-generation
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: 3D-LLM/3DLLM-7B
+hf_repo_gguf: ''
+ollama_tag: 3d-llm:7b
+capabilities:
+- chat
+- 3d-generation
+- 3d-understanding
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- hunyuan3d-spark
+- wonder3d
+- comfyui-spark
+description: '3D LLM 7B — 3D asset generation model (mesh, point cloud, NeRF, Gaussian
+  splatting). Family: 3D-LLM, 7B parameters.'
+description_vi: '3D LLM 7B — Mô hình sinh tài nguyên 3D (mesh, point cloud, NeRF,
+  Gaussian splatting). Họ: 3D-LLM, 7B tham số.'
+upstream: https://huggingface.co/3D-LLM/3DLLM-7B

@@ -1,0 +1,43 @@
+schema_version: 1
+slug: t2v-turbo-1.5b
+name: T2V Turbo 1.5B
+family: T2V-Turbo
+publisher: T2V-Turbo
+category: video
+task: video-generation
+params_b: 1.5
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: T2V-Turbo/T2V-Turbo
+hf_repo_gguf: ''
+ollama_tag: t2v-turbo:1.5b
+capabilities:
+- video-generation
+- text-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'T2V Turbo 1.5B — Video generation or video understanding model. Family:
+  T2V-Turbo, 1.5B parameters.'
+description_vi: 'T2V Turbo 1.5B — Mô hình sinh video hoặc hiểu video. Họ: T2V-Turbo,
+  1.5B tham số.'
+upstream: https://huggingface.co/T2V-Turbo/T2V-Turbo

@@ -1,0 +1,49 @@
+schema_version: 1
+slug: xgen-mm-4b
+name: xGen MM 4B
+family: xGen-MM
+publisher: Salesforce
+category: multimodal
+task: multimodal
+params_b: 4.0
+context_window: 4096
+license: cc-by-nc-4.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Salesforce/xgen-mm-phi3-mini-instruct-r-v1.5
+hf_repo_gguf: ''
+ollama_tag: xgen-mm:4b
+capabilities:
+- chat
+- vision
+- video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 7
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'xGen MM 4B — Multimodal model handling text, image, audio or video together.
+  Family: xGen-MM, 4B parameters.'
+description_vi: 'xGen MM 4B — Mô hình đa phương thức xử lý text, ảnh, âm thanh hoặc
+  video. Họ: xGen-MM, 4B tham số.'
+upstream: https://huggingface.co/Salesforce/xgen-mm-phi3-mini-instruct-r-v1.5

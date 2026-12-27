@@ -1,0 +1,44 @@
+schema_version: 1
+slug: vit5-0.3b
+name: ViT5 0.3B
+family: ViT5
+publisher: VietAI
+category: vietnamese
+task: text-generation
+params_b: 0.3
+context_window: 512
+license: apache-2.0
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: VietAI/vit5-large
+hf_repo_gguf: ''
+ollama_tag: vit5:0.3b
+capabilities:
+- vi
+- text-generation
+- summarization
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'ViT5 0.3B — Vietnamese language model tuned for local NLP workloads.
+  Family: ViT5, 0.3B parameters.'
+description_vi: 'ViT5 0.3B — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP bản
+  địa. Họ: ViT5, 0.3B tham số.'
+upstream: https://huggingface.co/VietAI/vit5-large

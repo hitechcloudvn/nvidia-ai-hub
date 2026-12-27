@@ -1,0 +1,51 @@
+schema_version: 1
+slug: minicpm4-0.5b-instruct
+name: MiniCPM4 0.5B Instruct
+family: MiniCPM4
+publisher: OpenBMB
+category: llm
+task: text-generation
+params_b: 0.5
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: openbmb/MiniCPM4-0.5B-Instruct
+hf_repo_gguf: openbmb/MiniCPM4-0.5B-Instruct-GGUF
+ollama_tag: minicpm4:0.5b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'MiniCPM4 0.5B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: MiniCPM4, 0.5B parameters.'
+description_vi: 'MiniCPM4 0.5B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: MiniCPM4, 0.5B tham số.'
+upstream: https://huggingface.co/openbmb/MiniCPM4-0.5B-Instruct

@@ -1,0 +1,50 @@
+schema_version: 1
+slug: xlam-1b-fc
+name: xLAM 1B fc
+family: xLAM
+publisher: Salesforce
+category: agent
+task: text-generation
+params_b: 1.0
+context_window: 4096
+license: cc-by-nc-4.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Salesforce/xLAM-2-1B-fc
+hf_repo_gguf: bartowski/xLAM-2-1B-fc-GGUF
+ollama_tag: xlam:1b
+capabilities:
+- chat
+- tools
+- agent
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: 'xLAM 1B fc — Tool-calling / function-calling model tuned for agents
+  and automation. Family: xLAM, 1B parameters.'
+description_vi: 'xLAM 1B fc — Mô hình hỗ trợ gọi công cụ (function calling) cho agent
+  và tự động hóa. Họ: xLAM, 1B tham số.'
+upstream: https://huggingface.co/Salesforce/xLAM-2-1B-fc

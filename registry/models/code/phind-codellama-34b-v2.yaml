@@ -1,0 +1,49 @@
+schema_version: 1
+slug: phind-codellama-34b-v2
+name: Phind CodeLlama 34B v2
+family: Phind
+publisher: Phind
+category: code
+task: code-generation
+params_b: 34.0
+context_window: 16384
+license: llama2
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: phind/phind-codellama-34b-v2
+hf_repo_gguf: bartowski/phind-codellama-34b-v2-GGUF
+ollama_tag: phind-codellama:34b
+capabilities:
+- chat
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 43
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: Phind CodeLlama 34B v2 — Code-focused model for generation, completion,
+  refactoring and debugging. From Phind.
+description_vi: Phind CodeLlama 34B v2 — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Từ Phind.
+upstream: https://huggingface.co/phind/phind-codellama-34b-v2

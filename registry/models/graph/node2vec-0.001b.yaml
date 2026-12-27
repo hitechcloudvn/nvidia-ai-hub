@@ -1,0 +1,49 @@
+schema_version: 1
+slug: node2vec-0.001b
+name: Node2Vec 0.001B
+family: Node2Vec
+publisher: pyg
+category: graph
+task: graph-learning
+params_b: 0.001
+context_window: 512
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: pyg/node2vec-wiki
+hf_repo_gguf: ''
+ollama_tag: node2vec:0.001b
+capabilities:
+- graph
+- embedding
+- unsupervised
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'Node2Vec 0.001B — Graph neural network and knowledge-graph model for
+  structured data. Family: Node2Vec, 0.001B parameters.'
+description_vi: 'Node2Vec 0.001B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho
+  dữ liệu có cấu trúc. Họ: Node2Vec, 0.001B tham số.'
+upstream: https://huggingface.co/pyg/node2vec-wiki

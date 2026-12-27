@@ -1,0 +1,44 @@
+schema_version: 1
+slug: transe-0.001b
+name: TransE 0.001B
+family: TransE
+publisher: OpenKE
+category: graph
+task: graph-learning
+params_b: 0.001
+context_window: 512
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: OpenKE/TransE-FB15K237
+hf_repo_gguf: ''
+ollama_tag: transe:0.001b
+capabilities:
+- graph
+- knowledge-graph
+- link-prediction
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'TransE 0.001B — Graph neural network and knowledge-graph model for structured
+  data. Family: TransE, 0.001B parameters.'
+description_vi: 'TransE 0.001B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho
+  dữ liệu có cấu trúc. Họ: TransE, 0.001B tham số.'
+upstream: https://huggingface.co/OpenKE/TransE-FB15K237

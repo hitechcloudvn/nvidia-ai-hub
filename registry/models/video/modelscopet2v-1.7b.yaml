@@ -1,0 +1,43 @@
+schema_version: 1
+slug: modelscopet2v-1.7b
+name: ModelScopeT2V 1.7B
+family: ModelScopeT2V
+publisher: ModelScope
+category: video
+task: video-generation
+params_b: 1.7
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: damo-vilab/text-to-video-ms-1.7b
+hf_repo_gguf: ''
+ollama_tag: modelscope-t2v:1.7b
+capabilities:
+- video-generation
+- text-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'ModelScopeT2V 1.7B — Video generation or video understanding model.
+  Family: ModelScopeT2V, 1.7B parameters.'
+description_vi: 'ModelScopeT2V 1.7B — Mô hình sinh video hoặc hiểu video. Họ: ModelScopeT2V,
+  1.7B tham số.'
+upstream: https://huggingface.co/damo-vilab/text-to-video-ms-1.7b

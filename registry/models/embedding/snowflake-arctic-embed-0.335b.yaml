@@ -1,0 +1,50 @@
+schema_version: 1
+slug: snowflake-arctic-embed-0.335b
+name: Snowflake Arctic Embed 0.335B
+family: Snowflake-Arctic-Embed
+publisher: Snowflake
+category: embedding
+task: feature-extraction
+params_b: 0.335
+context_window: 512
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Snowflake/snowflake-arctic-embed-l
+hf_repo_gguf: ''
+ollama_tag: snowflake-arctic-embed:0.335b
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'Snowflake Arctic Embed 0.335B — Text embedding model for semantic search,
+  RAG and clustering. Family: Snowflake-Arctic-Embed, 0.335B parameters.'
+description_vi: 'Snowflake Arctic Embed 0.335B — Mô hình embedding cho tìm kiếm ngữ
+  nghĩa, RAG và phân cụm. Họ: Snowflake-Arctic-Embed, 0.335B tham số.'
+upstream: https://huggingface.co/Snowflake/snowflake-arctic-embed-l

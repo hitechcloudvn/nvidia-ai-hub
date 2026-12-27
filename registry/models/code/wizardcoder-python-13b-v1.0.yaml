@@ -1,0 +1,49 @@
+schema_version: 1
+slug: wizardcoder-python-13b-v1.0
+name: WizardCoder Python 13B V1.0
+family: WizardCoder-Python
+publisher: WizardLM
+category: code
+task: code-generation
+params_b: 13.0
+context_window: 16384
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: WizardLM/WizardCoder-Python-13B-V1.0
+hf_repo_gguf: bartowski/WizardCoder-Python-13B-V1.0-GGUF
+ollama_tag: wizardcoder:13b
+capabilities:
+- chat
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 18
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'WizardCoder Python 13B V1.0 — Code-focused model for generation, completion,
+  refactoring and debugging. Family: WizardCoder-Python, 13B parameters.'
+description_vi: 'WizardCoder Python 13B V1.0 — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Họ: WizardCoder-Python, 13B tham số.'
+upstream: https://huggingface.co/WizardLM/WizardCoder-Python-13B-V1.0

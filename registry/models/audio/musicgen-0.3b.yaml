@@ -1,0 +1,43 @@
+schema_version: 1
+slug: musicgen-0.3b
+name: MusicGen 0.3B
+family: MusicGen
+publisher: Meta
+category: audio
+task: audio-generation
+params_b: 0.3
+context_window: 1024
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: facebook/musicgen-small
+hf_repo_gguf: ''
+ollama_tag: musicgen:0.3b
+capabilities:
+- music-generation
+- text-to-audio
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'MusicGen 0.3B — Audio model for music generation, sound synthesis, speech
+  and audio understanding. Family: MusicGen, 0.3B parameters.'
+description_vi: 'MusicGen 0.3B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Họ: MusicGen, 0.3B tham số.'
+upstream: https://huggingface.co/facebook/musicgen-small

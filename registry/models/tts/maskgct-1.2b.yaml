@@ -1,0 +1,43 @@
+schema_version: 1
+slug: maskgct-1.2b
+name: MaskGCT 1.2B
+family: MaskGCT
+publisher: Amphion
+category: tts
+task: text-to-speech
+params_b: 1.2
+context_window: 2048
+license: cc-by-nc-sa
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: amphion/MaskGCT
+hf_repo_gguf: ''
+ollama_tag: maskgct:1.2b
+capabilities:
+- tts
+- voice-clone
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'MaskGCT 1.2B — Speech synthesis model for natural voice generation.
+  Family: MaskGCT, 1.2B parameters.'
+description_vi: 'MaskGCT 1.2B — Mô hình tổng hợp giọng nói tự nhiên. Họ: MaskGCT,
+  1.2B tham số.'
+upstream: https://huggingface.co/amphion/MaskGCT

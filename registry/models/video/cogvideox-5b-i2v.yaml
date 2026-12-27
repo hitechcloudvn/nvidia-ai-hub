@@ -1,0 +1,45 @@
+schema_version: 1
+slug: cogvideox-5b-i2v
+name: CogVideoX 5B Image-to-Video
+family: CogVideoX
+publisher: THUDM
+category: video
+task: video-generation
+params_b: 5.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: THUDM/CogVideoX-5b-I2V
+hf_repo_gguf: ''
+ollama_tag: cogvideox:5b-i2v
+capabilities:
+- video-generation
+- image-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 8
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: CogVideoX 5B Image-to-Video — Video generation or video understanding
+  model. From THUDM.
+description_vi: CogVideoX 5B Image-to-Video — Mô hình sinh video hoặc hiểu video.
+  Từ THUDM.
+upstream: https://huggingface.co/THUDM/CogVideoX-5b-I2V

@@ -1,0 +1,49 @@
+schema_version: 1
+slug: videberta-0.278b
+name: ViDeBERTa 0.278B
+family: ViDeBERTa
+publisher: Fsoft-AIC
+category: vietnamese
+task: text-generation
+params_b: 0.278
+context_window: 512
+license: apache-2.0
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Fsoft-AIC/ViDeBERTa-v3-base
+hf_repo_gguf: ''
+ollama_tag: videberta:0.278b
+capabilities:
+- vi
+- embedding
+- classification
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'ViDeBERTa 0.278B — Vietnamese language model tuned for local NLP workloads.
+  Family: ViDeBERTa, 0.278B parameters.'
+description_vi: 'ViDeBERTa 0.278B — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP
+  bản địa. Họ: ViDeBERTa, 0.278B tham số.'
+upstream: https://huggingface.co/Fsoft-AIC/ViDeBERTa-v3-base

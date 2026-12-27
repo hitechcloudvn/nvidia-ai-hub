@@ -1,0 +1,44 @@
+schema_version: 1
+slug: triposr-0.2b
+name: TripoSR 0.2B
+family: TripoSR
+publisher: VAST AI
+category: threed
+task: 3d-generation
+params_b: 0.2
+context_window: 1024
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: VAST-AI/TripoSR
+hf_repo_gguf: ''
+ollama_tag: triposr:0.2b
+capabilities:
+- 3d-generation
+- mesh
+- image-to-3d
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- hunyuan3d-spark
+- wonder3d
+- comfyui-spark
+description: 'TripoSR 0.2B — 3D asset generation model (mesh, point cloud, NeRF, Gaussian
+  splatting). Family: TripoSR, 0.2B parameters.'
+description_vi: 'TripoSR 0.2B — Mô hình sinh tài nguyên 3D (mesh, point cloud, NeRF,
+  Gaussian splatting). Họ: TripoSR, 0.2B tham số.'
+upstream: https://huggingface.co/VAST-AI/TripoSR

@@ -1,0 +1,49 @@
+schema_version: 1
+slug: esm2-650m
+name: ESM-2 650M (protein graph)
+family: ESM-2
+publisher: Meta
+category: graph
+task: feature-extraction
+params_b: 0.65
+context_window: 1024
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: facebook/esm2_t33_650M_UR50D
+hf_repo_gguf: ''
+ollama_tag: esm2:650m
+capabilities:
+- graph
+- embedding
+- science
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: ESM-2 650M (protein graph) — Graph neural network and knowledge-graph
+  model for structured data. From Meta.
+description_vi: ESM-2 650M (protein graph) — Mô hình mạng nơ-ron đồ thị và knowledge
+  graph cho dữ liệu có cấu trúc. Từ Meta.
+upstream: https://huggingface.co/facebook/esm2_t33_650M_UR50D

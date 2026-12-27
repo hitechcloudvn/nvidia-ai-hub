@@ -1,0 +1,43 @@
+schema_version: 1
+slug: lavie-2b
+name: LaVie 2B
+family: LaVie
+publisher: Vchitect
+category: video
+task: video-generation
+params_b: 2.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: vchitect/LaVie-2B
+hf_repo_gguf: ''
+ollama_tag: lavie:2b
+capabilities:
+- video-generation
+- text-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'LaVie 2B — Video generation or video understanding model. Family: LaVie,
+  2B parameters.'
+description_vi: 'LaVie 2B — Mô hình sinh video hoặc hiểu video. Họ: LaVie, 2B tham
+  số.'
+upstream: https://huggingface.co/vchitect/LaVie-2B

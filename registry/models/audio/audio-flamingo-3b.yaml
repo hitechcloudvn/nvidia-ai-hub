@@ -1,0 +1,48 @@
+schema_version: 1
+slug: audio-flamingo-3b
+name: Audio Flamingo 3B
+family: Audio-Flamingo
+publisher: NVIDIA
+category: audio
+task: audio-generation
+params_b: 3.0
+context_window: 4096
+license: nvidia-open
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nvidia/Audio-Flamingo
+hf_repo_gguf: ''
+ollama_tag: audio-flamingo:3b
+capabilities:
+- chat
+- audio
+- asr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-audio-transcriptions
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 6
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'Audio Flamingo 3B — Audio model for music generation, sound synthesis,
+  speech and audio understanding. Family: Audio-Flamingo, 3B parameters.'
+description_vi: 'Audio Flamingo 3B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Họ: Audio-Flamingo, 3B tham số.'
+upstream: https://huggingface.co/nvidia/Audio-Flamingo

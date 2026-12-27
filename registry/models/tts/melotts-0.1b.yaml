@@ -1,0 +1,46 @@
+schema_version: 1
+slug: melotts-0.1b
+name: MeloTTS 0.1B
+family: MeloTTS
+publisher: MyShell
+category: tts
+task: text-to-speech
+params_b: 0.1
+context_window: 2048
+license: mit
+languages:
+- en
+- zh
+- es
+- fr
+- ja
+- ko
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: myshell-ai/MeloTTS
+hf_repo_gguf: ''
+ollama_tag: melotts:0.1b
+capabilities:
+- tts
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'MeloTTS 0.1B — Speech synthesis model for natural voice generation.
+  Family: MeloTTS, 0.1B parameters.'
+description_vi: 'MeloTTS 0.1B — Mô hình tổng hợp giọng nói tự nhiên. Họ: MeloTTS,
+  0.1B tham số.'
+upstream: https://huggingface.co/myshell-ai/MeloTTS

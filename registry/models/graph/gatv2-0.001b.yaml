@@ -1,0 +1,43 @@
+schema_version: 1
+slug: gatv2-0.001b
+name: GATv2 0.001B
+family: GATv2
+publisher: pyg
+category: graph
+task: graph-learning
+params_b: 0.001
+context_window: 512
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: pyg/gatv2-cora
+hf_repo_gguf: ''
+ollama_tag: gatv2:0.001b
+capabilities:
+- graph
+- node-classification
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'GATv2 0.001B — Graph neural network and knowledge-graph model for structured
+  data. Family: GATv2, 0.001B parameters.'
+description_vi: 'GATv2 0.001B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho
+  dữ liệu có cấu trúc. Họ: GATv2, 0.001B tham số.'
+upstream: https://huggingface.co/pyg/gatv2-cora

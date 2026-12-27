@@ -1,0 +1,50 @@
+schema_version: 1
+slug: kimi-audio-7b
+name: Kimi Audio 7B
+family: Kimi-Audio
+publisher: Moonshot AI
+category: audio
+task: audio-generation
+params_b: 7.0
+context_window: 16384
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: moonshotai/Kimi-Audio-7B-Instruct
+hf_repo_gguf: ''
+ollama_tag: kimi-audio:7b
+capabilities:
+- chat
+- audio
+- asr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-audio-transcriptions
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'Kimi Audio 7B — Audio model for music generation, sound synthesis, speech
+  and audio understanding. Family: Kimi-Audio, 7B parameters.'
+description_vi: 'Kimi Audio 7B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Họ: Kimi-Audio, 7B tham số.'
+upstream: https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct

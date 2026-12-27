@@ -1,0 +1,52 @@
+schema_version: 1
+slug: dolphin-3-llama-3.1-8b
+name: Dolphin 3 Llama 3.1 8B
+family: Dolphin
+publisher: Eric Hartford
+category: llm
+task: text-generation
+params_b: 8.0
+context_window: 131072
+license: llama3.1
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: cognitivecomputations/dolphin-3.0-llama-3.1-8b
+hf_repo_gguf: bartowski/dolphin-3.0-llama-3.1-8b-GGUF
+ollama_tag: dolphin3:8b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: Dolphin 3 Llama 3.1 8B — General-purpose large language model for chat,
+  summarization and reasoning. From Eric Hartford.
+description_vi: Dolphin 3 Llama 3.1 8B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Từ Eric Hartford.
+upstream: https://huggingface.co/cognitivecomputations/dolphin-3.0-llama-3.1-8b

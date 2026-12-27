@@ -1,0 +1,44 @@
+schema_version: 1
+slug: openlrm-0.5b
+name: OpenLRM 0.5B
+family: OpenLRM
+publisher: 3DTopia
+category: threed
+task: 3d-generation
+params_b: 0.5
+context_window: 1024
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: 3DTopia/OpenLRM
+hf_repo_gguf: ''
+ollama_tag: openlrm:0.5b
+capabilities:
+- 3d-generation
+- nerf
+- image-to-3d
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- hunyuan3d-spark
+- wonder3d
+- comfyui-spark
+description: 'OpenLRM 0.5B — 3D asset generation model (mesh, point cloud, NeRF, Gaussian
+  splatting). Family: OpenLRM, 0.5B parameters.'
+description_vi: 'OpenLRM 0.5B — Mô hình sinh tài nguyên 3D (mesh, point cloud, NeRF,
+  Gaussian splatting). Họ: OpenLRM, 0.5B tham số.'
+upstream: https://huggingface.co/3DTopia/OpenLRM

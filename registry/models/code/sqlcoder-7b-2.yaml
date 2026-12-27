@@ -1,0 +1,48 @@
+schema_version: 1
+slug: sqlcoder-7b-2
+name: SQLCoder 7B 2
+family: SQLCoder
+publisher: Defog
+category: code
+task: code-generation
+params_b: 7.0
+context_window: 16384
+license: cc-by-sa-4.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: defog/sqlcoder-7b-2
+hf_repo_gguf: bartowski/sqlcoder-7b-2-GGUF
+ollama_tag: sqlcoder:7b
+capabilities:
+- code
+- sql
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: SQLCoder 7B 2 — Code-focused model for generation, completion, refactoring
+  and debugging. From Defog.
+description_vi: SQLCoder 7B 2 — Mô hình chuyên về sinh code, hoàn thiện, tái cấu trúc
+  và gỡ lỗi. Từ Defog.
+upstream: https://huggingface.co/defog/sqlcoder-7b-2

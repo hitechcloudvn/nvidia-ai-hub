@@ -1,0 +1,50 @@
+schema_version: 1
+slug: deepseek-coder-v2-236b-a21b-instruct
+name: DeepSeek Coder V2 236B-A21B Instruct
+family: DeepSeek-Coder-V2
+publisher: DeepSeek
+category: code
+task: code-generation
+params_b: null
+context_window: 131072
+license: deepseek
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: deepseek-ai/DeepSeek-Coder-V2-236B-A21B-Instruct
+hf_repo_gguf: bartowski/DeepSeek-Coder-V2-236B-A21B-Instruct-GGUF
+ollama_tag: deepseek-coder-v2:236b-a21b
+capabilities:
+- chat
+- code
+- tools
+- fill-in-middle
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'DeepSeek Coder V2 236B-A21B Instruct — Code-focused model for generation,
+  completion, refactoring and debugging. Family: DeepSeek-Coder-V2, 236B-A21B parameters.'
+description_vi: 'DeepSeek Coder V2 236B-A21B Instruct — Mô hình chuyên về sinh code,
+  hoàn thiện, tái cấu trúc và gỡ lỗi. Họ: DeepSeek-Coder-V2, 236B-A21B tham số.'
+upstream: https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-236B-A21B-Instruct

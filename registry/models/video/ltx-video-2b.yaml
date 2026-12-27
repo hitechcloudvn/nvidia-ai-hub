@@ -1,0 +1,44 @@
+schema_version: 1
+slug: ltx-video-2b
+name: LTX Video 2B
+family: LTX-Video
+publisher: Lightricks
+category: video
+task: video-generation
+params_b: 2.0
+context_window: 2048
+license: ltxv-open
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Lightricks/LTX-Video-2B
+hf_repo_gguf: ''
+ollama_tag: ltx-video:2b
+capabilities:
+- video-generation
+- text-to-video
+- image-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'LTX Video 2B — Video generation or video understanding model. Family:
+  LTX-Video, 2B parameters.'
+description_vi: 'LTX Video 2B — Mô hình sinh video hoặc hiểu video. Họ: LTX-Video,
+  2B tham số.'
+upstream: https://huggingface.co/Lightricks/LTX-Video-2B

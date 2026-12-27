@@ -1,0 +1,42 @@
+schema_version: 1
+slug: prompt-guard-0.086b
+name: Prompt Guard 0.086B
+family: Prompt-Guard
+publisher: Meta
+category: safety
+task: text-classification
+params_b: 0.086
+context_window: 512
+license: llama3
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: meta-llama/Prompt-Guard-86M
+hf_repo_gguf: ''
+ollama_tag: prompt-guard:0.086b
+capabilities:
+- moderation
+- prompt-injection
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: 'Prompt Guard 0.086B — Guardrail model for prompt safety, content moderation
+  and policy checks. Family: Prompt-Guard, 0.086B parameters.'
+description_vi: 'Prompt Guard 0.086B — Mô hình guardrail kiểm duyệt nội dung, an toàn
+  prompt và chính sách. Họ: Prompt-Guard, 0.086B tham số.'
+upstream: https://huggingface.co/meta-llama/Prompt-Guard-86M

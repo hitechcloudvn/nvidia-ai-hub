@@ -1,0 +1,50 @@
+schema_version: 1
+slug: llama-nemotron-253b-a12b-instruct
+name: Llama Nemotron 253B-A12B Instruct
+family: Llama-Nemotron
+publisher: NVIDIA
+category: reasoning
+task: text-generation
+params_b: null
+context_window: 131072
+license: nvidia-open
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: nvidia/Llama-3.1-Nemotron-Ultra-253B-Instruct
+hf_repo_gguf: bartowski/Llama-3.1-Nemotron-Ultra-253B-Instruct-GGUF
+ollama_tag: llama-nemotron:253b-a12b
+capabilities:
+- chat
+- reasoning
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: 'Llama Nemotron 253B-A12B Instruct — Reasoning-tuned model with long
+  chain-of-thought for math, science and planning. Family: Llama-Nemotron, 253B-A12B
+  parameters.'
+description_vi: 'Llama Nemotron 253B-A12B Instruct — Mô hình tinh chỉnh suy luận chuỗi
+  tư duy dài cho toán, khoa học và lập kế hoạch. Họ: Llama-Nemotron, 253B-A12B tham
+  số.'
+upstream: https://huggingface.co/nvidia/Llama-3.1-Nemotron-Ultra-253B-Instruct

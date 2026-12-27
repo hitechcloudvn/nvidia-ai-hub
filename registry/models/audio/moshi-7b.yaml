@@ -1,0 +1,52 @@
+schema_version: 1
+slug: moshi-7b
+name: Moshi 7B
+family: Moshi
+publisher: Kyutai
+category: audio
+task: audio-generation
+params_b: 7.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+- fr
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: kyutai/moshiko-pytorch-bf16
+hf_repo_gguf: ''
+ollama_tag: moshi:7b
+capabilities:
+- chat
+- audio
+- asr
+- tts
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-audio-transcriptions
+- openai-audio-speech
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'Moshi 7B — Audio model for music generation, sound synthesis, speech
+  and audio understanding. Family: Moshi, 7B parameters.'
+description_vi: 'Moshi 7B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh, giọng
+  nói và hiểu âm thanh. Họ: Moshi, 7B tham số.'
+upstream: https://huggingface.co/kyutai/moshiko-pytorch-bf16

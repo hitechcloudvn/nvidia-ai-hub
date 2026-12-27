@@ -1,0 +1,44 @@
+schema_version: 1
+slug: open-sora-11b
+name: Open Sora 11B
+family: Open-Sora
+publisher: HPC-AI Tech
+category: video
+task: video-generation
+params_b: 11.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: hpcaitech/Open-Sora-11B
+hf_repo_gguf: ''
+ollama_tag: open-sora:11b
+capabilities:
+- video-generation
+- text-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 15
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'Open Sora 11B — Video generation or video understanding model. Family:
+  Open-Sora, 11B parameters.'
+description_vi: 'Open Sora 11B — Mô hình sinh video hoặc hiểu video. Họ: Open-Sora,
+  11B tham số.'
+upstream: https://huggingface.co/hpcaitech/Open-Sora-11B

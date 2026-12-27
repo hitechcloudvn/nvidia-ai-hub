@@ -1,0 +1,51 @@
+schema_version: 1
+slug: bge-m3-0.57b
+name: BGE M3 0.57B
+family: BGE-M3
+publisher: BAAI
+category: embedding
+task: feature-extraction
+params_b: 0.57
+context_window: 8192
+license: mit
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: BAAI/bge-m3
+hf_repo_gguf: ''
+ollama_tag: bge-m3:0.57b
+capabilities:
+- embedding
+- retrieval
+- long-context
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'BGE M3 0.57B — Text embedding model for semantic search, RAG and clustering.
+  Family: BGE-M3, 0.57B parameters.'
+description_vi: 'BGE M3 0.57B — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG và phân
+  cụm. Họ: BGE-M3, 0.57B tham số.'
+upstream: https://huggingface.co/BAAI/bge-m3

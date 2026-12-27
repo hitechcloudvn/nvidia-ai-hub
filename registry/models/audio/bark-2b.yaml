@@ -1,0 +1,45 @@
+schema_version: 1
+slug: bark-2b
+name: Bark 2B
+family: Bark
+publisher: Suno
+category: audio
+task: audio-generation
+params_b: 2.0
+context_window: 2048
+license: mit
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: suno/bark-large
+hf_repo_gguf: ''
+ollama_tag: bark:2b
+capabilities:
+- tts
+- audio-generation
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'Bark 2B — Audio model for music generation, sound synthesis, speech
+  and audio understanding. Family: Bark, 2B parameters.'
+description_vi: 'Bark 2B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh, giọng
+  nói và hiểu âm thanh. Họ: Bark, 2B tham số.'
+upstream: https://huggingface.co/suno/bark-large

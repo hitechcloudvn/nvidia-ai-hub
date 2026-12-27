@@ -1,0 +1,45 @@
+schema_version: 1
+slug: hunyuan3d-v2
+name: Hunyuan3D v2
+family: Hunyuan3D
+publisher: Tencent
+category: threed
+task: 3d-generation
+params_b: 2.0
+context_window: 1024
+license: tencent-community
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: tencent/Hunyuan3D-2
+hf_repo_gguf: ''
+ollama_tag: hunyuan3d:2
+capabilities:
+- 3d-generation
+- mesh
+- image-to-3d
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- hunyuan3d-spark
+- wonder3d
+- comfyui-spark
+description: Hunyuan3D v2 — 3D asset generation model (mesh, point cloud, NeRF, Gaussian
+  splatting). From Tencent.
+description_vi: Hunyuan3D v2 — Mô hình sinh tài nguyên 3D (mesh, point cloud, NeRF,
+  Gaussian splatting). Từ Tencent.
+upstream: https://huggingface.co/tencent/Hunyuan3D-2

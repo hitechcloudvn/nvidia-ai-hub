@@ -1,0 +1,43 @@
+schema_version: 1
+slug: parakeet-1.5b
+name: Parakeet 1.5B
+family: Parakeet
+publisher: NVIDIA
+category: asr
+task: automatic-speech-recognition
+params_b: 1.5
+context_window: 448
+license: cc-by-4.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nvidia/parakeet-rnnt-1.5b
+hf_repo_gguf: ''
+ollama_tag: parakeet:1.5b
+capabilities:
+- asr
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Parakeet 1.5B — Speech-to-text model for transcription and voice pipelines.
+  Family: Parakeet, 1.5B parameters.'
+description_vi: 'Parakeet 1.5B — Mô hình chuyển giọng nói thành văn bản cho bản ghi
+  và pipeline giọng nói. Họ: Parakeet, 1.5B tham số.'
+upstream: https://huggingface.co/nvidia/parakeet-rnnt-1.5b

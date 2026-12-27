@@ -1,0 +1,47 @@
+schema_version: 1
+slug: codet5-6b
+name: CodeT5+ 6B
+family: CodeT5+
+publisher: Salesforce
+category: code
+task: code-generation
+params_b: 6.0
+context_window: 2048
+license: bsd-3
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Salesforce/codet5p-6b
+hf_repo_gguf: ''
+ollama_tag: ''
+capabilities:
+- code
+- completion
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 9
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'CodeT5+ 6B — Code-focused model for generation, completion, refactoring
+  and debugging. Family: CodeT5+, 6B parameters.'
+description_vi: 'CodeT5+ 6B — Mô hình chuyên về sinh code, hoàn thiện, tái cấu trúc
+  và gỡ lỗi. Họ: CodeT5+, 6B tham số.'
+upstream: https://huggingface.co/Salesforce/codet5p-6b

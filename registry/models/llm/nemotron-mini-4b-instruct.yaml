@@ -1,0 +1,51 @@
+schema_version: 1
+slug: nemotron-mini-4b-instruct
+name: Nemotron Mini 4B Instruct
+family: Nemotron-Mini
+publisher: NVIDIA
+category: llm
+task: text-generation
+params_b: 4.0
+context_window: 32768
+license: nvidia-open
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nvidia/Nemotron-Mini-4B-Instruct
+hf_repo_gguf: bartowski/Nemotron-Mini-4B-Instruct-GGUF
+ollama_tag: nemotron-mini:4b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 7
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Nemotron Mini 4B Instruct — General-purpose large language model for
+  chat, summarization and reasoning. Family: Nemotron-Mini, 4B parameters.'
+description_vi: 'Nemotron Mini 4B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội
+  thoại, tóm tắt và suy luận. Họ: Nemotron-Mini, 4B tham số.'
+upstream: https://huggingface.co/nvidia/Nemotron-Mini-4B-Instruct

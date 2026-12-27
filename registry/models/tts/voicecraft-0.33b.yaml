@@ -1,0 +1,42 @@
+schema_version: 1
+slug: voicecraft-0.33b
+name: VoiceCraft 0.33B
+family: VoiceCraft
+publisher: ByteDance
+category: tts
+task: text-to-speech
+params_b: 0.33
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: justinlovelace/VoiceCraft-330M
+hf_repo_gguf: ''
+ollama_tag: voicecraft:0.33b
+capabilities:
+- tts
+- voice-clone
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'VoiceCraft 0.33B — Speech synthesis model for natural voice generation.
+  Family: VoiceCraft, 0.33B parameters.'
+description_vi: 'VoiceCraft 0.33B — Mô hình tổng hợp giọng nói tự nhiên. Họ: VoiceCraft,
+  0.33B tham số.'
+upstream: https://huggingface.co/justinlovelace/VoiceCraft-330M

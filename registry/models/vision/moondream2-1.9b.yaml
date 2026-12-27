@@ -1,0 +1,48 @@
+schema_version: 1
+slug: moondream2-1.9b
+name: Moondream2 1.9B
+family: Moondream2
+publisher: Vikhyat
+category: vision
+task: image-text-to-text
+params_b: 1.9
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: vikhyatk/moondream2
+hf_repo_gguf: bartowski/moondream2-GGUF
+ollama_tag: moondream:1.9b
+capabilities:
+- chat
+- vision
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'Moondream2 1.9B — Vision-language model for image understanding, OCR
+  and visual Q&A. Family: Moondream2, 1.9B parameters.'
+description_vi: 'Moondream2 1.9B — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và
+  hỏi đáp hình ảnh. Họ: Moondream2, 1.9B tham số.'
+upstream: https://huggingface.co/vikhyatk/moondream2

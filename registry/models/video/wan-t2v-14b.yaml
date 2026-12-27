@@ -1,0 +1,45 @@
+schema_version: 1
+slug: wan-t2v-14b
+name: Wan T2V 14B
+family: Wan-T2V
+publisher: Alibaba
+category: video
+task: video-generation
+params_b: 14.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Wan-AI/Wan2.1-T2V-14B
+hf_repo_gguf: ''
+ollama_tag: wan2.1:14b
+capabilities:
+- video-generation
+- text-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 19
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'Wan T2V 14B — Video generation or video understanding model. Family:
+  Wan-T2V, 14B parameters.'
+description_vi: 'Wan T2V 14B — Mô hình sinh video hoặc hiểu video. Họ: Wan-T2V, 14B
+  tham số.'
+upstream: https://huggingface.co/Wan-AI/Wan2.1-T2V-14B

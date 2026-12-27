@@ -1,0 +1,47 @@
+schema_version: 1
+slug: santacoder-1.1b
+name: SantaCoder 1.1B
+family: SantaCoder
+publisher: BigCode
+category: code
+task: code-generation
+params_b: 1.1
+context_window: 2048
+license: bigcode-openrail
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: bigcode/santacoder
+hf_repo_gguf: bartowski/santacoder-GGUF
+ollama_tag: santacoder:1.1b
+capabilities:
+- code
+- fill-in-middle
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'SantaCoder 1.1B — Code-focused model for generation, completion, refactoring
+  and debugging. Family: SantaCoder, 1.1B parameters.'
+description_vi: 'SantaCoder 1.1B — Mô hình chuyên về sinh code, hoàn thiện, tái cấu
+  trúc và gỡ lỗi. Họ: SantaCoder, 1.1B tham số.'
+upstream: https://huggingface.co/bigcode/santacoder

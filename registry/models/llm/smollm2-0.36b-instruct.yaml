@@ -1,0 +1,49 @@
+schema_version: 1
+slug: smollm2-0.36b-instruct
+name: SmolLM2 0.36B Instruct
+family: SmolLM2
+publisher: HuggingFaceTB
+category: llm
+task: text-generation
+params_b: 0.36
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: HuggingFaceTB/SmolLM2-360M-Instruct
+hf_repo_gguf: HuggingFaceTB/SmolLM2-360M-Instruct-GGUF
+ollama_tag: smollm2:0.36b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'SmolLM2 0.36B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: SmolLM2, 0.36B parameters.'
+description_vi: 'SmolLM2 0.36B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: SmolLM2, 0.36B tham số.'
+upstream: https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct

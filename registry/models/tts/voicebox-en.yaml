@@ -1,0 +1,40 @@
+schema_version: 1
+slug: voicebox-en
+name: Voicebox EN
+family: Voicebox
+publisher: Meta
+category: tts
+task: text-to-speech
+params_b: 0.3
+context_window: 2048
+license: cc-by-nc
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: facebook/voicebox-en
+hf_repo_gguf: ''
+ollama_tag: voicebox:en
+capabilities:
+- tts
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: Voicebox EN — Speech synthesis model for natural voice generation. From
+  Meta.
+description_vi: Voicebox EN — Mô hình tổng hợp giọng nói tự nhiên. Từ Meta.
+upstream: https://huggingface.co/facebook/voicebox-en

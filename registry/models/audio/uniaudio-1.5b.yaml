@@ -1,0 +1,48 @@
+schema_version: 1
+slug: uniaudio-1.5b
+name: UniAudio 1.5B
+family: UniAudio
+publisher: FNLP
+category: audio
+task: audio-generation
+params_b: 1.5
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: fnlp/UniAudio-1.5B
+hf_repo_gguf: ''
+ollama_tag: uniaudio:1.5b
+capabilities:
+- tts
+- asr
+- audio-generation
+- voice-clone
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'UniAudio 1.5B — Audio model for music generation, sound synthesis, speech
+  and audio understanding. Family: UniAudio, 1.5B parameters.'
+description_vi: 'UniAudio 1.5B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Họ: UniAudio, 1.5B tham số.'
+upstream: https://huggingface.co/fnlp/UniAudio-1.5B

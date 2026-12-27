@@ -1,0 +1,43 @@
+schema_version: 1
+slug: openvoice-1b-v2
+name: OpenVoice 1B V2
+family: OpenVoice
+publisher: MyShell
+category: tts
+task: text-to-speech
+params_b: 1.0
+context_window: 2048
+license: mit
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: myshell-ai/OpenVoice-V2
+hf_repo_gguf: ''
+ollama_tag: openvoice:1b
+capabilities:
+- tts
+- voice-clone
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'OpenVoice 1B V2 — Speech synthesis model for natural voice generation.
+  Family: OpenVoice, 1B parameters.'
+description_vi: 'OpenVoice 1B V2 — Mô hình tổng hợp giọng nói tự nhiên. Họ: OpenVoice,
+  1B tham số.'
+upstream: https://huggingface.co/myshell-ai/OpenVoice-V2

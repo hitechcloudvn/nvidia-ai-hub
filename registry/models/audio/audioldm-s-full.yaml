@@ -1,0 +1,43 @@
+schema_version: 1
+slug: audioldm-s-full
+name: AudioLDM S Full
+family: AudioLDM
+publisher: Surrey
+category: audio
+task: audio-generation
+params_b: 0.39
+context_window: 1024
+license: cc-by-nc-sa
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: cvssp/audioldm-s-full-v2
+hf_repo_gguf: ''
+ollama_tag: audioldm-s:full
+capabilities:
+- audio-generation
+- text-to-audio
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: AudioLDM S Full — Audio model for music generation, sound synthesis,
+  speech and audio understanding. From Surrey.
+description_vi: AudioLDM S Full — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Từ Surrey.
+upstream: https://huggingface.co/cvssp/audioldm-s-full-v2

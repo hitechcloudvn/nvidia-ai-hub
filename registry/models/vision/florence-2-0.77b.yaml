@@ -1,0 +1,46 @@
+schema_version: 1
+slug: florence-2-0.77b
+name: Florence 2 0.77B
+family: Florence-2
+publisher: Microsoft
+category: vision
+task: image-text-to-text
+params_b: 0.77
+context_window: 4096
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: microsoft/Florence-2-large
+hf_repo_gguf: ''
+ollama_tag: florence2:0.77b
+capabilities:
+- vision
+- ocr
+- captioning
+- detection
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-vision
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'Florence 2 0.77B — Vision-language model for image understanding, OCR
+  and visual Q&A. Family: Florence-2, 0.77B parameters.'
+description_vi: 'Florence 2 0.77B — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và
+  hỏi đáp hình ảnh. Họ: Florence-2, 0.77B tham số.'
+upstream: https://huggingface.co/microsoft/Florence-2-large

@@ -1,0 +1,50 @@
+schema_version: 1
+slug: llm2vec-8b-mntp
+name: LLM2Vec 8B mntp
+family: LLM2Vec
+publisher: McGill NLP
+category: embedding
+task: feature-extraction
+params_b: 8.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp
+hf_repo_gguf: ''
+ollama_tag: llm2vec:8b
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 12
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'LLM2Vec 8B mntp — Text embedding model for semantic search, RAG and
+  clustering. Family: LLM2Vec, 8B parameters.'
+description_vi: 'LLM2Vec 8B mntp — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG và
+  phân cụm. Họ: LLM2Vec, 8B tham số.'
+upstream: https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp

@@ -1,0 +1,45 @@
+schema_version: 1
+slug: whisper-large-v3-1.5b
+name: Whisper large v3 1.5B
+family: Whisper-large-v3
+publisher: OpenAI
+category: asr
+task: automatic-speech-recognition
+params_b: 1.5
+context_window: 448
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: openai/whisper-large-v3
+hf_repo_gguf: ''
+ollama_tag: whisper:large-v3
+capabilities:
+- asr
+- translation
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Whisper large v3 1.5B — Speech-to-text model for transcription and voice
+  pipelines. Family: Whisper-large-v3, 1.5B parameters.'
+description_vi: 'Whisper large v3 1.5B — Mô hình chuyển giọng nói thành văn bản cho
+  bản ghi và pipeline giọng nói. Họ: Whisper-large-v3, 1.5B tham số.'
+upstream: https://huggingface.co/openai/whisper-large-v3

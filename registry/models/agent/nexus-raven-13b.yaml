@@ -1,0 +1,51 @@
+schema_version: 1
+slug: nexus-raven-13b
+name: Nexus Raven 13B
+family: Nexus-Raven
+publisher: Nexusflow
+category: agent
+task: text-generation
+params_b: 13.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Nexusflow/NexusRaven-V2-13B
+hf_repo_gguf: bartowski/NexusRaven-V2-13B-GGUF
+ollama_tag: nexusraven:13b
+capabilities:
+- chat
+- tools
+- agent
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 18
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: 'Nexus Raven 13B — Tool-calling / function-calling model tuned for agents
+  and automation. Family: Nexus-Raven, 13B parameters.'
+description_vi: 'Nexus Raven 13B — Mô hình hỗ trợ gọi công cụ (function calling) cho
+  agent và tự động hóa. Họ: Nexus-Raven, 13B tham số.'
+upstream: https://huggingface.co/Nexusflow/NexusRaven-V2-13B

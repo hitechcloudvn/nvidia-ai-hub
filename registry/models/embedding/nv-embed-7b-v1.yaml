@@ -1,0 +1,52 @@
+schema_version: 1
+slug: nv-embed-7b-v1
+name: NV Embed 7B v1
+family: NV-Embed
+publisher: NVIDIA
+category: embedding
+task: feature-extraction
+params_b: 7.0
+context_window: 32768
+license: nvidia-open
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nvidia/NV-Embed-v1
+hf_repo_gguf: ''
+ollama_tag: nv-embed:7b
+capabilities:
+- embedding
+- retrieval
+- long-context
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 10
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'NV Embed 7B v1 — Text embedding model for semantic search, RAG and clustering.
+  Family: NV-Embed, 7B parameters.'
+description_vi: 'NV Embed 7B v1 — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG và
+  phân cụm. Họ: NV-Embed, 7B tham số.'
+upstream: https://huggingface.co/nvidia/NV-Embed-v1

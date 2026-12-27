@@ -1,0 +1,44 @@
+schema_version: 1
+slug: mochi-10b-preview
+name: Mochi 10B preview
+family: Mochi
+publisher: Genmo
+category: video
+task: video-generation
+params_b: 10.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: genmo/mochi-1-preview
+hf_repo_gguf: ''
+ollama_tag: mochi:10b
+capabilities:
+- video-generation
+- text-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 14
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'Mochi 10B preview — Video generation or video understanding model. Family:
+  Mochi, 10B parameters.'
+description_vi: 'Mochi 10B preview — Mô hình sinh video hoặc hiểu video. Họ: Mochi,
+  10B tham số.'
+upstream: https://huggingface.co/genmo/mochi-1-preview

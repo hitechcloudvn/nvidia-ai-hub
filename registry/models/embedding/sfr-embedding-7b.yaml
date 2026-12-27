@@ -1,0 +1,52 @@
+schema_version: 1
+slug: sfr-embedding-7b
+name: SFR Embedding 7B
+family: SFR-Embedding
+publisher: Salesforce
+category: embedding
+task: feature-extraction
+params_b: 7.0
+context_window: 32768
+license: cc-by-nc-4.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Salesforce/SFR-Embedding-Qwen
+hf_repo_gguf: ''
+ollama_tag: sfr-embedding:7b
+capabilities:
+- embedding
+- retrieval
+- rag
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 10
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'SFR Embedding 7B — Text embedding model for semantic search, RAG and
+  clustering. Family: SFR-Embedding, 7B parameters.'
+description_vi: 'SFR Embedding 7B — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG
+  và phân cụm. Họ: SFR-Embedding, 7B tham số.'
+upstream: https://huggingface.co/Salesforce/SFR-Embedding-Qwen

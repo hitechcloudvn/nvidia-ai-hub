@@ -1,0 +1,44 @@
+schema_version: 1
+slug: nemo-guardrail-llama-3-8b
+name: NeMo Guardrails Llama 3 8B
+family: NeMo-Guardrails
+publisher: NVIDIA
+category: safety
+task: text-classification
+params_b: 8.0
+context_window: 8192
+license: llama3
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nvidia/nemoguardrails-llama3-8b
+hf_repo_gguf: ''
+ollama_tag: nemo-guardrails:8b
+capabilities:
+- moderation
+- safety-classifier
+- rag-guard
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: NeMo Guardrails Llama 3 8B — Guardrail model for prompt safety, content
+  moderation and policy checks. From NVIDIA.
+description_vi: NeMo Guardrails Llama 3 8B — Mô hình guardrail kiểm duyệt nội dung,
+  an toàn prompt và chính sách. Từ NVIDIA.
+upstream: https://huggingface.co/nvidia/nemoguardrails-llama3-8b

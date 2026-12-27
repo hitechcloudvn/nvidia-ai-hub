@@ -1,0 +1,49 @@
+schema_version: 1
+slug: wizardmath-70b-v1.0
+name: WizardMath 70B v1.0
+family: WizardMath
+publisher: WizardLM
+category: reasoning
+task: text-generation
+params_b: 70.0
+context_window: 4096
+license: llama2
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: WizardLM/WizardMath-70B-V1.0
+hf_repo_gguf: bartowski/WizardMath-70B-V1.0-GGUF
+ollama_tag: wizardmath:70b
+capabilities:
+- chat
+- math
+- reasoning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 86
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: WizardMath 70B v1.0 — Reasoning-tuned model with long chain-of-thought
+  for math, science and planning. From WizardLM.
+description_vi: WizardMath 70B v1.0 — Mô hình tinh chỉnh suy luận chuỗi tư duy dài
+  cho toán, khoa học và lập kế hoạch. Từ WizardLM.
+upstream: https://huggingface.co/WizardLM/WizardMath-70B-V1.0

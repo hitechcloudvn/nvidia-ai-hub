@@ -1,0 +1,50 @@
+schema_version: 1
+slug: chameleon-7b
+name: Chameleon 7B
+family: Chameleon
+publisher: Meta
+category: multimodal
+task: multimodal
+params_b: 7.0
+context_window: 4096
+license: llama3
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: facebook/chameleon-7B
+hf_repo_gguf: bartowski/chameleon-7B-GGUF
+ollama_tag: chameleon:7b
+capabilities:
+- chat
+- vision
+- image-generation
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Chameleon 7B — Multimodal model handling text, image, audio or video
+  together. Family: Chameleon, 7B parameters.'
+description_vi: 'Chameleon 7B — Mô hình đa phương thức xử lý text, ảnh, âm thanh hoặc
+  video. Họ: Chameleon, 7B tham số.'
+upstream: https://huggingface.co/facebook/chameleon-7B

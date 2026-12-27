@@ -1,0 +1,44 @@
+schema_version: 1
+slug: lightgcn-0.002b
+name: LightGCN 0.002B
+family: LightGCN
+publisher: kuangcong
+category: graph
+task: graph-learning
+params_b: 0.002
+context_window: 512
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: kuangcong/lightgcn-gowalla
+hf_repo_gguf: ''
+ollama_tag: lightgcn:0.002b
+capabilities:
+- graph
+- recommendation
+- link-prediction
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'LightGCN 0.002B — Graph neural network and knowledge-graph model for
+  structured data. Family: LightGCN, 0.002B parameters.'
+description_vi: 'LightGCN 0.002B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho
+  dữ liệu có cấu trúc. Họ: LightGCN, 0.002B tham số.'
+upstream: https://huggingface.co/kuangcong/lightgcn-gowalla

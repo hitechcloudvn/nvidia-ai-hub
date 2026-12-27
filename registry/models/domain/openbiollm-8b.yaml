@@ -1,0 +1,48 @@
+schema_version: 1
+slug: openbiollm-8b
+name: OpenBioLLM 8B
+family: OpenBioLLM
+publisher: Saama
+category: domain
+task: text-generation
+params_b: 8.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: aaditya/OpenBioLLM-8B
+hf_repo_gguf: bartowski/OpenBioLLM-8B-GGUF
+ollama_tag: openbiollm:8b
+capabilities:
+- chat
+- medical
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'OpenBioLLM 8B — Domain-specialized model (medical, finance, legal, science).
+  Family: OpenBioLLM, 8B parameters.'
+description_vi: 'OpenBioLLM 8B — Mô hình chuyên ngành (y tế, tài chính, pháp lý, khoa
+  học). Họ: OpenBioLLM, 8B tham số.'
+upstream: https://huggingface.co/aaditya/OpenBioLLM-8B

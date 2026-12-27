@@ -1,0 +1,46 @@
+schema_version: 1
+slug: whisper-small-vi-community
+name: Whisper Small Vietnamese (community)
+family: Whisper
+publisher: Community
+category: vietnamese
+task: automatic-speech-recognition
+params_b: 244.0
+context_window: 448
+license: apache-2.0
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: openai/whisper-small
+hf_repo_gguf: ''
+ollama_tag: whisper:small-vi-community
+capabilities:
+- asr
+- vi
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 295
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: Whisper Small Vietnamese (community) — Vietnamese language model tuned
+  for local NLP workloads. From Community.
+description_vi: Whisper Small Vietnamese (community) — Mô hình tiếng Việt tinh chỉnh
+  cho các tác vụ NLP bản địa. Từ Community.
+upstream: https://huggingface.co/openai/whisper-small

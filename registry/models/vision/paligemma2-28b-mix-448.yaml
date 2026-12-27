@@ -1,0 +1,47 @@
+schema_version: 1
+slug: paligemma2-28b-mix-448
+name: PaliGemma2 28B mix 448
+family: PaliGemma2
+publisher: Google
+category: vision
+task: image-text-to-text
+params_b: 28.0
+context_window: 8192
+license: gemma
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: google/pali-gemma2-28b-mix-448
+hf_repo_gguf: bartowski/pali-gemma2-28b-mix-448-GGUF
+ollama_tag: paligemma2:28b
+capabilities:
+- vision
+- ocr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-vision
+api_compat:
+- ollama
+min_gpu_ram_gb: 36
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'PaliGemma2 28B mix 448 — Vision-language model for image understanding,
+  OCR and visual Q&A. Family: PaliGemma2, 28B parameters.'
+description_vi: 'PaliGemma2 28B mix 448 — Mô hình thị giác-ngôn ngữ cho hiểu ảnh,
+  OCR và hỏi đáp hình ảnh. Họ: PaliGemma2, 28B tham số.'
+upstream: https://huggingface.co/google/pali-gemma2-28b-mix-448

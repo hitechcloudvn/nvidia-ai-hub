@@ -1,0 +1,50 @@
+schema_version: 1
+slug: nexus-raven-2b
+name: Nexus Raven 2B
+family: Nexus-Raven
+publisher: Nexusflow
+category: agent
+task: text-generation
+params_b: 2.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Nexusflow/NexusRaven-V2-2B
+hf_repo_gguf: bartowski/NexusRaven-V2-2B-GGUF
+ollama_tag: nexusraven:2b
+capabilities:
+- chat
+- tools
+- agent
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: 'Nexus Raven 2B — Tool-calling / function-calling model tuned for agents
+  and automation. Family: Nexus-Raven, 2B parameters.'
+description_vi: 'Nexus Raven 2B — Mô hình hỗ trợ gọi công cụ (function calling) cho
+  agent và tự động hóa. Họ: Nexus-Raven, 2B tham số.'
+upstream: https://huggingface.co/Nexusflow/NexusRaven-V2-2B

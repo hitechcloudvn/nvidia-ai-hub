@@ -1,0 +1,48 @@
+schema_version: 1
+slug: medalpaca-13b
+name: MedAlpaca 13B
+family: MedAlpaca
+publisher: MedAlpaca
+category: domain
+task: text-generation
+params_b: 13.0
+context_window: 4096
+license: cc-by-nc-4.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: medalpaca/medalpaca-13b
+hf_repo_gguf: bartowski/medalpaca-13b-GGUF
+ollama_tag: medalpaca:13b
+capabilities:
+- chat
+- medical
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 18
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: MedAlpaca 13B — Domain-specialized model (medical, finance, legal, science).
+  From MedAlpaca.
+description_vi: MedAlpaca 13B — Mô hình chuyên ngành (y tế, tài chính, pháp lý, khoa
+  học). Từ MedAlpaca.
+upstream: https://huggingface.co/medalpaca/medalpaca-13b

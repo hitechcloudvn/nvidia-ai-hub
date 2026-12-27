@@ -1,0 +1,43 @@
+schema_version: 1
+slug: pinsage-0.003b
+name: PinSage 0.003B
+family: PinSage
+publisher: pinterest
+category: graph
+task: graph-learning
+params_b: 0.003
+context_window: 512
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: pinterest/pinsage-pinterest
+hf_repo_gguf: ''
+ollama_tag: pinsage:0.003b
+capabilities:
+- graph
+- recommendation
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'PinSage 0.003B — Graph neural network and knowledge-graph model for
+  structured data. Family: PinSage, 0.003B parameters.'
+description_vi: 'PinSage 0.003B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho
+  dữ liệu có cấu trúc. Họ: PinSage, 0.003B tham số.'
+upstream: https://huggingface.co/pinterest/pinsage-pinterest

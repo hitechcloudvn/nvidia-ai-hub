@@ -1,0 +1,49 @@
+schema_version: 1
+slug: saullm-54b-instruct
+name: SaulLM 54B Instruct
+family: SaulLM
+publisher: Equall
+category: domain
+task: text-generation
+params_b: 54.0
+context_window: 16384
+license: apache-2.0
+languages:
+- en
+- fr
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: Equall/SaulLM-54B-Instruct
+hf_repo_gguf: bartowski/SaulLM-54B-Instruct-GGUF
+ollama_tag: saullm:54b
+capabilities:
+- chat
+- legal
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 67
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'SaulLM 54B Instruct — Domain-specialized model (medical, finance, legal,
+  science). Family: SaulLM, 54B parameters.'
+description_vi: 'SaulLM 54B Instruct — Mô hình chuyên ngành (y tế, tài chính, pháp
+  lý, khoa học). Họ: SaulLM, 54B tham số.'
+upstream: https://huggingface.co/Equall/SaulLM-54B-Instruct

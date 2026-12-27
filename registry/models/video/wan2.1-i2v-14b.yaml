@@ -1,0 +1,45 @@
+schema_version: 1
+slug: wan2.1-i2v-14b
+name: Wan 2.1 Image-to-Video 14B
+family: Wan-T2V
+publisher: Alibaba
+category: video
+task: video-generation
+params_b: 14.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Wan-AI/Wan2.1-I2V-14B-720P
+hf_repo_gguf: ''
+ollama_tag: wan2.1:14b-i2v
+capabilities:
+- video-generation
+- image-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 19
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: Wan 2.1 Image-to-Video 14B — Video generation or video understanding
+  model. From Alibaba.
+description_vi: Wan 2.1 Image-to-Video 14B — Mô hình sinh video hoặc hiểu video. Từ
+  Alibaba.
+upstream: https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P

@@ -1,0 +1,51 @@
+schema_version: 1
+slug: jina-embeddings-v3-0.57b
+name: Jina Embeddings v3 0.57B
+family: Jina-Embeddings-v3
+publisher: Jina AI
+category: embedding
+task: feature-extraction
+params_b: 0.57
+context_window: 8192
+license: cc-by-nc-4.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: jinaai/jina-embeddings-v3
+hf_repo_gguf: ''
+ollama_tag: jina-embeddings-v3:0.57b
+capabilities:
+- embedding
+- retrieval
+- long-context
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'Jina Embeddings v3 0.57B — Text embedding model for semantic search,
+  RAG and clustering. Family: Jina-Embeddings-v3, 0.57B parameters.'
+description_vi: 'Jina Embeddings v3 0.57B — Mô hình embedding cho tìm kiếm ngữ nghĩa,
+  RAG và phân cụm. Họ: Jina-Embeddings-v3, 0.57B tham số.'
+upstream: https://huggingface.co/jinaai/jina-embeddings-v3

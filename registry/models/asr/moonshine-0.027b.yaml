@@ -1,0 +1,42 @@
+schema_version: 1
+slug: moonshine-0.027b
+name: Moonshine 0.027B
+family: Moonshine
+publisher: Useful Sensors
+category: asr
+task: automatic-speech-recognition
+params_b: 0.027
+context_window: 448
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: usefulsensors/moonshine-tiny
+hf_repo_gguf: ''
+ollama_tag: moonshine:0.027b
+capabilities:
+- asr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Moonshine 0.027B — Speech-to-text model for transcription and voice
+  pipelines. Family: Moonshine, 0.027B parameters.'
+description_vi: 'Moonshine 0.027B — Mô hình chuyển giọng nói thành văn bản cho bản
+  ghi và pipeline giọng nói. Họ: Moonshine, 0.027B tham số.'
+upstream: https://huggingface.co/usefulsensors/moonshine-tiny

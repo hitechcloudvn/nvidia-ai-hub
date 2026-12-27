@@ -1,0 +1,50 @@
+schema_version: 1
+slug: chameleon-52b
+name: Chameleon 52B
+family: Chameleon
+publisher: Meta
+category: multimodal
+task: multimodal
+params_b: 52.0
+context_window: 4096
+license: llama3
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: facebook/chameleon-52B
+hf_repo_gguf: bartowski/chameleon-52B-GGUF
+ollama_tag: chameleon:52b
+capabilities:
+- chat
+- vision
+- image-generation
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 64
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Chameleon 52B — Multimodal model handling text, image, audio or video
+  together. Family: Chameleon, 52B parameters.'
+description_vi: 'Chameleon 52B — Mô hình đa phương thức xử lý text, ảnh, âm thanh
+  hoặc video. Họ: Chameleon, 52B tham số.'
+upstream: https://huggingface.co/facebook/chameleon-52B

@@ -1,0 +1,49 @@
+schema_version: 1
+slug: llava-1.6-mistral-7b
+name: LLaVA 1.6 Mistral 7B
+family: LLaVA-1.6
+publisher: Haotian Liu
+category: vision
+task: image-text-to-text
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: llava-hf/llava-v1.6-mistral-7b-hf
+hf_repo_gguf: bartowski/llava-v1.6-mistral-7b-hf-GGUF
+ollama_tag: llava:7b-v1.6
+capabilities:
+- chat
+- vision
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: LLaVA 1.6 Mistral 7B — Vision-language model for image understanding,
+  OCR and visual Q&A. From Haotian Liu.
+description_vi: LLaVA 1.6 Mistral 7B — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR
+  và hỏi đáp hình ảnh. Từ Haotian Liu.
+upstream: https://huggingface.co/llava-hf/llava-v1.6-mistral-7b-hf

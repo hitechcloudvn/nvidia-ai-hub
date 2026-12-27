@@ -1,0 +1,49 @@
+schema_version: 1
+slug: sky-t1-4b
+name: Sky T1 4B
+family: Sky-T1
+publisher: NovaSky
+category: reasoning
+task: text-generation
+params_b: 4.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: NovaSky-AI/Sky-T1-4B-Preview
+hf_repo_gguf: bartowski/Sky-T1-4B-Preview-GGUF
+ollama_tag: sky-t1:4b
+capabilities:
+- chat
+- reasoning
+- math
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 7
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: 'Sky T1 4B — Reasoning-tuned model with long chain-of-thought for math,
+  science and planning. Family: Sky-T1, 4B parameters.'
+description_vi: 'Sky T1 4B — Mô hình tinh chỉnh suy luận chuỗi tư duy dài cho toán,
+  khoa học và lập kế hoạch. Họ: Sky-T1, 4B tham số.'
+upstream: https://huggingface.co/NovaSky-AI/Sky-T1-4B-Preview

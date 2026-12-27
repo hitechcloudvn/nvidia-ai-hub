@@ -1,0 +1,44 @@
+schema_version: 1
+slug: graphgps-0.005b
+name: GraphGPS 0.005B
+family: GraphGPS
+publisher: graphium
+category: graph
+task: graph-learning
+params_b: 0.005
+context_window: 512
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: graphium/graphgps-zinc
+hf_repo_gguf: ''
+ollama_tag: graphgps:0.005b
+capabilities:
+- graph
+- molecular-property
+- graph-classification
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'GraphGPS 0.005B — Graph neural network and knowledge-graph model for
+  structured data. Family: GraphGPS, 0.005B parameters.'
+description_vi: 'GraphGPS 0.005B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho
+  dữ liệu có cấu trúc. Họ: GraphGPS, 0.005B tham số.'
+upstream: https://huggingface.co/graphium/graphgps-zinc

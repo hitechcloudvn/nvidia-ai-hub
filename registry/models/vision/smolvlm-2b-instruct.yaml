@@ -1,0 +1,49 @@
+schema_version: 1
+slug: smolvlm-2b-instruct
+name: SmolVLM 2B Instruct
+family: SmolVLM
+publisher: HuggingFaceTB
+category: vision
+task: image-text-to-text
+params_b: 2.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: HuggingFaceTB/SmolVLM-2.2B-Instruct
+hf_repo_gguf: HuggingFaceTB/SmolVLM-2.2B-Instruct-GGUF
+ollama_tag: smolvlm:2b
+capabilities:
+- chat
+- vision
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'SmolVLM 2B Instruct — Vision-language model for image understanding,
+  OCR and visual Q&A. Family: SmolVLM, 2B parameters.'
+description_vi: 'SmolVLM 2B Instruct — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR
+  và hỏi đáp hình ảnh. Họ: SmolVLM, 2B tham số.'
+upstream: https://huggingface.co/HuggingFaceTB/SmolVLM-2.2B-Instruct

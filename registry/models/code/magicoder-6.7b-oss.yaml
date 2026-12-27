@@ -1,0 +1,48 @@
+schema_version: 1
+slug: magicoder-6.7b-oss
+name: Magicoder 6.7B OSS
+family: Magicoder
+publisher: UIUC
+category: code
+task: code-generation
+params_b: 6.7
+context_window: 16384
+license: apache-2.0
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: ise-uiuc/Magicoder-6.7B-S-OSS
+hf_repo_gguf: bartowski/Magicoder-6.7B-S-OSS-GGUF
+ollama_tag: magicoder:6.7b
+capabilities:
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'Magicoder 6.7B OSS — Code-focused model for generation, completion,
+  refactoring and debugging. Family: Magicoder, 6.7B parameters.'
+description_vi: 'Magicoder 6.7B OSS — Mô hình chuyên về sinh code, hoàn thiện, tái
+  cấu trúc và gỡ lỗi. Họ: Magicoder, 6.7B tham số.'
+upstream: https://huggingface.co/ise-uiuc/Magicoder-6.7B-S-OSS

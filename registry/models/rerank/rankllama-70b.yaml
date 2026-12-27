@@ -1,0 +1,48 @@
+schema_version: 1
+slug: rankllama-70b
+name: RankLLaMA 70B
+family: RankLLaMA
+publisher: Renyi
+category: rerank
+task: text-ranking
+params_b: 70.0
+context_window: 4096
+license: llama2
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: meta-llama/Llama-2-70B-chat-hf
+hf_repo_gguf: ''
+ollama_tag: rankllama:70b
+capabilities:
+- rerank
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-rerank
+- tei-rerank
+api_compat:
+- ollama
+- tei
+- infinity
+min_gpu_ram_gb: 86
+recommended_recipes:
+- infinity-embeddings-runtime
+- haystack-studio
+- llamaindex-starter
+description: 'RankLLaMA 70B — Reranking model to improve retrieval precision in RAG
+  pipelines. Family: RankLLaMA, 70B parameters.'
+description_vi: 'RankLLaMA 70B — Mô hình rerank tăng độ chính xác truy vấn trong pipeline
+  RAG. Họ: RankLLaMA, 70B tham số.'
+upstream: https://huggingface.co/meta-llama/Llama-2-70B-chat-hf

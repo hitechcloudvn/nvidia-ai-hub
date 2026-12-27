@@ -1,0 +1,43 @@
+schema_version: 1
+slug: stable-audio-1.2b
+name: Stable Audio 1.2B
+family: Stable-Audio
+publisher: Stability AI
+category: audio
+task: audio-generation
+params_b: 1.2
+context_window: 2048
+license: stability-noncommercial
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: stabilityai/stable-audio-open-1.0
+hf_repo_gguf: ''
+ollama_tag: stable-audio:1.2b
+capabilities:
+- music-generation
+- audio-generation
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'Stable Audio 1.2B — Audio model for music generation, sound synthesis,
+  speech and audio understanding. Family: Stable-Audio, 1.2B parameters.'
+description_vi: 'Stable Audio 1.2B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Họ: Stable-Audio, 1.2B tham số.'
+upstream: https://huggingface.co/stabilityai/stable-audio-open-1.0

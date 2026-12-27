@@ -1,0 +1,43 @@
+schema_version: 1
+slug: videocrafter2-1.4b
+name: VideoCrafter2 1.4B
+family: VideoCrafter2
+publisher: Tencent
+category: video
+task: video-generation
+params_b: 1.4
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: VideoCrafter/VideoCrafter2
+hf_repo_gguf: ''
+ollama_tag: videocrafter:1.4b
+capabilities:
+- video-generation
+- text-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'VideoCrafter2 1.4B — Video generation or video understanding model.
+  Family: VideoCrafter2, 1.4B parameters.'
+description_vi: 'VideoCrafter2 1.4B — Mô hình sinh video hoặc hiểu video. Họ: VideoCrafter2,
+  1.4B tham số.'
+upstream: https://huggingface.co/VideoCrafter/VideoCrafter2

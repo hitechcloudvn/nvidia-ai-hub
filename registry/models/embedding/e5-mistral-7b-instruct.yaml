@@ -1,0 +1,52 @@
+schema_version: 1
+slug: e5-mistral-7b-instruct
+name: E5 Mistral 7B Instruct
+family: E5-Mistral
+publisher: Microsoft
+category: embedding
+task: feature-extraction
+params_b: 7.1
+context_window: 32768
+license: mit
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: intfloat/e5-mistral-7b-instruct
+hf_repo_gguf: ''
+ollama_tag: e5-mistral:7b
+capabilities:
+- embedding
+- retrieval
+- long-context
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 11
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: E5 Mistral 7B Instruct — Text embedding model for semantic search, RAG
+  and clustering. From Microsoft.
+description_vi: E5 Mistral 7B Instruct — Mô hình embedding cho tìm kiếm ngữ nghĩa,
+  RAG và phân cụm. Từ Microsoft.
+upstream: https://huggingface.co/intfloat/e5-mistral-7b-instruct

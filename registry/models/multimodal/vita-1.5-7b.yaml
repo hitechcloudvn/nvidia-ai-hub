@@ -1,0 +1,52 @@
+schema_version: 1
+slug: vita-1.5-7b
+name: VITA 1.5 7B
+family: VITA-1.5
+publisher: VITA
+category: multimodal
+task: multimodal
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: VITA-Audio/VITA-1.5
+hf_repo_gguf: ''
+ollama_tag: vita:7b
+capabilities:
+- chat
+- vision
+- audio
+- asr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-audio-transcriptions
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'VITA 1.5 7B — Multimodal model handling text, image, audio or video
+  together. Family: VITA-1.5, 7B parameters.'
+description_vi: 'VITA 1.5 7B — Mô hình đa phương thức xử lý text, ảnh, âm thanh hoặc
+  video. Họ: VITA-1.5, 7B tham số.'
+upstream: https://huggingface.co/VITA-Audio/VITA-1.5

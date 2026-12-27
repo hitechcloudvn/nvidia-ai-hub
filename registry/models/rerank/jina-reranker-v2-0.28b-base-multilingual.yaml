@@ -1,0 +1,49 @@
+schema_version: 1
+slug: jina-reranker-v2-0.28b-base-multilingual
+name: Jina Reranker v2 0.28B base multilingual
+family: Jina-Reranker-v2
+publisher: Jina AI
+category: rerank
+task: text-ranking
+params_b: 0.28
+context_window: 8192
+license: cc-by-nc-4.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: jinaai/jina-reranker-v2-base-multilingual
+hf_repo_gguf: ''
+ollama_tag: jina-reranker-v2:0.28b
+capabilities:
+- rerank
+- retrieval
+- multilingual
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-rerank
+- tei-rerank
+api_compat:
+- ollama
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- haystack-studio
+- llamaindex-starter
+description: 'Jina Reranker v2 0.28B base multilingual — Reranking model to improve
+  retrieval precision in RAG pipelines. Family: Jina-Reranker-v2, 0.28B parameters.'
+description_vi: 'Jina Reranker v2 0.28B base multilingual — Mô hình rerank tăng độ
+  chính xác truy vấn trong pipeline RAG. Họ: Jina-Reranker-v2, 0.28B tham số.'
+upstream: https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual

@@ -1,0 +1,43 @@
+schema_version: 1
+slug: animatediff-1.5b
+name: AnimateDiff 1.5B
+family: AnimateDiff
+publisher: GuoFeng
+category: video
+task: video-generation
+params_b: 1.5
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: guoyww/animatediff-motion-adapter-v1-5-2
+hf_repo_gguf: ''
+ollama_tag: animatediff:1.5b
+capabilities:
+- video-generation
+- image-to-video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'AnimateDiff 1.5B — Video generation or video understanding model. Family:
+  AnimateDiff, 1.5B parameters.'
+description_vi: 'AnimateDiff 1.5B — Mô hình sinh video hoặc hiểu video. Họ: AnimateDiff,
+  1.5B tham số.'
+upstream: https://huggingface.co/guoyww/animatediff-motion-adapter-v1-5-2

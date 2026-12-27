@@ -1,0 +1,49 @@
+schema_version: 1
+slug: openr1-math-7b
+name: OpenR1 Math 7B
+family: OpenR1-Math
+publisher: HuggingFaceH4
+category: reasoning
+task: text-generation
+params_b: 7.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: open-r1/OpenR1-Math-7B
+hf_repo_gguf: bartowski/OpenR1-Math-7B-GGUF
+ollama_tag: openr1-math:7b
+capabilities:
+- chat
+- math
+- reasoning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: 'OpenR1 Math 7B — Reasoning-tuned model with long chain-of-thought for
+  math, science and planning. Family: OpenR1-Math, 7B parameters.'
+description_vi: 'OpenR1 Math 7B — Mô hình tinh chỉnh suy luận chuỗi tư duy dài cho
+  toán, khoa học và lập kế hoạch. Họ: OpenR1-Math, 7B tham số.'
+upstream: https://huggingface.co/open-r1/OpenR1-Math-7B

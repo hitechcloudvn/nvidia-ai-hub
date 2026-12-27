@@ -1,0 +1,49 @@
+schema_version: 1
+slug: baichuan-omni-1.4b
+name: Baichuan Omni 1.4B
+family: Baichuan-Omni
+publisher: Baichuan
+category: multimodal
+task: multimodal
+params_b: 1.4
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: baichuan-inc/Baichuan-Omni-1.4
+hf_repo_gguf: ''
+ollama_tag: baichuan-omni:1.4b
+capabilities:
+- chat
+- vision
+- audio
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Baichuan Omni 1.4B — Multimodal model handling text, image, audio or
+  video together. Family: Baichuan-Omni, 1.4B parameters.'
+description_vi: 'Baichuan Omni 1.4B — Mô hình đa phương thức xử lý text, ảnh, âm thanh
+  hoặc video. Họ: Baichuan-Omni, 1.4B tham số.'
+upstream: https://huggingface.co/baichuan-inc/Baichuan-Omni-1.4

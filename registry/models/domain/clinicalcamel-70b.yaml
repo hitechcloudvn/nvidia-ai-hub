@@ -1,0 +1,48 @@
+schema_version: 1
+slug: clinicalcamel-70b
+name: ClinicalCamel 70B
+family: ClinicalCamel
+publisher: Medical AI
+category: domain
+task: text-generation
+params_b: 70.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: medicalai/ClinicalCamel-70B
+hf_repo_gguf: bartowski/ClinicalCamel-70B-GGUF
+ollama_tag: clinical-camel:70b
+capabilities:
+- chat
+- medical
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 86
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'ClinicalCamel 70B — Domain-specialized model (medical, finance, legal,
+  science). Family: ClinicalCamel, 70B parameters.'
+description_vi: 'ClinicalCamel 70B — Mô hình chuyên ngành (y tế, tài chính, pháp lý,
+  khoa học). Họ: ClinicalCamel, 70B tham số.'
+upstream: https://huggingface.co/medicalai/ClinicalCamel-70B

@@ -1,0 +1,48 @@
+schema_version: 1
+slug: openllama-13b
+name: OpenLLaMA 13B
+family: OpenLLaMA
+publisher: LM Sys
+category: llm
+task: text-generation
+params_b: 13.0
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: openlm-research/open_llama_13B
+hf_repo_gguf: bartowski/open_llama_13B-GGUF
+ollama_tag: openllama:13b
+capabilities:
+- completion
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 18
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'OpenLLaMA 13B — General-purpose large language model for chat, summarization
+  and reasoning. Family: OpenLLaMA, 13B parameters.'
+description_vi: 'OpenLLaMA 13B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Họ: OpenLLaMA, 13B tham số.'
+upstream: https://huggingface.co/openlm-research/open_llama_13B

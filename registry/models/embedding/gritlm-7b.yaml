@@ -1,0 +1,55 @@
+schema_version: 1
+slug: gritlm-7b
+name: GritLM 7B
+family: GritLM
+publisher: Naver
+category: embedding
+task: feature-extraction
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: naver/GritLM-7B
+hf_repo_gguf: ''
+ollama_tag: gritlm:7b
+capabilities:
+- embedding
+- chat
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai
+- litellm
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 10
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'GritLM 7B — Text embedding model for semantic search, RAG and clustering.
+  Family: GritLM, 7B parameters.'
+description_vi: 'GritLM 7B — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG và phân
+  cụm. Họ: GritLM, 7B tham số.'
+upstream: https://huggingface.co/naver/GritLM-7B

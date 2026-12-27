@@ -1,0 +1,49 @@
+schema_version: 1
+slug: protbert-bfd
+name: ProtBERT BFD
+family: ProtBERT
+publisher: Rostlab
+category: graph
+task: feature-extraction
+params_b: 0.42
+context_window: 1024
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Rostlab/prot_bert_bfd
+hf_repo_gguf: ''
+ollama_tag: protbert:bfd
+capabilities:
+- graph
+- embedding
+- science
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: ProtBERT BFD — Graph neural network and knowledge-graph model for structured
+  data. From Rostlab.
+description_vi: ProtBERT BFD — Mô hình mạng nơ-ron đồ thị và knowledge graph cho dữ
+  liệu có cấu trúc. Từ Rostlab.
+upstream: https://huggingface.co/Rostlab/prot_bert_bfd

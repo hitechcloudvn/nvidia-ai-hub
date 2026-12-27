@@ -1,0 +1,44 @@
+schema_version: 1
+slug: audioldm2-4.6b
+name: AudioLDM2 4.6B
+family: AudioLDM2
+publisher: Surrey
+category: audio
+task: audio-generation
+params_b: 4.6
+context_window: 1024
+license: cc-by-nc-sa
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: cvssp/audioldm2-large
+hf_repo_gguf: ''
+ollama_tag: audioldm2:4.6b
+capabilities:
+- audio-generation
+- text-to-audio
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 8
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'AudioLDM2 4.6B — Audio model for music generation, sound synthesis,
+  speech and audio understanding. Family: AudioLDM2, 4.6B parameters.'
+description_vi: 'AudioLDM2 4.6B — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Họ: AudioLDM2, 4.6B tham số.'
+upstream: https://huggingface.co/cvssp/audioldm2-large

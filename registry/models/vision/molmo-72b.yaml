@@ -1,0 +1,50 @@
+schema_version: 1
+slug: molmo-72b
+name: Molmo 72B
+family: Molmo
+publisher: AI2
+category: vision
+task: image-text-to-text
+params_b: 72.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: allenai/Molmo-72B-0924
+hf_repo_gguf: bartowski/Molmo-72B-0924-GGUF
+ollama_tag: molmo:72b
+capabilities:
+- chat
+- vision
+- pointing
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 88
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'Molmo 72B — Vision-language model for image understanding, OCR and visual
+  Q&A. Family: Molmo, 72B parameters.'
+description_vi: 'Molmo 72B — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và hỏi đáp
+  hình ảnh. Họ: Molmo, 72B tham số.'
+upstream: https://huggingface.co/allenai/Molmo-72B-0924

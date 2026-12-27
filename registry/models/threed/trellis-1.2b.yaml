@@ -1,0 +1,44 @@
+schema_version: 1
+slug: trellis-1.2b
+name: TRELLIS 1.2B
+family: TRELLIS
+publisher: Microsoft
+category: threed
+task: 3d-generation
+params_b: 1.2
+context_window: 1024
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: microsoft/TRELLIS
+hf_repo_gguf: ''
+ollama_tag: trellis:1.2b
+capabilities:
+- 3d-generation
+- mesh
+- gaussian-splatting
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- hunyuan3d-spark
+- wonder3d
+- comfyui-spark
+description: 'TRELLIS 1.2B — 3D asset generation model (mesh, point cloud, NeRF, Gaussian
+  splatting). Family: TRELLIS, 1.2B parameters.'
+description_vi: 'TRELLIS 1.2B — Mô hình sinh tài nguyên 3D (mesh, point cloud, NeRF,
+  Gaussian splatting). Họ: TRELLIS, 1.2B tham số.'
+upstream: https://huggingface.co/microsoft/TRELLIS

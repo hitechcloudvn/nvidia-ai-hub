@@ -1,0 +1,51 @@
+schema_version: 1
+slug: functionary-34b
+name: Functionary 34B
+family: Functionary
+publisher: MeetKai
+category: agent
+task: text-generation
+params_b: 34.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: meetkai/functionary-medium-v3.1
+hf_repo_gguf: bartowski/functionary-medium-v3.1-GGUF
+ollama_tag: functionary:34b
+capabilities:
+- chat
+- tools
+- agent
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 43
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: 'Functionary 34B — Tool-calling / function-calling model tuned for agents
+  and automation. Family: Functionary, 34B parameters.'
+description_vi: 'Functionary 34B — Mô hình hỗ trợ gọi công cụ (function calling) cho
+  agent và tự động hóa. Họ: Functionary, 34B tham số.'
+upstream: https://huggingface.co/meetkai/functionary-medium-v3.1

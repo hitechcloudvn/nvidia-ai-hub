@@ -1,0 +1,43 @@
+schema_version: 1
+slug: seal-0.002b
+name: SEAL 0.002B
+family: SEAL
+publisher: snap-stanford
+category: graph
+task: graph-learning
+params_b: 0.002
+context_window: 512
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: snap-stanford/seal-ogbl
+hf_repo_gguf: ''
+ollama_tag: seal:0.002b
+capabilities:
+- graph
+- link-prediction
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'SEAL 0.002B — Graph neural network and knowledge-graph model for structured
+  data. Family: SEAL, 0.002B parameters.'
+description_vi: 'SEAL 0.002B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho dữ
+  liệu có cấu trúc. Họ: SEAL, 0.002B tham số.'
+upstream: https://huggingface.co/snap-stanford/seal-ogbl

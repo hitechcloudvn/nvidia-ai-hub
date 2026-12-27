@@ -1,0 +1,43 @@
+schema_version: 1
+slug: syncdreamer-1.5b
+name: SyncDreamer 1.5B
+family: SyncDreamer
+publisher: donydchen
+category: threed
+task: 3d-generation
+params_b: 1.5
+context_window: 1024
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: donydchen/SyncDreamer
+hf_repo_gguf: ''
+ollama_tag: syncdreamer:1.5b
+capabilities:
+- 3d-generation
+- image-to-3d
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- hunyuan3d-spark
+- wonder3d
+- comfyui-spark
+description: 'SyncDreamer 1.5B — 3D asset generation model (mesh, point cloud, NeRF,
+  Gaussian splatting). Family: SyncDreamer, 1.5B parameters.'
+description_vi: 'SyncDreamer 1.5B — Mô hình sinh tài nguyên 3D (mesh, point cloud,
+  NeRF, Gaussian splatting). Họ: SyncDreamer, 1.5B tham số.'
+upstream: https://huggingface.co/donydchen/SyncDreamer

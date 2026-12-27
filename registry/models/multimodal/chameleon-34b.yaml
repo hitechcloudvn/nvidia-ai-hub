@@ -1,0 +1,50 @@
+schema_version: 1
+slug: chameleon-34b
+name: Chameleon 34B
+family: Chameleon
+publisher: Meta
+category: multimodal
+task: multimodal
+params_b: 34.0
+context_window: 4096
+license: llama3
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: facebook/chameleon-34B
+hf_repo_gguf: bartowski/chameleon-34B-GGUF
+ollama_tag: chameleon:34b
+capabilities:
+- chat
+- vision
+- image-generation
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 43
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Chameleon 34B — Multimodal model handling text, image, audio or video
+  together. Family: Chameleon, 34B parameters.'
+description_vi: 'Chameleon 34B — Mô hình đa phương thức xử lý text, ảnh, âm thanh
+  hoặc video. Họ: Chameleon, 34B tham số.'
+upstream: https://huggingface.co/facebook/chameleon-34B

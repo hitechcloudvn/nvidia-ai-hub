@@ -1,0 +1,51 @@
+schema_version: 1
+slug: aya-23-8b
+name: Aya 23 8B
+family: Aya-23
+publisher: Cohere
+category: llm
+task: text-generation
+params_b: 8.0
+context_window: 131072
+license: cc-by-nc-4.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: CohereForAI/aya-23-8B
+hf_repo_gguf: bartowski/aya-23-8B-GGUF
+ollama_tag: aya:8b
+capabilities:
+- chat
+- multilingual
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Aya 23 8B — General-purpose large language model for chat, summarization
+  and reasoning. Family: Aya-23, 8B parameters.'
+description_vi: 'Aya 23 8B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt và
+  suy luận. Họ: Aya-23, 8B tham số.'
+upstream: https://huggingface.co/CohereForAI/aya-23-8B

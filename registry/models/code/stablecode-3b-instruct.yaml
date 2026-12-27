@@ -1,0 +1,48 @@
+schema_version: 1
+slug: stablecode-3b-instruct
+name: StableCode 3B instruct
+family: StableCode
+publisher: Stability AI
+category: code
+task: code-generation
+params_b: 3.0
+context_window: 16384
+license: stability-noncommercial
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: stabilityai/stable-code-3B-instruct
+hf_repo_gguf: bartowski/stable-code-3B-instruct-GGUF
+ollama_tag: stablecode:3b
+capabilities:
+- code
+- fill-in-middle
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 6
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'StableCode 3B instruct — Code-focused model for generation, completion,
+  refactoring and debugging. Family: StableCode, 3B parameters.'
+description_vi: 'StableCode 3B instruct — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Họ: StableCode, 3B tham số.'
+upstream: https://huggingface.co/stabilityai/stable-code-3B-instruct

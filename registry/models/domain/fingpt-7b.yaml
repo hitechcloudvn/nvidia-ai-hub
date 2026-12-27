@@ -1,0 +1,48 @@
+schema_version: 1
+slug: fingpt-7b
+name: FinGPT 7B
+family: FinGPT
+publisher: AI4Finance
+category: domain
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: FinGPT/fingpt-sentiment_llama2-7b-lora
+hf_repo_gguf: ''
+ollama_tag: fingpt:7b
+capabilities:
+- chat
+- finance
+- sentiment
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'FinGPT 7B — Domain-specialized model (medical, finance, legal, science).
+  Family: FinGPT, 7B parameters.'
+description_vi: 'FinGPT 7B — Mô hình chuyên ngành (y tế, tài chính, pháp lý, khoa
+  học). Họ: FinGPT, 7B tham số.'
+upstream: https://huggingface.co/FinGPT/fingpt-sentiment_llama2-7b-lora

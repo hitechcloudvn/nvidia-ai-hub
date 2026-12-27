@@ -1,0 +1,49 @@
+schema_version: 1
+slug: phi-2-2.7b
+name: Phi-2 2.7B
+family: Phi-2
+publisher: Microsoft
+category: llm
+task: text-generation
+params_b: 2.7
+context_window: 2048
+license: mit
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: microsoft/phi-2
+hf_repo_gguf: bartowski/phi-2-GGUF
+ollama_tag: phi2:2.7b
+capabilities:
+- chat
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 5
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: Phi-2 2.7B — General-purpose large language model for chat, summarization
+  and reasoning. From Microsoft.
+description_vi: Phi-2 2.7B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt và
+  suy luận. Từ Microsoft.
+upstream: https://huggingface.co/microsoft/phi-2

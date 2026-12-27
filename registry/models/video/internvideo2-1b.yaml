@@ -1,0 +1,43 @@
+schema_version: 1
+slug: internvideo2-1b
+name: InternVideo2 1B
+family: InternVideo2
+publisher: OpenGVLab
+category: video
+task: video-generation
+params_b: 1.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: OpenGVLab/InternVideo2-1B
+hf_repo_gguf: ''
+ollama_tag: internvideo2:1b
+capabilities:
+- video
+- understanding
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- cogvideox-studio
+- hunyuan-video
+- ollama-runtime
+description: 'InternVideo2 1B — Video generation or video understanding model. Family:
+  InternVideo2, 1B parameters.'
+description_vi: 'InternVideo2 1B — Mô hình sinh video hoặc hiểu video. Họ: InternVideo2,
+  1B tham số.'
+upstream: https://huggingface.co/OpenGVLab/InternVideo2-1B

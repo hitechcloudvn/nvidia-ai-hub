@@ -1,0 +1,42 @@
+schema_version: 1
+slug: encodec-0.02b-24khz
+name: EnCodec 0.02B 24khz
+family: EnCodec
+publisher: Meta
+category: audio
+task: audio-generation
+params_b: 0.02
+context_window: 1024
+license: cc-by-nc
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: facebook/encodec_24khz
+hf_repo_gguf: ''
+ollama_tag: encodec:0.02b
+capabilities:
+- audio-codec
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: 'EnCodec 0.02B 24khz — Audio model for music generation, sound synthesis,
+  speech and audio understanding. Family: EnCodec, 0.02B parameters.'
+description_vi: 'EnCodec 0.02B 24khz — Mô hình âm thanh cho sinh nhạc, tổng hợp âm
+  thanh, giọng nói và hiểu âm thanh. Họ: EnCodec, 0.02B tham số.'
+upstream: https://huggingface.co/facebook/encodec_24khz

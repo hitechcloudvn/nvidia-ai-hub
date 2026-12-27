@@ -1,0 +1,42 @@
+schema_version: 1
+slug: wav2vec2-0.3b-960h
+name: Wav2Vec2 0.3B 960h
+family: Wav2Vec2
+publisher: Meta
+category: asr
+task: automatic-speech-recognition
+params_b: 0.3
+context_window: 448
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: facebook/wav2vec2-large-960h
+hf_repo_gguf: ''
+ollama_tag: wav2vec2:0.3b
+capabilities:
+- asr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Wav2Vec2 0.3B 960h — Speech-to-text model for transcription and voice
+  pipelines. Family: Wav2Vec2, 0.3B parameters.'
+description_vi: 'Wav2Vec2 0.3B 960h — Mô hình chuyển giọng nói thành văn bản cho bản
+  ghi và pipeline giọng nói. Họ: Wav2Vec2, 0.3B tham số.'
+upstream: https://huggingface.co/facebook/wav2vec2-large-960h

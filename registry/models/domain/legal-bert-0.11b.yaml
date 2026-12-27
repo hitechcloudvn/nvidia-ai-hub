@@ -1,0 +1,48 @@
+schema_version: 1
+slug: legal-bert-0.11b
+name: Legal BERT 0.11B
+family: Legal-BERT
+publisher: NLP-UERJ
+category: domain
+task: text-generation
+params_b: 0.11
+context_window: 512
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nlpaueb/legal-bert-base-uncased
+hf_repo_gguf: ''
+ollama_tag: legal-bert:0.11b
+capabilities:
+- legal
+- embedding
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'Legal BERT 0.11B — Domain-specialized model (medical, finance, legal,
+  science). Family: Legal-BERT, 0.11B parameters.'
+description_vi: 'Legal BERT 0.11B — Mô hình chuyên ngành (y tế, tài chính, pháp lý,
+  khoa học). Họ: Legal-BERT, 0.11B tham số.'
+upstream: https://huggingface.co/nlpaueb/legal-bert-base-uncased

@@ -1,0 +1,52 @@
+schema_version: 1
+slug: unixcoder-base
+name: UniXcoder Base
+family: UniXcoder
+publisher: Microsoft
+category: graph
+task: feature-extraction
+params_b: 0.125
+context_window: 512
+license: mit
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: microsoft/unixcoder-base
+hf_repo_gguf: ''
+ollama_tag: unixcoder:base
+capabilities:
+- graph
+- code
+- embedding
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai
+- litellm
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: UniXcoder Base — Graph neural network and knowledge-graph model for structured
+  data. From Microsoft.
+description_vi: UniXcoder Base — Mô hình mạng nơ-ron đồ thị và knowledge graph cho
+  dữ liệu có cấu trúc. Từ Microsoft.
+upstream: https://huggingface.co/microsoft/unixcoder-base

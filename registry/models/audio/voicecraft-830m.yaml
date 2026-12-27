@@ -1,0 +1,44 @@
+schema_version: 1
+slug: voicecraft-830m
+name: VoiceCraft 830M
+family: VoiceCraft
+publisher: ByteDance
+category: audio
+task: text-to-speech
+params_b: 0.83
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: justinlovelace/VoiceCraft-830M
+hf_repo_gguf: ''
+ollama_tag: voicecraft:830m
+capabilities:
+- tts
+- voice-clone
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- whisperx-workstation
+- audio-agent-console
+- ollama-runtime
+description: VoiceCraft 830M — Audio model for music generation, sound synthesis,
+  speech and audio understanding. From ByteDance.
+description_vi: VoiceCraft 830M — Mô hình âm thanh cho sinh nhạc, tổng hợp âm thanh,
+  giọng nói và hiểu âm thanh. Từ ByteDance.
+upstream: https://huggingface.co/justinlovelace/VoiceCraft-830M

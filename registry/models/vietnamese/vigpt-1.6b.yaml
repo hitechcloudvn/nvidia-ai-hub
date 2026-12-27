@@ -1,0 +1,47 @@
+schema_version: 1
+slug: vigpt-1.6b
+name: ViGPT 1.6B
+family: ViGPT
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: 1.6
+context_window: 2048
+license: apache-2.0
+languages:
+- vi
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: vinai/ViGPT-1.6B
+hf_repo_gguf: ''
+ollama_tag: vigpt:1.6b
+capabilities:
+- chat
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: ViGPT 1.6B — Vietnamese language model tuned for local NLP workloads.
+  From VinAI.
+description_vi: ViGPT 1.6B — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP bản
+  địa. Từ VinAI.
+upstream: https://huggingface.co/vinai/ViGPT-1.6B

@@ -1,0 +1,44 @@
+schema_version: 1
+slug: distil-whisper-0.25b
+name: Distil Whisper 0.25B
+family: Distil-Whisper
+publisher: HuggingFace
+category: asr
+task: automatic-speech-recognition
+params_b: 0.25
+context_window: 448
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: distil-whisper/distil-small-en
+hf_repo_gguf: ''
+ollama_tag: distil-whisper:0.25b
+capabilities:
+- asr
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Distil Whisper 0.25B — Speech-to-text model for transcription and voice
+  pipelines. Family: Distil-Whisper, 0.25B parameters.'
+description_vi: 'Distil Whisper 0.25B — Mô hình chuyển giọng nói thành văn bản cho
+  bản ghi và pipeline giọng nói. Họ: Distil-Whisper, 0.25B tham số.'
+upstream: https://huggingface.co/distil-whisper/distil-small-en

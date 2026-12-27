@@ -1,0 +1,53 @@
+schema_version: 1
+slug: deepseek-r1-distill-7b
+name: DeepSeek R1 Distill 7B
+family: DeepSeek-R1-Distill
+publisher: DeepSeek
+category: llm
+task: text-generation
+params_b: 7.0
+context_window: 32768
+license: mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: deepseek-ai/DeepSeek-R1-Distill-7B
+hf_repo_gguf: bartowski/DeepSeek-R1-Distill-7B-GGUF
+ollama_tag: deepseek-r1:7b
+capabilities:
+- chat
+- reasoning
+- math
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'DeepSeek R1 Distill 7B — General-purpose large language model for chat,
+  summarization and reasoning. Family: DeepSeek-R1-Distill, 7B parameters.'
+description_vi: 'DeepSeek R1 Distill 7B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: DeepSeek-R1-Distill, 7B tham số.'
+upstream: https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-7B

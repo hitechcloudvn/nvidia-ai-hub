@@ -1,0 +1,43 @@
+schema_version: 1
+slug: bartpho-0.14b-syllable
+name: BARTpho 0.14B syllable
+family: BARTpho
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: 0.14
+context_window: 512
+license: cc-by-nc-sa
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: vinai/bartpho-syllable
+hf_repo_gguf: ''
+ollama_tag: bartpho:0.14b
+capabilities:
+- vi
+- text-generation
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'BARTpho 0.14B syllable — Vietnamese language model tuned for local NLP
+  workloads. Family: BARTpho, 0.14B parameters.'
+description_vi: 'BARTpho 0.14B syllable — Mô hình tiếng Việt tinh chỉnh cho các tác
+  vụ NLP bản địa. Họ: BARTpho, 0.14B tham số.'
+upstream: https://huggingface.co/vinai/bartpho-syllable

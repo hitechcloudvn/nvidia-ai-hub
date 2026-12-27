@@ -1,0 +1,51 @@
+schema_version: 1
+slug: gorilla-openfunctions-v2
+name: Gorilla OpenFunctions v2
+family: Gorilla
+publisher: Berkeley
+category: agent
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: gorilla-llm/gorilla-openfunctions-v2
+hf_repo_gguf: bartowski/gorilla-openfunctions-v2-GGUF
+ollama_tag: gorilla:7b
+capabilities:
+- chat
+- tools
+- agent
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: Gorilla OpenFunctions v2 — Tool-calling / function-calling model tuned
+  for agents and automation. From Berkeley.
+description_vi: Gorilla OpenFunctions v2 — Mô hình hỗ trợ gọi công cụ (function calling)
+  cho agent và tự động hóa. Từ Berkeley.
+upstream: https://huggingface.co/gorilla-llm/gorilla-openfunctions-v2

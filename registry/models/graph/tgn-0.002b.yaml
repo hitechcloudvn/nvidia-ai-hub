@@ -1,0 +1,44 @@
+schema_version: 1
+slug: tgn-0.002b
+name: TGN 0.002B
+family: TGN
+publisher: shenweizhou
+category: graph
+task: graph-learning
+params_b: 0.002
+context_window: 512
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: shenweizhou/tgn-icews14
+hf_repo_gguf: ''
+ollama_tag: tgn:0.002b
+capabilities:
+- graph
+- temporal
+- link-prediction
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- graphrag-workstation
+- neo4j-knowledge-graph-agent
+- haystack-studio
+description: 'TGN 0.002B — Graph neural network and knowledge-graph model for structured
+  data. Family: TGN, 0.002B parameters.'
+description_vi: 'TGN 0.002B — Mô hình mạng nơ-ron đồ thị và knowledge graph cho dữ
+  liệu có cấu trúc. Họ: TGN, 0.002B tham số.'
+upstream: https://huggingface.co/shenweizhou/tgn-icews14

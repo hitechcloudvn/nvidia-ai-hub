@@ -1,0 +1,43 @@
+schema_version: 1
+slug: f5-tts-0.34b
+name: F5 TTS 0.34B
+family: F5-TTS
+publisher: SWivid
+category: tts
+task: text-to-speech
+params_b: 0.34
+context_window: 2048
+license: cc-by-nc-sa
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: SWivid/F5-TTS
+hf_repo_gguf: ''
+ollama_tag: f5-tts:0.34b
+capabilities:
+- tts
+- voice-clone
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'F5 TTS 0.34B — Speech synthesis model for natural voice generation.
+  Family: F5-TTS, 0.34B parameters.'
+description_vi: 'F5 TTS 0.34B — Mô hình tổng hợp giọng nói tự nhiên. Họ: F5-TTS, 0.34B
+  tham số.'
+upstream: https://huggingface.co/SWivid/F5-TTS

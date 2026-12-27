@@ -1,0 +1,48 @@
+schema_version: 1
+slug: kokoro-0.082b
+name: Kokoro 0.082B
+family: Kokoro
+publisher: Hexgrad
+category: tts
+task: text-to-speech
+params_b: 0.082
+context_window: 2048
+license: apache-2.0
+languages:
+- en
+- ja
+- zh
+- es
+- fr
+- hi
+- it
+- pt
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: hexgrad/Kokoro-82M
+hf_repo_gguf: ''
+ollama_tag: kokoro:0.082b
+capabilities:
+- tts
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'Kokoro 0.082B — Speech synthesis model for natural voice generation.
+  Family: Kokoro, 0.082B parameters.'
+description_vi: 'Kokoro 0.082B — Mô hình tổng hợp giọng nói tự nhiên. Họ: Kokoro,
+  0.082B tham số.'
+upstream: https://huggingface.co/hexgrad/Kokoro-82M
