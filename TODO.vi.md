@@ -13,6 +13,7 @@
 - [ ] **Bảng health trong trang Hệ thống** - Hiển thị kiểm tra `GET /api/system/health` (docker, database, storage) trong trang Hệ thống
 - [ ] **Dịch chuỗi Model Registry / MCP mới** - 16 ngôn ngữ khác hiện dùng tiếng Anh dự phòng cho các khoá `modelRegistry.*` và `mcp.*`
 - [ ] **Mở rộng registry mô hình lên 500+** - Thêm các họ mô hình mới (audio, video, 3D, graph) qua `scripts/generate_model_registry.py`
+- [ ] **Push `hitechcloudvn/hitechcloud-nvidia-ai-hub-models` lên GitHub** - Bundle (315 manifest + index + README song ngữ) đã commit sẵn tại `/workspaces/hitechcloud-nvidia-ai-hub-models` với remote đã cấu hình; bị chặn vì token GitHub hiện tại không tạo được repo. Hãy tạo repo public rỗng trên github.com (hoặc dùng token có quyền tạo repo), sau đó chạy `git push -u origin main` trong thư mục đó.
 
 ## Hoàn thành trong v4.3.0
 
@@ -22,7 +23,6 @@
 - [x] **Server MCP (Model Context Protocol)** - Server JSON-RPC 2.0 qua stdio (`python -m daemon.mcp_server`) và HTTP (`POST /api/mcp`) với 8 công cụ (hub_health, search_models, model_detail, model_categories, list_recipes, recipe_detail, installed_apps, activity_feed), resources và prompts
 - [x] **Bảng tích hợp MCP** - Cấu hình mẫu cho client (VS Code mcp.json, Claude Desktop) và danh sách công cụ trong trang Registry mô hình
 - [x] **Metadata chuẩn AI** - Mỗi manifest mô hình mang metadata chuẩn (MCP, OpenAI function calling / structured outputs / embeddings / rerank / audio / vision, Ollama tags, GGUF, safetensors, TEI rerank)
-- [x] **Kho GitHub registry mô hình** - `hitechcloudvn/hitechcloud-nvidia-ai-hub-models` phát hành các manifest tuyển chọn
 - [x] **Nhật ký hoạt động bền vững** - Bảng `activity_events`, `GET /api/activity`, `GET /api/activity/summary`, lịch sử theo từng recipe
 - [x] **Cài đặt autostart recipe** - Bảng `recipe_settings` với cờ autostart và tác vụ khởi động nền
 - [x] **Lỗi API có cấu trúc** - Phong bì lỗi với mã lỗi cho mọi thất bại API
