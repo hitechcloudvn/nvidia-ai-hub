@@ -1,0 +1,50 @@
+schema_version: 1
+slug: mxbai-embed-335m
+name: MxBai Embed 335M
+family: MxBai-Embed
+publisher: mixedbread-ai
+category: embedding
+task: feature-extraction
+params_b: 0.335
+context_window: 512
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: mixedbread-ai/mxbai-embed-large-v1
+hf_repo_gguf: mixedbread-ai/mxbai-embed-large-v1-GGUF
+ollama_tag: mxbai-embed-large:latest
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'MxBai Embed 335M — Text embedding model for semantic search, RAG and
+  clustering. Family: MxBai-Embed, 335M parameters.'
+description_vi: 'MxBai Embed 335M — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG
+  và phân cụm. Họ: MxBai-Embed, 335M tham số.'
+upstream: https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1

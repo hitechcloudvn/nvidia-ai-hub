@@ -1,0 +1,41 @@
+schema_version: 1
+slug: vit5-base
+name: ViT5 Base
+family: ViT5
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: null
+context_window: 512
+license: apache-2.0
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: vinai/vit5-base
+hf_repo_gguf: ''
+ollama_tag: vit5:base
+capabilities:
+- summarization
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'ViT5 Base — Vietnamese language model tuned for local NLP workloads.
+  Family: ViT5, Base parameters.'
+description_vi: 'ViT5 Base — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP bản
+  địa. Họ: ViT5, Base tham số.'
+upstream: https://huggingface.co/vinai/vit5-base

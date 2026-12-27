@@ -29,6 +29,8 @@ from daemon.services.docker_service import (
     ensure_runtime_env,
 )
 from daemon.models.container import DeploymentSelection
+from daemon.services import activity_service
+from daemon.services.settings_service import get_recipe_settings, set_recipe_autostart
 from daemon.services.registry_service import get_recipe, get_recipe_dir, get_registry_recipe_dir
 from daemon.services.deployment_service import apply_recipe_deployment_selection, get_recipe_deployment_selection
 from daemon.services.fork_service import (
@@ -77,6 +79,9 @@ async def install(slug: str, body: DeploymentSelection | None = None):
                 _builds[slug]["lines"].append(line)
         except Exception as e:
             _builds[slug]["lines"].append(f"[error] {e}")
+            await activity_service.record_activity("install", slug, "error", str(e))
+        else:
+            await activity_service.record_activity("install", slug, "success", "Install completed")
         finally:
             _builds[slug]["done"] = True
             clear_pending(slug)
@@ -103,6 +108,9 @@ async def update(slug: str):
                 _builds[slug]["lines"].append(line)
         except Exception as e:
             _builds[slug]["lines"].append(f"[error] {e}")
+            await activity_service.record_activity("update", slug, "error", str(e))
+        else:
+            await activity_service.record_activity("update", slug, "success", "Update completed")
         finally:
             _builds[slug]["done"] = True
 
@@ -138,8 +146,10 @@ async def launch(slug: str, body: DeploymentSelection | None = None):
     if result == "launched":
         # Start background health check (will clear_pending when ready)
         await start_health_check(slug)
+        await activity_service.record_activity("launch", slug, "success", "App launched")
         return {"status": "launched", "slug": slug, "deployment_selection": selection_payload}
     clear_pending(slug)
+    await activity_service.record_activity("launch", slug, "error", result)
     raise HTTPException(status_code=500, detail=result)
 
 
@@ -152,6 +162,7 @@ async def stop(slug: str):
     clear_ready(slug)
     result = await stop_recipe(slug)
     clear_pending(slug)
+    await activity_service.record_activity("stop", slug, "success" if result == "stopped" else "error", f"Stop result: {result}")
     return {"status": result, "slug": slug}
 
 
@@ -165,8 +176,10 @@ async def restart(slug: str):
     result = await restart_recipe(slug)
     if result == "restarted":
         await start_health_check(slug)
+        await activity_service.record_activity("restart", slug, "success", "App restarted")
         return {"status": result, "slug": slug}
     clear_pending(slug)
+    await activity_service.record_activity("restart", slug, "error", result)
     raise HTTPException(status_code=500, detail=result)
 
 
@@ -179,6 +192,12 @@ async def remove(slug: str, delete_data: bool = True):
     clear_ready(slug)
     result = await remove_recipe(slug, delete_data=delete_data)
     clear_pending(slug)
+    await activity_service.record_activity(
+        "remove",
+        slug,
+        "success" if result == "removed" else "error",
+        f"Removed ({'data deleted' if delete_data else 'data kept'})",
+    )
     return {"status": result, "slug": slug}
 
 
@@ -188,6 +207,12 @@ async def purge(slug: str):
     if not recipe:
         raise HTTPException(status_code=404, detail="Recipe not found")
     result = await purge_recipe(slug)
+    await activity_service.record_activity(
+        "purge",
+        slug,
+        "success" if result == "purged" else "error",
+        f"Purge result: {result}",
+    )
     return {"status": result, "slug": slug}
 
 
@@ -201,6 +226,10 @@ class EnvBody(BaseModel):
 
 class ExecBody(BaseModel):
     command: str
+
+
+class SettingsBody(BaseModel):
+    autostart: bool = False
 
 
 class ForkBody(BaseModel):
@@ -237,6 +266,7 @@ async def save_fork(slug: str, body: ForkBody | None = None):
         result = save_recipe_fork(slug, compose_content=body.compose_content if body else None)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    await activity_service.record_activity("fork_save", slug, "success", "Fork workspace saved")
     return {"status": "saved", **result}
 
 
@@ -249,6 +279,7 @@ async def activate_fork(slug: str):
         result = activate_recipe_fork(slug)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    await activity_service.record_activity("fork_activate", slug, "success", "Fork activated")
     return {"status": "activated", **result}
 
 
@@ -261,6 +292,7 @@ async def deactivate_fork(slug: str):
         result = deactivate_recipe_fork(slug)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    await activity_service.record_activity("fork_deactivate", slug, "success", "Fork deactivated")
     return {"status": "deactivated", **result}
 
 
@@ -273,6 +305,7 @@ async def delete_fork(slug: str):
         result = delete_recipe_fork(slug)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    await activity_service.record_activity("fork_delete", slug, "success", "Fork workspace deleted")
     return {"status": "deleted", **result}
 
 
@@ -285,6 +318,7 @@ async def export_fork_bundle(slug: str):
         result = await export_recipe_fork_bundle(slug)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    await activity_service.record_activity("fork_export", slug, "success", "Fork bundle exported")
     return {"status": "exported", **result}
 
 
@@ -466,6 +500,7 @@ async def get_compose(slug: str):
 async def put_compose(slug: str, body: ComposeBody):
     compose_file = _compose_file_for_slug(slug)
     compose_file.write_text(body.content)
+    await activity_service.record_activity("compose_save", slug, "success", "docker-compose.yml saved")
     return {"status": "saved"}
 
 
@@ -474,6 +509,7 @@ async def reset_compose(slug: str):
     compose_file = _compose_file_for_slug(slug)
     default_content = _get_default_compose_content(compose_file)
     compose_file.write_text(default_content)
+    await activity_service.record_activity("compose_reset", slug, "success", "docker-compose.yml restored to default")
     return {
         "status": "reset",
         "content": default_content,
@@ -511,6 +547,7 @@ async def put_runtime_env(slug: str, body: EnvBody):
         if ensured_env_file and ensured_env_file.is_file():
             env_file = ensured_env_file
     env_file.write_text(body.content)
+    await activity_service.record_activity("env_save", slug, "success", "Runtime env saved")
     return {"status": "saved"}
 
 
@@ -524,11 +561,35 @@ async def reset_runtime_env(slug: str):
 
     default_content = _get_default_env_content(template_file)
     env_file.write_text(default_content)
+    await activity_service.record_activity("env_reset", slug, "success", "Runtime env restored to default")
     return {
         "status": "reset",
         "content": default_content,
         "path": str(env_file),
     }
+
+
+@router.get("/api/recipes/{slug}/settings")
+async def get_settings(slug: str):
+    recipe = get_recipe(slug)
+    if not recipe:
+        raise HTTPException(status_code=404, detail="Recipe not found")
+    return await get_recipe_settings(slug)
+
+
+@router.put("/api/recipes/{slug}/settings")
+async def update_settings(slug: str, body: SettingsBody):
+    recipe = get_recipe(slug)
+    if not recipe:
+        raise HTTPException(status_code=404, detail="Recipe not found")
+    settings_payload = await set_recipe_autostart(slug, body.autostart)
+    await activity_service.record_activity(
+        "autostart_enable" if body.autostart else "autostart_disable",
+        slug,
+        "success",
+        "Autostart enabled" if body.autostart else "Autostart disabled",
+    )
+    return {"status": "saved", **settings_payload}
 
 
 @router.get("/api/containers", response_model=list[ContainerInfo])

@@ -1,0 +1,47 @@
+schema_version: 1
+slug: gte-reranker-base
+name: GTE Reranker Base
+family: GTE-Reranker
+publisher: Alibaba
+category: rerank
+task: text-ranking
+params_b: null
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: Alibaba-NLP/gte-multilingual-reranker-base
+hf_repo_gguf: ''
+ollama_tag: gte-rerank:latest
+capabilities:
+- rerank
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-rerank
+- tei-rerank
+api_compat:
+- ollama
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- haystack-studio
+- llamaindex-starter
+description: 'GTE Reranker Base — Reranking model to improve retrieval precision in
+  RAG pipelines. Family: GTE-Reranker, Base parameters.'
+description_vi: 'GTE Reranker Base — Mô hình rerank tăng độ chính xác truy vấn trong
+  pipeline RAG. Họ: GTE-Reranker, Base tham số.'
+upstream: https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base

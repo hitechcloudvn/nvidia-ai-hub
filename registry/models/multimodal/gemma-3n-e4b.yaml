@@ -1,0 +1,48 @@
+schema_version: 1
+slug: gemma-3n-e4b
+name: Gemma 3n E4B
+family: Gemma-3n
+publisher: Google
+category: multimodal
+task: multimodal
+params_b: null
+context_window: 32768
+license: gemma
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: google/gemma-3n-E4B-it
+hf_repo_gguf: google/gemma-3n-E4B-it-GGUF
+ollama_tag: gemma3n:e4b
+capabilities:
+- chat
+- vision
+- audio
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Gemma 3n E4B — Multimodal model handling text, image, audio or video
+  together. Family: Gemma-3n, E4B parameters.'
+description_vi: 'Gemma 3n E4B — Mô hình đa phương thức xử lý text, ảnh, âm thanh hoặc
+  video. Họ: Gemma-3n, E4B tham số.'
+upstream: https://huggingface.co/google/gemma-3n-E4B-it

@@ -1,0 +1,50 @@
+schema_version: 1
+slug: granite-embedding-278m
+name: Granite Embedding 278M
+family: Granite-Embedding
+publisher: IBM
+category: embedding
+task: feature-extraction
+params_b: 0.278
+context_window: 512
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: ibm-granite/granite-embedding-278m
+hf_repo_gguf: ''
+ollama_tag: granite-embedding:278m
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'Granite Embedding 278M — Text embedding model for semantic search, RAG
+  and clustering. Family: Granite-Embedding, 278M parameters.'
+description_vi: 'Granite Embedding 278M — Mô hình embedding cho tìm kiếm ngữ nghĩa,
+  RAG và phân cụm. Họ: Granite-Embedding, 278M tham số.'
+upstream: https://huggingface.co/ibm-granite/granite-embedding-278m

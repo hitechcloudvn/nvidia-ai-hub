@@ -1,0 +1,42 @@
+schema_version: 1
+slug: parler-tts-880m
+name: Parler TTS 880M
+family: Parler-TTS
+publisher: huggingface
+category: tts
+task: text-to-speech
+params_b: 0.88
+context_window: 512
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: parler-tts/parler-tts-mini-v1
+hf_repo_gguf: ''
+ollama_tag: parler-tts:880m
+capabilities:
+- tts
+- voice-description
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'Parler TTS 880M — Speech synthesis model for natural voice generation.
+  Family: Parler-TTS, 880M parameters.'
+description_vi: 'Parler TTS 880M — Mô hình tổng hợp giọng nói tự nhiên. Họ: Parler-TTS,
+  880M tham số.'
+upstream: https://huggingface.co/parler-tts/parler-tts-mini-v1

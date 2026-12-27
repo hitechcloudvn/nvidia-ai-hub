@@ -1,0 +1,45 @@
+schema_version: 1
+slug: llama-guard-3-8b
+name: Llama Guard 3 8B
+family: Llama-Guard-3
+publisher: Meta
+category: safety
+task: text-classification
+params_b: 8.0
+context_window: 8192
+license: llama3.1
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: meta-llama/Llama-Guard-3-8B
+hf_repo_gguf: bartowski/Llama-Guard-3-8B-GGUF
+ollama_tag: llama-guard3:8b
+capabilities:
+- moderation
+- safety-classifier
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: 'Llama Guard 3 8B — Guardrail model for prompt safety, content moderation
+  and policy checks. Family: Llama-Guard-3, 8B parameters.'
+description_vi: 'Llama Guard 3 8B — Mô hình guardrail kiểm duyệt nội dung, an toàn
+  prompt và chính sách. Họ: Llama-Guard-3, 8B tham số.'
+upstream: https://huggingface.co/meta-llama/Llama-Guard-3-8B

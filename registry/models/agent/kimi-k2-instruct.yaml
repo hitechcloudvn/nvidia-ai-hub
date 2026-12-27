@@ -1,0 +1,54 @@
+schema_version: 1
+slug: kimi-k2-instruct
+name: Kimi K2 Instruct
+family: Kimi-K2
+publisher: Moonshot AI
+category: agent
+task: text-generation
+params_b: 1000.0
+context_window: 131072
+license: modified-mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: moonshotai/Kimi-K2-Instruct
+hf_repo_gguf: bartowski/Kimi-K2-Instruct-GGUF
+ollama_tag: kimi-k2:1t
+capabilities:
+- chat
+- tools
+- agent
+- reasoning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 1202
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: Kimi K2 Instruct — Tool-calling / function-calling model tuned for agents
+  and automation. From Moonshot AI.
+description_vi: Kimi K2 Instruct — Mô hình hỗ trợ gọi công cụ (function calling) cho
+  agent và tự động hóa. Từ Moonshot AI.
+upstream: https://huggingface.co/moonshotai/Kimi-K2-Instruct

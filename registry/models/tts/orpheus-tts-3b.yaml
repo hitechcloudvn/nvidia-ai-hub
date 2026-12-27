@@ -1,0 +1,44 @@
+schema_version: 1
+slug: orpheus-tts-3b
+name: Orpheus TTS 3B
+family: Orpheus-TTS
+publisher: CanopyAI
+category: tts
+task: text-to-speech
+params_b: 3.0
+context_window: 512
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: canopyai/Orpheus-TTS-0.1-Fast
+hf_repo_gguf: bartowski/Orpheus-TTS-0.1-Fast-GGUF
+ollama_tag: orpheus:3b
+capabilities:
+- tts
+- voice-cloning
+- emotive
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 6
+recommended_recipes:
+- ollama-runtime
+description: 'Orpheus TTS 3B — Speech synthesis model for natural voice generation.
+  Family: Orpheus-TTS, 3B parameters.'
+description_vi: 'Orpheus TTS 3B — Mô hình tổng hợp giọng nói tự nhiên. Họ: Orpheus-TTS,
+  3B tham số.'
+upstream: https://huggingface.co/canopyai/Orpheus-TTS-0.1-Fast

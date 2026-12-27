@@ -1,0 +1,54 @@
+schema_version: 1
+slug: gpt-oss-20b
+name: GPT-OSS 20B
+family: GPT-OSS
+publisher: OpenAI
+category: llm
+task: text-generation
+params_b: 21.0
+context_window: 131072
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: openai/gpt-oss-20b
+hf_repo_gguf: bartowski/openai_gpt-oss-20b-GGUF
+ollama_tag: gpt-oss:20b
+capabilities:
+- chat
+- tools
+- reasoning
+- hybrid-thinking
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 27
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: GPT-OSS 20B — General-purpose large language model for chat, summarization
+  and reasoning. From OpenAI.
+description_vi: GPT-OSS 20B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Từ OpenAI.
+upstream: https://huggingface.co/openai/gpt-oss-20b

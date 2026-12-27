@@ -1,0 +1,50 @@
+schema_version: 1
+slug: all-mpnet-base-v2
+name: all-mpnet-base-v2
+family: all-mpnet
+publisher: Sentence Transformers
+category: embedding
+task: feature-extraction
+params_b: 0.109
+context_window: 384
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: sentence-transformers/all-mpnet-base-v2
+hf_repo_gguf: ''
+ollama_tag: all-mpnet:latest
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: all-mpnet-base-v2 — Text embedding model for semantic search, RAG and
+  clustering. From Sentence Transformers.
+description_vi: all-mpnet-base-v2 — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG
+  và phân cụm. Từ Sentence Transformers.
+upstream: https://huggingface.co/sentence-transformers/all-mpnet-base-v2

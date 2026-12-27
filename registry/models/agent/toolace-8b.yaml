@@ -1,0 +1,51 @@
+schema_version: 1
+slug: toolace-8b
+name: ToolACE 8B
+family: ToolACE
+publisher: ToolACE
+category: agent
+task: text-generation
+params_b: 8.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Team-ACE/ToolACE-8B
+hf_repo_gguf: bartowski/ToolACE-8B-GGUF
+ollama_tag: toolace:8b
+capabilities:
+- chat
+- tools
+- function-calling
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: 'ToolACE 8B — Tool-calling / function-calling model tuned for agents
+  and automation. Family: ToolACE, 8B parameters.'
+description_vi: 'ToolACE 8B — Mô hình hỗ trợ gọi công cụ (function calling) cho agent
+  và tự động hóa. Họ: ToolACE, 8B tham số.'
+upstream: https://huggingface.co/Team-ACE/ToolACE-8B

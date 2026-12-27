@@ -1,0 +1,51 @@
+schema_version: 1
+slug: yi-1.5-34b-chat
+name: Yi 1.5 34B Chat
+family: Yi-1.5
+publisher: 01.AI
+category: llm
+task: text-generation
+params_b: 34.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: 01-ai/Yi-1.5-34B-Chat
+hf_repo_gguf: bartowski/Yi-1.5-34B-Chat-GGUF
+ollama_tag: yi1.5:34b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 43
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Yi 1.5 34B Chat — General-purpose large language model for chat, summarization
+  and reasoning. Family: Yi-1.5, 34B parameters.'
+description_vi: 'Yi 1.5 34B Chat — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Họ: Yi-1.5, 34B tham số.'
+upstream: https://huggingface.co/01-ai/Yi-1.5-34B-Chat

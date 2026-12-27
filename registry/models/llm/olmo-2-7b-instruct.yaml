@@ -1,0 +1,49 @@
+schema_version: 1
+slug: olmo-2-7b-instruct
+name: OLMo 2 7B Instruct
+family: OLMo-2
+publisher: AI2
+category: llm
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: allenai/OLMo-2--1124-Instruct
+hf_repo_gguf: bartowski/OLMo-2--1124-Instruct-GGUF
+ollama_tag: olmo2:7b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'OLMo 2 7B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: OLMo-2, 7B parameters.'
+description_vi: 'OLMo 2 7B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: OLMo-2, 7B tham số.'
+upstream: https://huggingface.co/allenai/OLMo-2--1124-Instruct

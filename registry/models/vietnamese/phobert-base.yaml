@@ -1,0 +1,47 @@
+schema_version: 1
+slug: phobert-base
+name: PhoBERT Base
+family: PhoBERT
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: null
+context_window: 256
+license: apache-2.0
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: vinai/phobert-base
+hf_repo_gguf: ''
+ollama_tag: phobert:base
+capabilities:
+- embedding
+- classification
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'PhoBERT Base — Vietnamese language model tuned for local NLP workloads.
+  Family: PhoBERT, Base parameters.'
+description_vi: 'PhoBERT Base — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP bản
+  địa. Họ: PhoBERT, Base tham số.'
+upstream: https://huggingface.co/vinai/phobert-base

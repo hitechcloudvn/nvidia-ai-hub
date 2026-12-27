@@ -1,0 +1,51 @@
+schema_version: 1
+slug: deepseek-r1-distill-qwen-32b
+name: DeepSeek R1 Distill Qwen 32B
+family: DeepSeek-R1-Distill-Qwen
+publisher: DeepSeek
+category: reasoning
+task: text-generation
+params_b: 32.0
+context_window: 65536
+license: mit
+languages:
+- en
+- zh
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
+hf_repo_gguf: bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF
+ollama_tag: deepseek-r1:32b
+capabilities:
+- chat
+- reasoning
+- math
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 40
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: 'DeepSeek R1 Distill Qwen 32B — Reasoning-tuned model with long chain-of-thought
+  for math, science and planning. Family: DeepSeek-R1-Distill-Qwen, 32B parameters.'
+description_vi: 'DeepSeek R1 Distill Qwen 32B — Mô hình tinh chỉnh suy luận chuỗi
+  tư duy dài cho toán, khoa học và lập kế hoạch. Họ: DeepSeek-R1-Distill-Qwen, 32B
+  tham số.'
+upstream: https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B

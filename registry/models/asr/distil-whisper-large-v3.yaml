@@ -1,0 +1,42 @@
+schema_version: 1
+slug: distil-whisper-large-v3
+name: Distil Whisper Large-v3
+family: Distil-Whisper
+publisher: Hugging Face
+category: asr
+task: automatic-speech-recognition
+params_b: null
+context_window: 448
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: distil-whisper/distil-large-v3
+hf_repo_gguf: ''
+ollama_tag: distil-whisper:large-v3
+capabilities:
+- asr
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Distil Whisper Large-v3 — Speech-to-text model for transcription and
+  voice pipelines. Family: Distil-Whisper, Large-v3 parameters.'
+description_vi: 'Distil Whisper Large-v3 — Mô hình chuyển giọng nói thành văn bản
+  cho bản ghi và pipeline giọng nói. Họ: Distil-Whisper, Large-v3 tham số.'
+upstream: https://huggingface.co/distil-whisper/distil-large-v3

@@ -7,12 +7,19 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from daemon.config import settings
+from daemon.config import HUB_VERSION, settings
 from daemon.db import init_db
-from daemon.routers import recipes, containers, models, system, remote_sessions
+from daemon.errors import register_error_handlers
+from daemon.routers import recipes, containers, models, system, remote_sessions, activity, model_registry, mcp
 from daemon.services.backup_service import resume_backup_restore_jobs
 from daemon.services.registry_service import load_recipes, get_recipes
-from daemon.services.docker_service import is_recipe_running, start_health_check
+from daemon.services.settings_service import list_autostart_slugs
+from daemon.services.docker_service import (
+    is_recipe_running,
+    launch_recipe,
+    start_health_check,
+    get_installed_slugs,
+)
 
 DIST_DIR = Path(settings.frontend_dist_path)
 
@@ -25,18 +32,44 @@ async def _check_running_readiness():
             await start_health_check(slug)
 
 
+async def _autostart_recipes():
+    """Launch installed recipes flagged for autostart after a host reboot."""
+    await asyncio.sleep(6)
+    try:
+        autostart_slugs = set(await list_autostart_slugs())
+    except Exception:
+        return
+    if not autostart_slugs:
+        return
+    try:
+        installed_slugs = await get_installed_slugs()
+    except Exception:
+        return
+    for slug in sorted(autostart_slugs & installed_slugs):
+        try:
+            if await is_recipe_running(slug):
+                continue
+            result = await launch_recipe(slug)
+            if result == "launched":
+                await start_health_check(slug)
+        except Exception:
+            # Autostart is best-effort; never block startup on one recipe.
+            continue
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await init_db()
     load_recipes()
     asyncio.create_task(_check_running_readiness())
+    asyncio.create_task(_autostart_recipes())
     models.start_hf_queue_worker()
     resume_backup_restore_jobs()
     yield
     await models.stop_hf_queue_worker()
 
 
-app = FastAPI(title="NVIDIA AI Hub by Pho Tue SoftWare Solutions JSC", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="NVIDIA AI Hub by Pho Tue SoftWare Solutions JSC", version=HUB_VERSION, lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
@@ -45,12 +78,17 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+register_error_handlers(app)
+
 # API and WebSocket routers first — order matters
 app.include_router(recipes.router)
 app.include_router(containers.router)
 app.include_router(models.router)
 app.include_router(system.router)
 app.include_router(remote_sessions.router)
+app.include_router(activity.router)
+app.include_router(model_registry.router)
+app.include_router(mcp.router)
 
 # Serve static assets (js, css, etc.) under /assets
 if DIST_DIR.is_dir():

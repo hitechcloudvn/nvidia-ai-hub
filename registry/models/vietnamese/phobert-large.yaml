@@ -1,0 +1,47 @@
+schema_version: 1
+slug: phobert-large
+name: PhoBERT Large
+family: PhoBERT
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: null
+context_window: 256
+license: apache-2.0
+languages:
+- vi
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: vinai/phobert-large
+hf_repo_gguf: ''
+ollama_tag: phobert:large
+capabilities:
+- embedding
+- classification
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'PhoBERT Large — Vietnamese language model tuned for local NLP workloads.
+  Family: PhoBERT, Large parameters.'
+description_vi: 'PhoBERT Large — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP
+  bản địa. Họ: PhoBERT, Large tham số.'
+upstream: https://huggingface.co/vinai/phobert-large

@@ -3,6 +3,8 @@ from pathlib import Path
 from pydantic import model_validator
 from pydantic_settings import BaseSettings
 
+HUB_VERSION = "4.3.0"
+
 
 class Settings(BaseSettings):
     port: int = 9000

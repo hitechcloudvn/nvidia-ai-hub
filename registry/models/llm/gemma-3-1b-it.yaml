@@ -1,0 +1,50 @@
+schema_version: 1
+slug: gemma-3-1b-it
+name: Gemma 3 1B it
+family: Gemma-3
+publisher: Google
+category: llm
+task: text-generation
+params_b: 1.0
+context_window: 131072
+license: gemma
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: google/gemma-3-1B-it
+hf_repo_gguf: google/gemma-3-1B-it-GGUF
+ollama_tag: gemma3:1b
+capabilities:
+- chat
+- multilingual
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Gemma 3 1B it — General-purpose large language model for chat, summarization
+  and reasoning. Family: Gemma-3, 1B parameters.'
+description_vi: 'Gemma 3 1B it — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Họ: Gemma-3, 1B tham số.'
+upstream: https://huggingface.co/google/gemma-3-1B-it

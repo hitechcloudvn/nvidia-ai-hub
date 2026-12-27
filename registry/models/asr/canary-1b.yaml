@@ -1,0 +1,47 @@
+schema_version: 1
+slug: canary-1b
+name: Canary 1B
+family: Canary
+publisher: NVIDIA
+category: asr
+task: automatic-speech-recognition
+params_b: 1.0
+context_window: 448
+license: cc-by-4.0
+languages:
+- en
+- de
+- es
+- fr
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nvidia/canary-1b
+hf_repo_gguf: ''
+ollama_tag: canary:1b
+capabilities:
+- asr
+- translation
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Canary 1B — Speech-to-text model for transcription and voice pipelines.
+  Family: Canary, 1B parameters.'
+description_vi: 'Canary 1B — Mô hình chuyển giọng nói thành văn bản cho bản ghi và
+  pipeline giọng nói. Họ: Canary, 1B tham số.'
+upstream: https://huggingface.co/nvidia/canary-1b

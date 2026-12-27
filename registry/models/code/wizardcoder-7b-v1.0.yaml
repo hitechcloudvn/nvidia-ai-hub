@@ -1,0 +1,49 @@
+schema_version: 1
+slug: wizardcoder-7b-v1.0
+name: WizardCoder 7B V1.0
+family: WizardCoder
+publisher: WizardLM
+category: code
+task: code-generation
+params_b: 7.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: WizardLM/WizardCoder--Python--V1.0
+hf_repo_gguf: bartowski/WizardCoder--Python--V1.0-GGUF
+ollama_tag: wizardcoder:7b
+capabilities:
+- chat
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'WizardCoder 7B V1.0 — Code-focused model for generation, completion,
+  refactoring and debugging. Family: WizardCoder, 7B parameters.'
+description_vi: 'WizardCoder 7B V1.0 — Mô hình chuyên về sinh code, hoàn thiện, tái
+  cấu trúc và gỡ lỗi. Họ: WizardCoder, 7B tham số.'
+upstream: https://huggingface.co/WizardLM/WizardCoder--Python--V1.0

@@ -1,0 +1,43 @@
+schema_version: 1
+slug: shieldgemma-2b-it
+name: ShieldGemma 2B it
+family: ShieldGemma
+publisher: Google
+category: safety
+task: text-classification
+params_b: 2.0
+context_window: 8192
+license: gemma
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: google/shieldgemma-2B-it
+hf_repo_gguf: bartowski/shieldgemma-2B-it-GGUF
+ollama_tag: shieldgemma:2b
+capabilities:
+- moderation
+- safety-classifier
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: 'ShieldGemma 2B it — Guardrail model for prompt safety, content moderation
+  and policy checks. Family: ShieldGemma, 2B parameters.'
+description_vi: 'ShieldGemma 2B it — Mô hình guardrail kiểm duyệt nội dung, an toàn
+  prompt và chính sách. Họ: ShieldGemma, 2B tham số.'
+upstream: https://huggingface.co/google/shieldgemma-2B-it

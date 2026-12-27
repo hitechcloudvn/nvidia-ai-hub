@@ -1,0 +1,50 @@
+schema_version: 1
+slug: codestral-22b
+name: Codestral 22B
+family: Codestral
+publisher: Mistral AI
+category: code
+task: code-generation
+params_b: 22.0
+context_window: 32768
+license: apache-2.0
+languages:
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: mistralai/Codestral--22B-v0.1
+hf_repo_gguf: bartowski/Codestral--22B-v0.1-GGUF
+ollama_tag: codestral:22b
+capabilities:
+- code
+- fill-in-middle
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 28
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'Codestral 22B — Code-focused model for generation, completion, refactoring
+  and debugging. Family: Codestral, 22B parameters.'
+description_vi: 'Codestral 22B — Mô hình chuyên về sinh code, hoàn thiện, tái cấu
+  trúc và gỡ lỗi. Họ: Codestral, 22B tham số.'
+upstream: https://huggingface.co/mistralai/Codestral--22B-v0.1

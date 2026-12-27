@@ -1,0 +1,44 @@
+schema_version: 1
+slug: shieldgemma-27b-it
+name: ShieldGemma 27B it
+family: ShieldGemma
+publisher: Google
+category: safety
+task: text-classification
+params_b: 27.0
+context_window: 8192
+license: gemma
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: google/shieldgemma-27B-it
+hf_repo_gguf: bartowski/shieldgemma-27B-it-GGUF
+ollama_tag: shieldgemma:27b
+capabilities:
+- moderation
+- safety-classifier
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 34
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: 'ShieldGemma 27B it — Guardrail model for prompt safety, content moderation
+  and policy checks. Family: ShieldGemma, 27B parameters.'
+description_vi: 'ShieldGemma 27B it — Mô hình guardrail kiểm duyệt nội dung, an toàn
+  prompt và chính sách. Họ: ShieldGemma, 27B tham số.'
+upstream: https://huggingface.co/google/shieldgemma-27B-it

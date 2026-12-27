@@ -1,0 +1,51 @@
+schema_version: 1
+slug: firefunction-9b-v2
+name: FireFunction 9B V2
+family: FireFunction
+publisher: Fireworks
+category: agent
+task: text-generation
+params_b: 9.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: fireworks-ai/firefunction-v2
+hf_repo_gguf: bartowski/firefunction-v2-GGUF
+ollama_tag: firefunction-v2:9b
+capabilities:
+- chat
+- tools
+- function-calling
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 13
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: 'FireFunction 9B V2 — Tool-calling / function-calling model tuned for
+  agents and automation. Family: FireFunction, 9B parameters.'
+description_vi: 'FireFunction 9B V2 — Mô hình hỗ trợ gọi công cụ (function calling)
+  cho agent và tự động hóa. Họ: FireFunction, 9B tham số.'
+upstream: https://huggingface.co/fireworks-ai/firefunction-v2

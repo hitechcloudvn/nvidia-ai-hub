@@ -1,0 +1,52 @@
+schema_version: 1
+slug: gte-7b-instruct
+name: GTE 7B instruct
+family: GTE
+publisher: Alibaba
+category: embedding
+task: feature-extraction
+params_b: 7.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Alibaba-NLP/gte-Qwen2-7b-instruct
+hf_repo_gguf: ''
+ollama_tag: gte-qwen2:7b
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 10
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'GTE 7B instruct — Text embedding model for semantic search, RAG and
+  clustering. Family: GTE, 7B parameters.'
+description_vi: 'GTE 7B instruct — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG và
+  phân cụm. Họ: GTE, 7B tham số.'
+upstream: https://huggingface.co/Alibaba-NLP/gte-Qwen2-7b-instruct

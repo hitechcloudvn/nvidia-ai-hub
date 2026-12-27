@@ -1,0 +1,54 @@
+schema_version: 1
+slug: qwen3-coder-30b-a3b-instruct
+name: Qwen3 Coder 30B A3B Instruct
+family: Qwen3-Coder
+publisher: Qwen
+category: code
+task: code-generation
+params_b: 30.5
+context_window: 262144
+license: apache-2.0
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: Qwen/Qwen3-Coder-30B-A3B-Instruct
+hf_repo_gguf: Qwen/Qwen3-Coder-30B-A3B-Instruct-GGUF
+ollama_tag: qwen3-coder:30b
+capabilities:
+- chat
+- code
+- tools
+- agent
+- fill-in-middle
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 39
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: Qwen3 Coder 30B A3B Instruct — Code-focused model for generation, completion,
+  refactoring and debugging. From Qwen.
+description_vi: Qwen3 Coder 30B A3B Instruct — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Từ Qwen.
+upstream: https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct

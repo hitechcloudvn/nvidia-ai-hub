@@ -1,0 +1,44 @@
+schema_version: 1
+slug: xtts-v2-467m
+name: XTTS v2 467M
+family: XTTS-v2
+publisher: Coqui
+category: tts
+task: text-to-speech
+params_b: 0.467
+context_window: 512
+license: cpml
+languages:
+- en
+- vi
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: coqui/XTTS-v2
+hf_repo_gguf: ''
+ollama_tag: xtts:467m
+capabilities:
+- tts
+- voice-cloning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'XTTS v2 467M — Speech synthesis model for natural voice generation.
+  Family: XTTS-v2, 467M parameters.'
+description_vi: 'XTTS v2 467M — Mô hình tổng hợp giọng nói tự nhiên. Họ: XTTS-v2,
+  467M tham số.'
+upstream: https://huggingface.co/coqui/XTTS-v2

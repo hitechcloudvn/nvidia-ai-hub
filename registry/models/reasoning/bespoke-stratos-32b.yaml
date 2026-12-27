@@ -1,0 +1,49 @@
+schema_version: 1
+slug: bespoke-stratos-32b
+name: Bespoke Stratos 32B
+family: Bespoke-Stratos
+publisher: Bespoke Labs
+category: reasoning
+task: text-generation
+params_b: 32.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: bespokelabs/Bespoke-Stratos-32B
+hf_repo_gguf: bartowski/Bespoke-Stratos-32B-GGUF
+ollama_tag: stratos:32b
+capabilities:
+- chat
+- reasoning
+- math
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 40
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: Bespoke Stratos 32B — Reasoning-tuned model with long chain-of-thought
+  for math, science and planning. From Bespoke Labs.
+description_vi: Bespoke Stratos 32B — Mô hình tinh chỉnh suy luận chuỗi tư duy dài
+  cho toán, khoa học và lập kế hoạch. Từ Bespoke Labs.
+upstream: https://huggingface.co/bespokelabs/Bespoke-Stratos-32B

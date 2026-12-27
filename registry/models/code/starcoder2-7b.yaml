@@ -1,0 +1,48 @@
+schema_version: 1
+slug: starcoder2-7b
+name: StarCoder2 7B
+family: StarCoder2
+publisher: BigCode
+category: code
+task: code-generation
+params_b: 7.0
+context_window: 16384
+license: bigcode-openrail-m
+languages:
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: bigcode/starcoder2-7B
+hf_repo_gguf: bartowski/starcoder2-7B-GGUF
+ollama_tag: starcoder2:7b
+capabilities:
+- code
+- fill-in-middle
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'StarCoder2 7B — Code-focused model for generation, completion, refactoring
+  and debugging. Family: StarCoder2, 7B parameters.'
+description_vi: 'StarCoder2 7B — Mô hình chuyên về sinh code, hoàn thiện, tái cấu
+  trúc và gỡ lỗi. Họ: StarCoder2, 7B tham số.'
+upstream: https://huggingface.co/bigcode/starcoder2-7B

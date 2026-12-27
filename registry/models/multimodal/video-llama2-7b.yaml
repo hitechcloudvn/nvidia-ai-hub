@@ -1,0 +1,50 @@
+schema_version: 1
+slug: video-llama2-7b
+name: VideoLLaMA2 7B
+family: VideoLLaMA2
+publisher: DAMO-NLP-SG
+category: multimodal
+task: video-text-to-text
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: DAMO-NLP-SG/VideoLLaMA2-7B
+hf_repo_gguf: ''
+ollama_tag: video-llama2:7b
+capabilities:
+- chat
+- vision
+- video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: VideoLLaMA2 7B — Multimodal model handling text, image, audio or video
+  together. From DAMO-NLP-SG.
+description_vi: VideoLLaMA2 7B — Mô hình đa phương thức xử lý text, ảnh, âm thanh
+  hoặc video. Từ DAMO-NLP-SG.
+upstream: https://huggingface.co/DAMO-NLP-SG/VideoLLaMA2-7B

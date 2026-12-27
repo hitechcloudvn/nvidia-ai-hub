@@ -1,0 +1,49 @@
+schema_version: 1
+slug: opencoder-1.5b-instruct
+name: OpenCoder 1.5B Instruct
+family: OpenCoder
+publisher: OpenCoder
+category: code
+task: code-generation
+params_b: 1.5
+context_window: 16384
+license: apache-2.0
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: infly/OpenCoder-1.5B-Instruct
+hf_repo_gguf: bartowski/OpenCoder-1.5B-Instruct-GGUF
+ollama_tag: opencoder:1.5b
+capabilities:
+- chat
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'OpenCoder 1.5B Instruct — Code-focused model for generation, completion,
+  refactoring and debugging. Family: OpenCoder, 1.5B parameters.'
+description_vi: 'OpenCoder 1.5B Instruct — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Họ: OpenCoder, 1.5B tham số.'
+upstream: https://huggingface.co/infly/OpenCoder-1.5B-Instruct

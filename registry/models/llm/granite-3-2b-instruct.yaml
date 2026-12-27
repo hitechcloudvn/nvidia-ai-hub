@@ -1,0 +1,51 @@
+schema_version: 1
+slug: granite-3-2b-instruct
+name: Granite 3 2B Instruct
+family: Granite-3
+publisher: IBM
+category: llm
+task: text-generation
+params_b: 2.0
+context_window: 131072
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: ibm-granite/granite-3.3-2B-Instruct
+hf_repo_gguf: bartowski/granite-3.3-2B-Instruct-GGUF
+ollama_tag: granite3.3:2b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Granite 3 2B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Granite-3, 2B parameters.'
+description_vi: 'Granite 3 2B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Granite-3, 2B tham số.'
+upstream: https://huggingface.co/ibm-granite/granite-3.3-2B-Instruct

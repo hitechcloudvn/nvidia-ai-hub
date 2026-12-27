@@ -1,0 +1,50 @@
+schema_version: 1
+slug: stella-400m-en-v5
+name: Stella 400M en v5
+family: Stella
+publisher: dunzhang
+category: embedding
+task: feature-extraction
+params_b: 0.4
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: dunzhang/stella_en_400m_v5
+hf_repo_gguf: ''
+ollama_tag: stella:400m
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'Stella 400M en v5 — Text embedding model for semantic search, RAG and
+  clustering. Family: Stella, 400M parameters.'
+description_vi: 'Stella 400M en v5 — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG
+  và phân cụm. Họ: Stella, 400M tham số.'
+upstream: https://huggingface.co/dunzhang/stella_en_400m_v5

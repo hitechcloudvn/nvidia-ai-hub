@@ -1,0 +1,49 @@
+schema_version: 1
+slug: ultravox-8b
+name: Ultravox 8B
+family: Ultravox
+publisher: fixie-ai
+category: multimodal
+task: multimodal
+params_b: 8.0
+context_window: 8192
+license: mit
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: fixie-ai/ultravox-v0_5-llama-3_1-8b
+hf_repo_gguf: bartowski/ultravox-v0_5-llama-3_1-8b-GGUF
+ollama_tag: ultravox:8b
+capabilities:
+- chat
+- audio
+- voice
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Ultravox 8B — Multimodal model handling text, image, audio or video
+  together. Family: Ultravox, 8B parameters.'
+description_vi: 'Ultravox 8B — Mô hình đa phương thức xử lý text, ảnh, âm thanh hoặc
+  video. Họ: Ultravox, 8B tham số.'
+upstream: https://huggingface.co/fixie-ai/ultravox-v0_5-llama-3_1-8b

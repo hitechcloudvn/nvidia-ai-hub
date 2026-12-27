@@ -1,0 +1,44 @@
+schema_version: 1
+slug: wildguard-7b
+name: WildGuard 7B
+family: WildGuard
+publisher: AI2
+category: safety
+task: text-classification
+params_b: 7.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: allenai/wildguard
+hf_repo_gguf: bartowski/wildguard-GGUF
+ollama_tag: wildguard:7b
+capabilities:
+- moderation
+- safety-classifier
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: 'WildGuard 7B — Guardrail model for prompt safety, content moderation
+  and policy checks. Family: WildGuard, 7B parameters.'
+description_vi: 'WildGuard 7B — Mô hình guardrail kiểm duyệt nội dung, an toàn prompt
+  và chính sách. Họ: WildGuard, 7B tham số.'
+upstream: https://huggingface.co/allenai/wildguard

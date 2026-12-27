@@ -1,0 +1,55 @@
+schema_version: 1
+slug: qwen3-next-80b-a3b
+name: Qwen3 Next 80B A3B
+family: Qwen3-Next
+publisher: Qwen
+category: llm
+task: text-generation
+params_b: 80.0
+context_window: 262144
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: Qwen/Qwen3-Next-80B-A3B-Instruct
+hf_repo_gguf: Qwen/Qwen3-Next-80B-A3B-Instruct-GGUF
+ollama_tag: qwen3-next:80b
+capabilities:
+- chat
+- tools
+- reasoning
+- long-context
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 98
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: Qwen3 Next 80B A3B — General-purpose large language model for chat, summarization
+  and reasoning. From Qwen.
+description_vi: Qwen3 Next 80B A3B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Từ Qwen.
+upstream: https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct

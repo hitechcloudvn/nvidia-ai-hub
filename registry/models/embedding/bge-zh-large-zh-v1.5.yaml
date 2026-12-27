@@ -1,0 +1,47 @@
+schema_version: 1
+slug: bge-zh-large-zh-v1.5
+name: BGE ZH Large zh v1.5
+family: BGE-ZH
+publisher: BAAI
+category: embedding
+task: feature-extraction
+params_b: null
+context_window: 512
+license: mit
+languages:
+- zh
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: BAAI/bge-large-zh-v1.5
+hf_repo_gguf: ''
+ollama_tag: bge-large-zh:latest
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'BGE ZH Large zh v1.5 — Text embedding model for semantic search, RAG
+  and clustering. Family: BGE-ZH, Large parameters.'
+description_vi: 'BGE ZH Large zh v1.5 — Mô hình embedding cho tìm kiếm ngữ nghĩa,
+  RAG và phân cụm. Họ: BGE-ZH, Large tham số.'
+upstream: https://huggingface.co/BAAI/bge-large-zh-v1.5

@@ -1,0 +1,49 @@
+schema_version: 1
+slug: openthinker-32b
+name: OpenThinker 32B
+family: OpenThinker
+publisher: OpenThoughts
+category: reasoning
+task: text-generation
+params_b: 32.0
+context_window: 65536
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: open-thoughts/OpenThinker-32B
+hf_repo_gguf: bartowski/OpenThinker-32B-GGUF
+ollama_tag: openthinker:32b
+capabilities:
+- chat
+- reasoning
+- math
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 40
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: 'OpenThinker 32B — Reasoning-tuned model with long chain-of-thought for
+  math, science and planning. Family: OpenThinker, 32B parameters.'
+description_vi: 'OpenThinker 32B — Mô hình tinh chỉnh suy luận chuỗi tư duy dài cho
+  toán, khoa học và lập kế hoạch. Họ: OpenThinker, 32B tham số.'
+upstream: https://huggingface.co/open-thoughts/OpenThinker-32B

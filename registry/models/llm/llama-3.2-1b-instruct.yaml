@@ -1,0 +1,51 @@
+schema_version: 1
+slug: llama-3.2-1b-instruct
+name: Llama 3.2 1B Instruct
+family: Llama-3.2
+publisher: Meta
+category: llm
+task: text-generation
+params_b: 1.0
+context_window: 131072
+license: llama3.2
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: meta-llama/Llama-3.2-1B-Instruct
+hf_repo_gguf: bartowski/Llama-3.2-1B-Instruct-GGUF
+ollama_tag: llama3.2:1b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Llama 3.2 1B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Llama-3.2, 1B parameters.'
+description_vi: 'Llama 3.2 1B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Llama-3.2, 1B tham số.'
+upstream: https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct

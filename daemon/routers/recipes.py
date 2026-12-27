@@ -6,6 +6,7 @@ from pydantic import BaseModel, Field
 
 from daemon.db import get_db
 from daemon.models.recipe import Recipe, RecipeCommunitySummary, RecipeCommunityTip, RecipeSummary
+from daemon.services import activity_service
 from daemon.services.registry_service import get_recipes, get_recipe, get_recipe_dir, get_registry_delta, sync_registry
 from daemon.services.community_service import community_yaml_path_for_slug, export_recipe_community_yaml
 from daemon.services.sync_export import build_platform_exports
@@ -104,7 +105,16 @@ async def registry_status():
 
 @router.post("/registry/sync")
 async def registry_sync():
-    return sync_registry()
+    result = sync_registry()
+    changed = result.get("changed_recipe_count") or len(result.get("changed_recipe_slugs") or [])
+    await activity_service.record_activity(
+        "registry_sync",
+        None,
+        "success",
+        f"Registry synced ({changed} changed recipes)",
+        meta={"changed": changed},
+    )
+    return result
 
 
 def _set_runtime_env_path(recipe: Recipe) -> None:

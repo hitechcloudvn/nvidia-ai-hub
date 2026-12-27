@@ -1,0 +1,49 @@
+schema_version: 1
+slug: ultravox-70b
+name: Ultravox 70B
+family: Ultravox
+publisher: fixie-ai
+category: multimodal
+task: multimodal
+params_b: 70.0
+context_window: 8192
+license: mit
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: fixie-ai/ultravox-v0_5-llama-3_3-70b
+hf_repo_gguf: bartowski/ultravox-v0_5-llama-3_3-70b-GGUF
+ollama_tag: ultravox:70b
+capabilities:
+- chat
+- audio
+- voice
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 86
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Ultravox 70B — Multimodal model handling text, image, audio or video
+  together. Family: Ultravox, 70B parameters.'
+description_vi: 'Ultravox 70B — Mô hình đa phương thức xử lý text, ảnh, âm thanh hoặc
+  video. Họ: Ultravox, 70B tham số.'
+upstream: https://huggingface.co/fixie-ai/ultravox-v0_5-llama-3_3-70b

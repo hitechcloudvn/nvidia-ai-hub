@@ -1,0 +1,51 @@
+schema_version: 1
+slug: phogpt-7b-instruct
+name: PhoGPT 7B Instruct
+family: PhoGPT
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- vi
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: vinai/PhoGPT--7B-Instruct
+hf_repo_gguf: vinai/PhoGPT--7B-Instruct-GGUF
+ollama_tag: phogpt:7b
+capabilities:
+- chat
+- vi
+- json-mode
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-structured-output
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'PhoGPT 7B Instruct — Vietnamese language model tuned for local NLP workloads.
+  Family: PhoGPT, 7B parameters.'
+description_vi: 'PhoGPT 7B Instruct — Mô hình tiếng Việt tinh chỉnh cho các tác vụ
+  NLP bản địa. Họ: PhoGPT, 7B tham số.'
+upstream: https://huggingface.co/vinai/PhoGPT--7B-Instruct

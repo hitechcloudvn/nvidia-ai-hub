@@ -1,0 +1,43 @@
+schema_version: 1
+slug: bark-1.2b
+name: Bark 1.2B
+family: Bark
+publisher: Suno
+category: tts
+task: text-to-speech
+params_b: 1.2
+context_window: 512
+license: cc-by-nc-4.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: suno/bark
+hf_repo_gguf: ''
+ollama_tag: bark:1.2b
+capabilities:
+- tts
+- sound-effects
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'Bark 1.2B — Speech synthesis model for natural voice generation. Family:
+  Bark, 1.2B parameters.'
+description_vi: 'Bark 1.2B — Mô hình tổng hợp giọng nói tự nhiên. Họ: Bark, 1.2B tham
+  số.'
+upstream: https://huggingface.co/suno/bark

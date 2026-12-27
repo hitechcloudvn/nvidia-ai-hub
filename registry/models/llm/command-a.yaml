@@ -1,0 +1,54 @@
+schema_version: 1
+slug: command-a
+name: Command A
+family: Command-A
+publisher: Cohere
+category: llm
+task: text-generation
+params_b: 111.0
+context_window: 256000
+license: cc-by-nc-4.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: CohereForAI/command-a-03-2025
+hf_repo_gguf: bartowski/command-a-03-2025-GGUF
+ollama_tag: command-a:111b
+capabilities:
+- chat
+- tools
+- rag
+- multilingual
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 135
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: Command A — General-purpose large language model for chat, summarization
+  and reasoning. From Cohere.
+description_vi: Command A — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt và
+  suy luận. Từ Cohere.
+upstream: https://huggingface.co/CohereForAI/command-a-03-2025

@@ -1,0 +1,49 @@
+schema_version: 1
+slug: mixtral-8x22b-instruct
+name: Mixtral 8x22B Instruct
+family: Mixtral
+publisher: Mistral AI
+category: llm
+task: text-generation
+params_b: null
+context_window: 65536
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: mistralai/Mixtral-8x22B-Instruct
+hf_repo_gguf: bartowski/Mixtral-8x22B-Instruct-GGUF
+ollama_tag: mixtral:8x22b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Mixtral 8x22B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Mixtral, 8x22B parameters.'
+description_vi: 'Mixtral 8x22B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Mixtral, 8x22B tham số.'
+upstream: https://huggingface.co/mistralai/Mixtral-8x22B-Instruct

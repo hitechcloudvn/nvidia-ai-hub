@@ -1,0 +1,53 @@
+schema_version: 1
+slug: command-r-7b
+name: Command R 7B
+family: Command-R
+publisher: Cohere
+category: llm
+task: text-generation
+params_b: 7.0
+context_window: 131072
+license: cc-by-nc-4.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: CohereForAI/c4ai-command-r-7b
+hf_repo_gguf: bartowski/c4ai-command-r-7b-GGUF
+ollama_tag: command-r:7b
+capabilities:
+- chat
+- tools
+- rag
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Command R 7B — General-purpose large language model for chat, summarization
+  and reasoning. Family: Command-R, 7B parameters.'
+description_vi: 'Command R 7B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Họ: Command-R, 7B tham số.'
+upstream: https://huggingface.co/CohereForAI/c4ai-command-r-7b

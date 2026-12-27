@@ -1,0 +1,47 @@
+schema_version: 1
+slug: bge-reranker-base
+name: BGE Reranker Base
+family: BGE-Reranker
+publisher: BAAI
+category: rerank
+task: text-ranking
+params_b: null
+context_window: 512
+license: mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: BAAI/bge-reranker-base
+hf_repo_gguf: ''
+ollama_tag: bge-reranker:base
+capabilities:
+- rerank
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-rerank
+- tei-rerank
+api_compat:
+- ollama
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- haystack-studio
+- llamaindex-starter
+description: 'BGE Reranker Base — Reranking model to improve retrieval precision in
+  RAG pipelines. Family: BGE-Reranker, Base parameters.'
+description_vi: 'BGE Reranker Base — Mô hình rerank tăng độ chính xác truy vấn trong
+  pipeline RAG. Họ: BGE-Reranker, Base tham số.'
+upstream: https://huggingface.co/BAAI/bge-reranker-base

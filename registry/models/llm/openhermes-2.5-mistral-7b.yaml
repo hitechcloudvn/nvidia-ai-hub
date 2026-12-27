@@ -1,0 +1,52 @@
+schema_version: 1
+slug: openhermes-2.5-mistral-7b
+name: OpenHermes 2.5 Mistral 7B
+family: OpenHermes
+publisher: Teknium
+category: llm
+task: text-generation
+params_b: 7.2
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: teknium/OpenHermes-2.5-Mistral-7B
+hf_repo_gguf: bartowski/OpenHermes-2.5-Mistral-7B-GGUF
+ollama_tag: openhermes2.5:7b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 11
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: OpenHermes 2.5 Mistral 7B — General-purpose large language model for
+  chat, summarization and reasoning. From Teknium.
+description_vi: OpenHermes 2.5 Mistral 7B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Từ Teknium.
+upstream: https://huggingface.co/teknium/OpenHermes-2.5-Mistral-7B

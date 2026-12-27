@@ -1,0 +1,50 @@
+schema_version: 1
+slug: opencoder-8b-instruct
+name: OpenCoder 8B Instruct
+family: OpenCoder
+publisher: OpenCoder
+category: code
+task: code-generation
+params_b: 8.0
+context_window: 16384
+license: apache-2.0
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: infly/OpenCoder-8B-Instruct
+hf_repo_gguf: bartowski/OpenCoder-8B-Instruct-GGUF
+ollama_tag: opencoder:8b
+capabilities:
+- chat
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'OpenCoder 8B Instruct — Code-focused model for generation, completion,
+  refactoring and debugging. Family: OpenCoder, 8B parameters.'
+description_vi: 'OpenCoder 8B Instruct — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Họ: OpenCoder, 8B tham số.'
+upstream: https://huggingface.co/infly/OpenCoder-8B-Instruct

@@ -1,0 +1,47 @@
+schema_version: 1
+slug: lexilaw-6b
+name: LexiLaw 6B
+family: LexiLaw
+publisher: LexiLaw
+category: domain
+task: text-generation
+params_b: 6.0
+context_window: 8192
+license: apache-2.0
+languages:
+- zh
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: LexiLaw/LexiLaw-6B
+hf_repo_gguf: ''
+ollama_tag: lexilaw:6b
+capabilities:
+- chat
+- legal
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 9
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'LexiLaw 6B — Domain-specialized model (medical, finance, legal, science).
+  Family: LexiLaw, 6B parameters.'
+description_vi: 'LexiLaw 6B — Mô hình chuyên ngành (y tế, tài chính, pháp lý, khoa
+  học). Họ: LexiLaw, 6B tham số.'
+upstream: https://huggingface.co/LexiLaw/LexiLaw-6B

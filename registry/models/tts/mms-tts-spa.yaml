@@ -1,0 +1,44 @@
+schema_version: 1
+slug: mms-tts-spa
+name: MMS-TTS (spa)
+family: MMS-TTS
+publisher: Facebook
+category: tts
+task: text-to-speech
+params_b: 0.12
+context_window: 512
+license: cc-by-nc-4.0
+languages:
+- en
+- vi
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: facebook/mms-tts-spa
+hf_repo_gguf: ''
+ollama_tag: ''
+capabilities:
+- tts
+- multilingual
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'MMS-TTS (spa) — Speech synthesis model for natural voice generation.
+  Family: MMS-TTS, 120M parameters.'
+description_vi: 'MMS-TTS (spa) — Mô hình tổng hợp giọng nói tự nhiên. Họ: MMS-TTS,
+  120M tham số.'
+upstream: https://huggingface.co/facebook/mms-tts-spa

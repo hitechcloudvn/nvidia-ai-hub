@@ -1,0 +1,42 @@
+schema_version: 1
+slug: styletts2-250m
+name: StyleTTS2 250M
+family: StyleTTS2
+publisher: yl4579
+category: tts
+task: text-to-speech
+params_b: 0.25
+context_window: 512
+license: mit
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: yl4579/StyleTTS2
+hf_repo_gguf: ''
+ollama_tag: styletts2:250m
+capabilities:
+- tts
+- voice-cloning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-speech
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+description: 'StyleTTS2 250M — Speech synthesis model for natural voice generation.
+  Family: StyleTTS2, 250M parameters.'
+description_vi: 'StyleTTS2 250M — Mô hình tổng hợp giọng nói tự nhiên. Họ: StyleTTS2,
+  250M tham số.'
+upstream: https://huggingface.co/yl4579/StyleTTS2

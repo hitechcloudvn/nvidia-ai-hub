@@ -1,0 +1,49 @@
+schema_version: 1
+slug: vicuna-7b-v1.5
+name: Vicuna 7B v1.5
+family: Vicuna
+publisher: LMSYS
+category: llm
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: llama2
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: lmsys/vicuna-7B-v1.5
+hf_repo_gguf: bartowski/vicuna-7B-v1.5-GGUF
+ollama_tag: vicuna:7b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Vicuna 7B v1.5 — General-purpose large language model for chat, summarization
+  and reasoning. Family: Vicuna, 7B parameters.'
+description_vi: 'Vicuna 7B v1.5 — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Họ: Vicuna, 7B tham số.'
+upstream: https://huggingface.co/lmsys/vicuna-7B-v1.5

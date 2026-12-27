@@ -1,0 +1,49 @@
+schema_version: 1
+slug: rankgemma-27b
+name: RankGemma 27B
+family: RankGemma
+publisher: Google
+category: rerank
+task: text-ranking
+params_b: 27.0
+context_window: 8192
+license: gemma
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: google/rankgemma-27b-mcs
+hf_repo_gguf: ''
+ollama_tag: rankgemma:27b
+capabilities:
+- rerank
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-rerank
+- tei-rerank
+api_compat:
+- ollama
+- tei
+- infinity
+min_gpu_ram_gb: 34
+recommended_recipes:
+- infinity-embeddings-runtime
+- haystack-studio
+- llamaindex-starter
+description: 'RankGemma 27B — Reranking model to improve retrieval precision in RAG
+  pipelines. Family: RankGemma, 27B parameters.'
+description_vi: 'RankGemma 27B — Mô hình rerank tăng độ chính xác truy vấn trong pipeline
+  RAG. Họ: RankGemma, 27B tham số.'
+upstream: https://huggingface.co/google/rankgemma-27b-mcs

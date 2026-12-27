@@ -1,0 +1,48 @@
+schema_version: 1
+slug: fintral-7b-instruct
+name: FinTral 7B Instruct
+family: FinTral
+publisher: FinTral
+category: domain
+task: text-generation
+params_b: 7.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: TheFinAI/FinTral-7B-Instruct
+hf_repo_gguf: bartowski/FinTral-7B-Instruct-GGUF
+ollama_tag: fintral:7b
+capabilities:
+- chat
+- finance
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'FinTral 7B Instruct — Domain-specialized model (medical, finance, legal,
+  science). Family: FinTral, 7B parameters.'
+description_vi: 'FinTral 7B Instruct — Mô hình chuyên ngành (y tế, tài chính, pháp
+  lý, khoa học). Họ: FinTral, 7B tham số.'
+upstream: https://huggingface.co/TheFinAI/FinTral-7B-Instruct

@@ -1,0 +1,48 @@
+schema_version: 1
+slug: whisper-large-v3-turbo-vietnamese
+name: Whisper Large v3 Turbo (Vietnamese tuned)
+family: Whisper
+publisher: Community
+category: asr
+task: automatic-speech-recognition
+params_b: 809.0
+context_window: 448
+license: apache-2.0
+languages:
+- vi
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: openai/whisper-large-v3-turbo
+hf_repo_gguf: ''
+ollama_tag: whisper:large-v3-turbo-vi
+capabilities:
+- asr
+- vi
+- translation
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 973
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: Whisper Large v3 Turbo (Vietnamese tuned) — Speech-to-text model for
+  transcription and voice pipelines. From Community.
+description_vi: Whisper Large v3 Turbo (Vietnamese tuned) — Mô hình chuyển giọng nói
+  thành văn bản cho bản ghi và pipeline giọng nói. Từ Community.
+upstream: https://huggingface.co/openai/whisper-large-v3-turbo

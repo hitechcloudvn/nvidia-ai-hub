@@ -1,0 +1,50 @@
+schema_version: 1
+slug: aya-expanse-32b
+name: Aya Expanse 32B
+family: Aya-Expanse
+publisher: CohereForAI
+category: llm
+task: text-generation
+params_b: 32.0
+context_window: 8192
+license: cc-by-nc-4.0
+languages:
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: CohereForAI/aya-expanse-32B
+hf_repo_gguf: bartowski/aya-expanse-32B-GGUF
+ollama_tag: aya-expanse:32b
+capabilities:
+- chat
+- multilingual
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 40
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Aya Expanse 32B — General-purpose large language model for chat, summarization
+  and reasoning. Family: Aya-Expanse, 32B parameters.'
+description_vi: 'Aya Expanse 32B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Họ: Aya-Expanse, 32B tham số.'
+upstream: https://huggingface.co/CohereForAI/aya-expanse-32B

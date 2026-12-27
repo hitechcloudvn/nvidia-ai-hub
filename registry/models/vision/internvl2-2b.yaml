@@ -1,0 +1,51 @@
+schema_version: 1
+slug: internvl2-2b
+name: InternVL2 2B
+family: InternVL2
+publisher: Shanghai AI Lab
+category: vision
+task: image-text-to-text
+params_b: 2.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: OpenGVLab/InternVL2-2B
+hf_repo_gguf: bartowski/InternVL2-2B-GGUF
+ollama_tag: internvl2:2b
+capabilities:
+- chat
+- vision
+- ocr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'InternVL2 2B — Vision-language model for image understanding, OCR and
+  visual Q&A. Family: InternVL2, 2B parameters.'
+description_vi: 'InternVL2 2B — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và hỏi
+  đáp hình ảnh. Họ: InternVL2, 2B tham số.'
+upstream: https://huggingface.co/OpenGVLab/InternVL2-2B

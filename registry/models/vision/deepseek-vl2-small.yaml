@@ -1,0 +1,48 @@
+schema_version: 1
+slug: deepseek-vl2-small
+name: DeepSeek VL2 Small
+family: DeepSeek-VL2
+publisher: DeepSeek
+category: vision
+task: image-text-to-text
+params_b: null
+context_window: 4096
+license: deepseek
+languages:
+- en
+- zh
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: deepseek-ai/deepseek-vl2-small
+hf_repo_gguf: bartowski/deepseek-vl2-small-GGUF
+ollama_tag: deepseek-vl2:small
+capabilities:
+- chat
+- vision
+- ocr
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'DeepSeek VL2 Small — Vision-language model for image understanding,
+  OCR and visual Q&A. Family: DeepSeek-VL2, Small parameters.'
+description_vi: 'DeepSeek VL2 Small — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR
+  và hỏi đáp hình ảnh. Họ: DeepSeek-VL2, Small tham số.'
+upstream: https://huggingface.co/deepseek-ai/deepseek-vl2-small

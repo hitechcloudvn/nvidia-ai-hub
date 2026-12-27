@@ -44,6 +44,25 @@ CREATE TABLE IF NOT EXISTS remote_sessions (
     created_at TEXT NOT NULL DEFAULT (datetime('now')),
     updated_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
+
+CREATE TABLE IF NOT EXISTS activity_events (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    slug TEXT NOT NULL DEFAULT '',
+    action TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'success',
+    message TEXT NOT NULL DEFAULT '',
+    meta TEXT NOT NULL DEFAULT '{}',
+    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE INDEX IF NOT EXISTS idx_activity_events_slug ON activity_events (slug);
+CREATE INDEX IF NOT EXISTS idx_activity_events_created ON activity_events (created_at);
+
+CREATE TABLE IF NOT EXISTS recipe_settings (
+    slug TEXT PRIMARY KEY,
+    autostart INTEGER NOT NULL DEFAULT 0,
+    updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
 """
 
 

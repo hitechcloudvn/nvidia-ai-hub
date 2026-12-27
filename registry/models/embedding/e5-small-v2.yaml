@@ -1,0 +1,48 @@
+schema_version: 1
+slug: e5-small-v2
+name: E5 Small v2
+family: E5
+publisher: Intfloat
+category: embedding
+task: feature-extraction
+params_b: null
+context_window: 512
+license: mit
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: intfloat/e5-small-v2
+hf_repo_gguf: ''
+ollama_tag: e5:small
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'E5 Small v2 — Text embedding model for semantic search, RAG and clustering.
+  Family: E5, Small parameters.'
+description_vi: 'E5 Small v2 — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG và phân
+  cụm. Họ: E5, Small tham số.'
+upstream: https://huggingface.co/intfloat/e5-small-v2

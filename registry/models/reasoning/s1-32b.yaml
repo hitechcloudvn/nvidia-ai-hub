@@ -1,0 +1,49 @@
+schema_version: 1
+slug: s1-32b
+name: s1 32B Reasoning
+family: s1
+publisher: Stanford
+category: reasoning
+task: text-generation
+params_b: 32.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: simplescaling/s1-32B
+hf_repo_gguf: bartowski/s1-32B-GGUF
+ollama_tag: s1:32b
+capabilities:
+- chat
+- reasoning
+- math
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 40
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: s1 32B Reasoning — Reasoning-tuned model with long chain-of-thought for
+  math, science and planning. From Stanford.
+description_vi: s1 32B Reasoning — Mô hình tinh chỉnh suy luận chuỗi tư duy dài cho
+  toán, khoa học và lập kế hoạch. Từ Stanford.
+upstream: https://huggingface.co/simplescaling/s1-32B

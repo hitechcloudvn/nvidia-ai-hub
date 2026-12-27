@@ -1,0 +1,54 @@
+schema_version: 1
+slug: qwen2.5-omni-7b
+name: Qwen2.5 Omni 7B
+family: Qwen2.5-Omni
+publisher: Qwen
+category: multimodal
+task: multimodal
+params_b: 7.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Qwen/Qwen2.5-Omni-7B
+hf_repo_gguf: Qwen/Qwen2.5-Omni-7B-GGUF
+ollama_tag: qwen2.5-omni:7b
+capabilities:
+- chat
+- vision
+- audio
+- tts
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-audio-speech
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- live-vlm-webui
+description: 'Qwen2.5 Omni 7B — Multimodal model handling text, image, audio or video
+  together. Family: Qwen2.5-Omni, 7B parameters.'
+description_vi: 'Qwen2.5 Omni 7B — Mô hình đa phương thức xử lý text, ảnh, âm thanh
+  hoặc video. Họ: Qwen2.5-Omni, 7B tham số.'
+upstream: https://huggingface.co/Qwen/Qwen2.5-Omni-7B

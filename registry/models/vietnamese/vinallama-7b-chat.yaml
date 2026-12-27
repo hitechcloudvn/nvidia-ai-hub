@@ -1,0 +1,49 @@
+schema_version: 1
+slug: vinallama-7b-chat
+name: VinaLLaMA 7B Chat
+family: VinaLLaMA
+publisher: VinAI
+category: vietnamese
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: llama2
+languages:
+- vi
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: vinai/VinaLLaMA-7b-chat
+hf_repo_gguf: bartowski/VinaLLaMA-7b-chat-GGUF
+ollama_tag: vinallama:7b
+capabilities:
+- chat
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: VinaLLaMA 7B Chat — Vietnamese language model tuned for local NLP workloads.
+  From VinAI.
+description_vi: VinaLLaMA 7B Chat — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP
+  bản địa. Từ VinAI.
+upstream: https://huggingface.co/vinai/VinaLLaMA-7b-chat

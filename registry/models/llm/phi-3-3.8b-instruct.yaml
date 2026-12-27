@@ -1,0 +1,51 @@
+schema_version: 1
+slug: phi-3-3.8b-instruct
+name: Phi 3 3.8B instruct
+family: Phi-3
+publisher: Microsoft
+category: llm
+task: text-generation
+params_b: 3.8
+context_window: 131072
+license: mit
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: microsoft/Phi-3-mini-instruct
+hf_repo_gguf: bartowski/Phi-3-mini-instruct-GGUF
+ollama_tag: phi3:3.8b
+capabilities:
+- chat
+- json-mode
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-structured-output
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 7
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Phi 3 3.8B instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Phi-3, 3.8B parameters.'
+description_vi: 'Phi 3 3.8B instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Phi-3, 3.8B tham số.'
+upstream: https://huggingface.co/microsoft/Phi-3-mini-instruct

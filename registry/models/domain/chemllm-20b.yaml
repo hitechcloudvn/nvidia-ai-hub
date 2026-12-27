@@ -1,0 +1,48 @@
+schema_version: 1
+slug: chemllm-20b
+name: ChemLLM 20B
+family: ChemLLM
+publisher: OpenScience
+category: domain
+task: text-generation
+params_b: 20.0
+context_window: 4096
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: OpenScience/ChemLLM-20B
+hf_repo_gguf: ''
+ollama_tag: chemllm:20b
+capabilities:
+- chat
+- chemistry
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 26
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'ChemLLM 20B — Domain-specialized model (medical, finance, legal, science).
+  Family: ChemLLM, 20B parameters.'
+description_vi: 'ChemLLM 20B — Mô hình chuyên ngành (y tế, tài chính, pháp lý, khoa
+  học). Họ: ChemLLM, 20B tham số.'
+upstream: https://huggingface.co/OpenScience/ChemLLM-20B

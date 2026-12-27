@@ -1,0 +1,48 @@
+schema_version: 1
+slug: nomic-embed-137m-v1.5
+name: Nomic Embed 137M-v1.5
+family: Nomic-Embed
+publisher: Nomic AI
+category: embedding
+task: feature-extraction
+params_b: null
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: nomic-ai/nomic-embed-text-v1.5
+hf_repo_gguf: nomic-ai/nomic-embed-text-v1.5-GGUF
+ollama_tag: nomic-embed-text:latest
+capabilities:
+- embedding
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'Nomic Embed 137M-v1.5 — Text embedding model for semantic search, RAG
+  and clustering. Family: Nomic-Embed, 137M-v1.5 parameters.'
+description_vi: 'Nomic Embed 137M-v1.5 — Mô hình embedding cho tìm kiếm ngữ nghĩa,
+  RAG và phân cụm. Họ: Nomic-Embed, 137M-v1.5 tham số.'
+upstream: https://huggingface.co/nomic-ai/nomic-embed-text-v1.5

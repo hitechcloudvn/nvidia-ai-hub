@@ -16,6 +16,7 @@ const BackupRestore = lazy(() => import('./pages/BackupRestore'))
 const RemoteTerminal = lazy(() => import('./pages/RemoteTerminal'))
 const Updates = lazy(() => import('./pages/Updates'))
 const RecipeDetail = lazy(() => import('./pages/RecipeDetail'))
+const ModelRegistry = lazy(() => import('./pages/ModelRegistry'))
 
 export default function App() {
   const { t } = useTranslation()
@@ -34,10 +35,21 @@ export default function App() {
   const metrics = useStore((s) => s.metrics)
   const registryStatus = useStore((s) => s.registryStatus)
   const [search, setSearch] = useState('')
+  const [hubVersion, setHubVersion] = useState('')
+
+  useEffect(() => {
+    fetch('/api/system/health')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data?.version) setHubVersion(data.version)
+      })
+      .catch(() => {})
+  }, [])
 
   const navLabels = {
     catalog: t('nav.store'),
     models: t('nav.models'),
+    'model-registry': t('nav.modelRegistry'),
     running: t('nav.running'),
     system: t('nav.system'),
     terminal: t('nav.terminal'),
@@ -49,6 +61,7 @@ export default function App() {
   const navSourceItems = [
     { id: 'catalog', icon: StorefrontIcon },
     { id: 'models', icon: ModelsIcon },
+    { id: 'model-registry', icon: RegistryIcon },
     { id: 'running', icon: PlayIcon },
     { id: 'terminal', icon: TerminalIcon },
     { id: 'backup-restore', icon: ArchiveIcon },
@@ -213,7 +226,7 @@ export default function App() {
         <header className="shrink-0 flex items-center justify-between px-6 py-3 bg-surface-low/60 backdrop-blur-md border-b border-outline-dim">
           <div className="flex items-center gap-3">
             <span className="text-lg font-bold tracking-tight font-display">{t('appName')}</span>
-            <span className="text-[10px] text-text-dim font-medium font-label bg-surface-high px-2 py-0.5 rounded-md">{t('topbar.version', { value: 'v4.0.0' })}</span>
+            <span className="text-[10px] text-text-dim font-medium font-label bg-surface-high px-2 py-0.5 rounded-md">{t('topbar.version', { value: hubVersion ? `v${hubVersion}` : 'v4.0.0' })}</span>
           </div>
 
           {!selectedRecipe && (
@@ -263,6 +276,7 @@ export default function App() {
             ) : (
               <div className="animate-fadeIn">
                 {activeTab === 'catalog' && <Catalog search={search} />}
+                {activeTab === 'model-registry' && <ModelRegistry />}
                 {activeTab === 'models' && showModelManager && <Models />}
                 {activeTab === 'updates' && <Updates />}
                 {activeTab === 'running' && <Running />}
@@ -582,6 +596,16 @@ function ModelsIcon({ className }) {
       <ellipse cx="12" cy="5" rx="7" ry="3" />
       <path d="M5 5v6c0 1.66 3.13 3 7 3s7-1.34 7-3V5" />
       <path d="M5 11v8c0 1.66 3.13 3 7 3s7-1.34 7-3v-8" />
+    </svg>
+  )
+}
+
+function RegistryIcon({ className }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+      <path d="M3.27 6.96 12 12.01l8.73-5.05" />
+      <path d="M12 22.08V12" />
     </svg>
   )
 }

@@ -1,0 +1,44 @@
+schema_version: 1
+slug: granite-guardian-h1-8b
+name: Granite Guardian H1 8B
+family: Granite-Guardian
+publisher: IBM
+category: safety
+task: text-classification
+params_b: 8.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: ibm-granite/granite-guardian-h1-r2-8b
+hf_repo_gguf: ''
+ollama_tag: granite-guardian:8b-h1
+capabilities:
+- moderation
+- safety-classifier
+- rag-guard
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: Granite Guardian H1 8B — Guardrail model for prompt safety, content moderation
+  and policy checks. From IBM.
+description_vi: Granite Guardian H1 8B — Mô hình guardrail kiểm duyệt nội dung, an
+  toàn prompt và chính sách. Từ IBM.
+upstream: https://huggingface.co/ibm-granite/granite-guardian-h1-r2-8b

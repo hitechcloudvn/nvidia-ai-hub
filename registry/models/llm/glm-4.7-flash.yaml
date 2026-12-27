@@ -1,0 +1,53 @@
+schema_version: 1
+slug: glm-4.7-flash
+name: GLM 4.7 Flash
+family: GLM-4.7
+publisher: Zhipu AI
+category: llm
+task: text-generation
+params_b: 32.0
+context_window: 131072
+license: mit
+languages:
+- en
+- zh
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: zai-org/GLM-4.7-Flash
+hf_repo_gguf: bartowski/GLM-4.7-Flash-GGUF
+ollama_tag: glm4.7-flash:32b
+capabilities:
+- chat
+- tools
+- reasoning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 40
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: GLM 4.7 Flash — General-purpose large language model for chat, summarization
+  and reasoning. From Zhipu AI.
+description_vi: GLM 4.7 Flash — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Từ Zhipu AI.
+upstream: https://huggingface.co/zai-org/GLM-4.7-Flash

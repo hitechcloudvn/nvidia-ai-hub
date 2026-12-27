@@ -1,0 +1,49 @@
+schema_version: 1
+slug: falcon3-1b-instruct
+name: Falcon3 1B Instruct
+family: Falcon3
+publisher: TII
+category: llm
+task: text-generation
+params_b: 1.0
+context_window: 32768
+license: falcon
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: tiiuae/Falcon3-1B-Instruct
+hf_repo_gguf: bartowski/Falcon3-1B-Instruct-GGUF
+ollama_tag: falcon3:1b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Falcon3 1B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Falcon3, 1B parameters.'
+description_vi: 'Falcon3 1B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Falcon3, 1B tham số.'
+upstream: https://huggingface.co/tiiuae/Falcon3-1B-Instruct

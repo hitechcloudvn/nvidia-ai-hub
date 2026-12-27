@@ -1,0 +1,54 @@
+schema_version: 1
+slug: glm-4.5-air
+name: GLM 4.5 Air
+family: GLM-4.5
+publisher: Zhipu AI
+category: agent
+task: text-generation
+params_b: 106.0
+context_window: 131072
+license: mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: zai-org/GLM-4.5-Air
+hf_repo_gguf: bartowski/GLM-4.5-Air-GGUF
+ollama_tag: glm4.5-air:106b
+capabilities:
+- chat
+- tools
+- reasoning
+- agent
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 129
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: GLM 4.5 Air — Tool-calling / function-calling model tuned for agents
+  and automation. From Zhipu AI.
+description_vi: GLM 4.5 Air — Mô hình hỗ trợ gọi công cụ (function calling) cho agent
+  và tự động hóa. Từ Zhipu AI.
+upstream: https://huggingface.co/zai-org/GLM-4.5-Air

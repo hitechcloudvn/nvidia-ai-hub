@@ -1,0 +1,53 @@
+schema_version: 1
+slug: exaone-3.5-32b-instruct
+name: EXAONE 3.5 32B Instruct
+family: EXAONE-3.5
+publisher: LG AI Research
+category: llm
+task: text-generation
+params_b: 32.0
+context_window: 32768
+license: exaone
+languages:
+- en
+- ko
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: LGAI-EXAONE/EXAONE-3.5-32B-Instruct
+hf_repo_gguf: bartowski/EXAONE-3.5-32B-Instruct-GGUF
+ollama_tag: exaone3.5:32b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 40
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'EXAONE 3.5 32B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: EXAONE-3.5, 32B parameters.'
+description_vi: 'EXAONE 3.5 32B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: EXAONE-3.5, 32B tham số.'
+upstream: https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-32B-Instruct

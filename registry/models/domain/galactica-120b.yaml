@@ -1,0 +1,46 @@
+schema_version: 1
+slug: galactica-120b
+name: Galactica 120B
+family: Galactica
+publisher: Meta
+category: domain
+task: text-generation
+params_b: 120.0
+context_window: 2048
+license: cc-by-sa-4.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: facebook/galactica-120B
+hf_repo_gguf: ''
+ollama_tag: galactica:120b
+capabilities:
+- completion
+- science
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 146
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'Galactica 120B — Domain-specialized model (medical, finance, legal,
+  science). Family: Galactica, 120B parameters.'
+description_vi: 'Galactica 120B — Mô hình chuyên ngành (y tế, tài chính, pháp lý,
+  khoa học). Họ: Galactica, 120B tham số.'
+upstream: https://huggingface.co/facebook/galactica-120B

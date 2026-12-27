@@ -1,0 +1,43 @@
+schema_version: 1
+slug: granite-guardian-2b
+name: Granite Guardian 2B
+family: Granite-Guardian
+publisher: IBM
+category: safety
+task: text-classification
+params_b: 2.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: ibm-granite/granite-guardian-h1-r2
+hf_repo_gguf: ''
+ollama_tag: granite-guardian:2b
+capabilities:
+- moderation
+- safety-classifier
+- rag-guard
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: 'Granite Guardian 2B — Guardrail model for prompt safety, content moderation
+  and policy checks. Family: Granite-Guardian, 2B parameters.'
+description_vi: 'Granite Guardian 2B — Mô hình guardrail kiểm duyệt nội dung, an toàn
+  prompt và chính sách. Họ: Granite-Guardian, 2B tham số.'
+upstream: https://huggingface.co/ibm-granite/granite-guardian-h1-r2

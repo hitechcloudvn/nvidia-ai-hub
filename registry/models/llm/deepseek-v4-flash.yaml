@@ -1,0 +1,55 @@
+schema_version: 1
+slug: deepseek-v4-flash
+name: DeepSeek V4 Flash
+family: DeepSeek-V4
+publisher: DeepSeek
+category: llm
+task: text-generation
+params_b: 84.0
+context_window: 131072
+license: mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: deepseek-ai/DeepSeek-V4-Flash
+hf_repo_gguf: bartowski/DeepSeek-V4-Flash-GGUF
+ollama_tag: deepseek-v4-flash:84b
+capabilities:
+- chat
+- tools
+- reasoning
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 103
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: DeepSeek V4 Flash — General-purpose large language model for chat, summarization
+  and reasoning. From DeepSeek.
+description_vi: DeepSeek V4 Flash — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Từ DeepSeek.
+upstream: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash

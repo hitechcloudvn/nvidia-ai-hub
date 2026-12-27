@@ -1,0 +1,52 @@
+schema_version: 1
+slug: qwen3-embedding-4b
+name: Qwen3 Embedding 4B
+family: Qwen3-Embedding
+publisher: Qwen
+category: embedding
+task: feature-extraction
+params_b: 4.0
+context_window: 32768
+license: apache-2.0
+languages:
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Qwen/Qwen3-Embedding-4B
+hf_repo_gguf: Qwen/Qwen3-Embedding-4B-GGUF
+ollama_tag: qwen3-embedding:4b
+capabilities:
+- embedding
+- retrieval
+- long-context
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-embeddings
+- mteb
+api_compat:
+- ollama
+- openai-embeddings
+- tei
+- infinity
+min_gpu_ram_gb: 7
+recommended_recipes:
+- infinity-embeddings-runtime
+- anythingllm
+- llamaindex-starter
+- haystack-studio
+description: 'Qwen3 Embedding 4B — Text embedding model for semantic search, RAG and
+  clustering. Family: Qwen3-Embedding, 4B parameters.'
+description_vi: 'Qwen3 Embedding 4B — Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG
+  và phân cụm. Họ: Qwen3-Embedding, 4B tham số.'
+upstream: https://huggingface.co/Qwen/Qwen3-Embedding-4B

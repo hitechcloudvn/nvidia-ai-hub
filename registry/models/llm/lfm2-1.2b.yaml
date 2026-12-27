@@ -1,0 +1,51 @@
+schema_version: 1
+slug: lfm2-1.2b
+name: LFM2 1.2B
+family: LFM2
+publisher: Liquid AI
+category: llm
+task: text-generation
+params_b: 1.2
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: LiquidAI/LFM2-1.2B
+hf_repo_gguf: LiquidAI/LFM2-1.2B-GGUF
+ollama_tag: lfm2:1.2b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'LFM2 1.2B — General-purpose large language model for chat, summarization
+  and reasoning. Family: LFM2, 1.2B parameters.'
+description_vi: 'LFM2 1.2B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt và
+  suy luận. Họ: LFM2, 1.2B tham số.'
+upstream: https://huggingface.co/LiquidAI/LFM2-1.2B

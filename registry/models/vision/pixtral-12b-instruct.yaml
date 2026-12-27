@@ -1,0 +1,50 @@
+schema_version: 1
+slug: pixtral-12b-instruct
+name: Pixtral 12B Instruct
+family: Pixtral
+publisher: Mistral AI
+category: vision
+task: image-text-to-text
+params_b: 12.0
+context_window: 131072
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: mistralai/Pixtral--12B-2409-Instruct
+hf_repo_gguf: bartowski/Pixtral--12B-2409-Instruct-GGUF
+ollama_tag: pixtral:12b
+capabilities:
+- chat
+- vision
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 16
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'Pixtral 12B Instruct — Vision-language model for image understanding,
+  OCR and visual Q&A. Family: Pixtral, 12B parameters.'
+description_vi: 'Pixtral 12B Instruct — Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR
+  và hỏi đáp hình ảnh. Họ: Pixtral, 12B tham số.'
+upstream: https://huggingface.co/mistralai/Pixtral--12B-2409-Instruct

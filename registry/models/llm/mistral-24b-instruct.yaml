@@ -1,0 +1,52 @@
+schema_version: 1
+slug: mistral-24b-instruct
+name: Mistral 24B Instruct
+family: Mistral
+publisher: Mistral AI
+category: llm
+task: text-generation
+params_b: 24.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: mistralai/Mistral--Small-3.2-24B-Instruct-Instruct
+hf_repo_gguf: bartowski/Mistral--Small-3.2-24B-Instruct-Instruct-GGUF
+ollama_tag: mistral:24b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 31
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Mistral 24B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Mistral, 24B parameters.'
+description_vi: 'Mistral 24B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Mistral, 24B tham số.'
+upstream: https://huggingface.co/mistralai/Mistral--Small-3.2-24B-Instruct-Instruct

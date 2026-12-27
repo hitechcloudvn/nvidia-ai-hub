@@ -1,0 +1,50 @@
+schema_version: 1
+slug: medgemma-27b-it
+name: MedGemma 27B it
+family: MedGemma
+publisher: Google
+category: domain
+task: text-generation
+params_b: 27.0
+context_window: 8192
+license: gemma
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: google/medgemma-27B-it
+hf_repo_gguf: google/medgemma-27B-it-GGUF
+ollama_tag: medgemma:27b
+capabilities:
+- chat
+- medical
+- vision
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 34
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'MedGemma 27B it — Domain-specialized model (medical, finance, legal,
+  science). Family: MedGemma, 27B parameters.'
+description_vi: 'MedGemma 27B it — Mô hình chuyên ngành (y tế, tài chính, pháp lý,
+  khoa học). Họ: MedGemma, 27B tham số.'
+upstream: https://huggingface.co/google/medgemma-27B-it

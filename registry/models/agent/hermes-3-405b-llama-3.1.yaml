@@ -1,0 +1,54 @@
+schema_version: 1
+slug: hermes-3-405b-llama-3.1
+name: Hermes 3 405B Llama 3.1
+family: Hermes-3
+publisher: NousResearch
+category: agent
+task: text-generation
+params_b: 405.0
+context_window: 131072
+license: llama3.1
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: NousResearch/Hermes-3-Llama-3.1-405B
+hf_repo_gguf: bartowski/Hermes-3-Llama-3.1-405B-GGUF
+ollama_tag: hermes3:405b
+capabilities:
+- chat
+- tools
+- json-mode
+- structured-output
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- openai-structured-output
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 488
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: 'Hermes 3 405B Llama 3.1 — Tool-calling / function-calling model tuned
+  for agents and automation. Family: Hermes-3, 405B parameters.'
+description_vi: 'Hermes 3 405B Llama 3.1 — Mô hình hỗ trợ gọi công cụ (function calling)
+  cho agent và tự động hóa. Họ: Hermes-3, 405B tham số.'
+upstream: https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-405B

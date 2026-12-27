@@ -1,0 +1,54 @@
+schema_version: 1
+slug: llama-3.1-405b-instruct
+name: Llama 3.1 405B Instruct
+family: Llama-3.1
+publisher: Meta
+category: llm
+task: text-generation
+params_b: 405.0
+context_window: 131072
+license: llama3.1
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: meta-llama/Llama-3.1-405B-Instruct
+hf_repo_gguf: bartowski/Meta-Llama-3.1-405B-Instruct-GGUF
+ollama_tag: llama3.1:405b
+capabilities:
+- chat
+- tools
+- json-mode
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- openai-structured-output
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 488
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Llama 3.1 405B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Llama-3.1, 405B parameters.'
+description_vi: 'Llama 3.1 405B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Llama-3.1, 405B tham số.'
+upstream: https://huggingface.co/meta-llama/Llama-3.1-405B-Instruct

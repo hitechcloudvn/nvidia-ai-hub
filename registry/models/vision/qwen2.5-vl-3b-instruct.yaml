@@ -1,0 +1,52 @@
+schema_version: 1
+slug: qwen2.5-vl-3b-instruct
+name: Qwen2.5 VL 3B Instruct
+family: Qwen2.5-VL
+publisher: Qwen
+category: vision
+task: image-text-to-text
+params_b: 3.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Qwen/Qwen2.5-VL-3B-Instruct
+hf_repo_gguf: Qwen/Qwen2.5-VL-3B-Instruct-GGUF
+ollama_tag: qwen2.5vl:3b
+capabilities:
+- chat
+- vision
+- ocr
+- video
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 6
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'Qwen2.5 VL 3B Instruct — Vision-language model for image understanding,
+  OCR and visual Q&A. Family: Qwen2.5-VL, 3B parameters.'
+description_vi: 'Qwen2.5 VL 3B Instruct — Mô hình thị giác-ngôn ngữ cho hiểu ảnh,
+  OCR và hỏi đáp hình ảnh. Họ: Qwen2.5-VL, 3B tham số.'
+upstream: https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct

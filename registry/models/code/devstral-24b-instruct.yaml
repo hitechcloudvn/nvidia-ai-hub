@@ -1,0 +1,50 @@
+schema_version: 1
+slug: devstral-24b-instruct
+name: Devstral 24B Instruct
+family: Devstral
+publisher: Mistral AI
+category: code
+task: code-generation
+params_b: 24.0
+context_window: 131072
+license: apache-2.0
+languages:
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: mistralai/Devstral-Small-2505
+hf_repo_gguf: bartowski/Devstral-Small-2505-GGUF
+ollama_tag: devstral:24b
+capabilities:
+- code
+- agent
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 31
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'Devstral 24B Instruct — Code-focused model for generation, completion,
+  refactoring and debugging. Family: Devstral, 24B parameters.'
+description_vi: 'Devstral 24B Instruct — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Họ: Devstral, 24B tham số.'
+upstream: https://huggingface.co/mistralai/Devstral-Small-2505

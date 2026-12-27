@@ -1,0 +1,52 @@
+schema_version: 1
+slug: mistral-12b-instruct
+name: Mistral 12B Instruct
+family: Mistral
+publisher: Mistral AI
+category: llm
+task: text-generation
+params_b: 12.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: mistralai/Mistral--Nemo-Instruct
+hf_repo_gguf: bartowski/Mistral--Nemo-Instruct-GGUF
+ollama_tag: mistral:12b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 16
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Mistral 12B Instruct — General-purpose large language model for chat,
+  summarization and reasoning. Family: Mistral, 12B parameters.'
+description_vi: 'Mistral 12B Instruct — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: Mistral, 12B tham số.'
+upstream: https://huggingface.co/mistralai/Mistral--Nemo-Instruct

@@ -1,0 +1,50 @@
+schema_version: 1
+slug: vintern-1b-vietnamese-vision
+name: Vintern 1B Vietnamese Vision
+family: Vintern
+publisher: VietAI
+category: vision
+task: image-text-to-text
+params_b: 1.9
+context_window: 4096
+license: apache-2.0
+languages:
+- vi
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: 5CD-AI/Vintern-1B-v2
+hf_repo_gguf: ''
+ollama_tag: vintern:1b
+capabilities:
+- chat
+- vision
+- ocr
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: Vintern 1B Vietnamese Vision — Vision-language model for image understanding,
+  OCR and visual Q&A. From VietAI.
+description_vi: Vintern 1B Vietnamese Vision — Mô hình thị giác-ngôn ngữ cho hiểu
+  ảnh, OCR và hỏi đáp hình ảnh. Từ VietAI.
+upstream: https://huggingface.co/5CD-AI/Vintern-1B-v2

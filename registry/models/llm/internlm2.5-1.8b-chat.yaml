@@ -1,0 +1,52 @@
+schema_version: 1
+slug: internlm2.5-1.8b-chat
+name: InternLM2.5 1.8B Chat
+family: InternLM2.5
+publisher: Shanghai AI Lab
+category: llm
+task: text-generation
+params_b: 1.8
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: internlm/internlm2_5--1_8b-Chat
+hf_repo_gguf: bartowski/internlm2_5--1_8b-Chat-GGUF
+ollama_tag: internlm2:1.8b
+capabilities:
+- chat
+- tools
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'InternLM2.5 1.8B Chat — General-purpose large language model for chat,
+  summarization and reasoning. Family: InternLM2.5, 1.8B parameters.'
+description_vi: 'InternLM2.5 1.8B Chat — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Họ: InternLM2.5, 1.8B tham số.'
+upstream: https://huggingface.co/internlm/internlm2_5--1_8b-Chat

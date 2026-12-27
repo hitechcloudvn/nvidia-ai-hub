@@ -1,0 +1,54 @@
+schema_version: 1
+slug: minimax-m2
+name: MiniMax M2
+family: MiniMax-M2
+publisher: MiniMax
+category: agent
+task: text-generation
+params_b: 230.0
+context_window: 204800
+license: mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: MiniMaxAI/MiniMax-M2
+hf_repo_gguf: unsloth/MiniMax-M2-GGUF
+ollama_tag: minimax-m2:230b
+capabilities:
+- chat
+- tools
+- agent
+- reasoning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 278
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+- n8n-ai-starter
+- flowise-rag-preset
+description: MiniMax M2 — Tool-calling / function-calling model tuned for agents and
+  automation. From MiniMax.
+description_vi: MiniMax M2 — Mô hình hỗ trợ gọi công cụ (function calling) cho agent
+  và tự động hóa. Từ MiniMax.
+upstream: https://huggingface.co/MiniMaxAI/MiniMax-M2

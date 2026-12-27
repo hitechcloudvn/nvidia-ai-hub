@@ -1,0 +1,49 @@
+schema_version: 1
+slug: villama-7b-chat
+name: ViLLaMA 7B chat
+family: ViLLaMA
+publisher: Vietnamese community
+category: vietnamese
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: apache-2.0
+languages:
+- vi
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Viet-Mistral/ViMistral-7B-Instruct
+hf_repo_gguf: Viet-Mistral/ViMistral-7B-Instruct-GGUF
+ollama_tag: vimistral:7b
+capabilities:
+- chat
+- vi
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'ViLLaMA 7B chat — Vietnamese language model tuned for local NLP workloads.
+  Family: ViLLaMA, 7B parameters.'
+description_vi: 'ViLLaMA 7B chat — Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP
+  bản địa. Họ: ViLLaMA, 7B tham số.'
+upstream: https://huggingface.co/Viet-Mistral/ViMistral-7B-Instruct

@@ -1,0 +1,53 @@
+schema_version: 1
+slug: minicpm3-4b
+name: MiniCPM3 4B
+family: MiniCPM3
+publisher: OpenBMB
+category: llm
+task: text-generation
+params_b: 4.0
+context_window: 32768
+license: apache-2.0
+languages:
+- en
+- zh
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: openbmb/MiniCPM3-4B
+hf_repo_gguf: openbmb/MiniCPM3-4B-GGUF
+ollama_tag: minicpm3:4b
+capabilities:
+- chat
+- tools
+- reasoning
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 7
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: MiniCPM3 4B — General-purpose large language model for chat, summarization
+  and reasoning. From OpenBMB.
+description_vi: MiniCPM3 4B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Từ OpenBMB.
+upstream: https://huggingface.co/openbmb/MiniCPM3-4B

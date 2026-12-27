@@ -1,0 +1,51 @@
+schema_version: 1
+slug: granite-code-8b-instruct-8k
+name: Granite Code 8B instruct 8k
+family: Granite-Code
+publisher: IBM
+category: code
+task: code-generation
+params_b: 8.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: ibm-granite/granite-8B-code--instruct-8k
+hf_repo_gguf: bartowski/granite-8B-code--instruct-8k-GGUF
+ollama_tag: granite-code:8b
+capabilities:
+- chat
+- code
+- fill-in-middle
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 12
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'Granite Code 8B instruct 8k — Code-focused model for generation, completion,
+  refactoring and debugging. Family: Granite-Code, 8B parameters.'
+description_vi: 'Granite Code 8B instruct 8k — Mô hình chuyên về sinh code, hoàn thiện,
+  tái cấu trúc và gỡ lỗi. Họ: Granite-Code, 8B tham số.'
+upstream: https://huggingface.co/ibm-granite/granite-8B-code--instruct-8k

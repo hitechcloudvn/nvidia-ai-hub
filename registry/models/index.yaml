@@ -1,0 +1,7749 @@
+schema_version: 1
+generator_version: 1.0.0
+generated_at: '2026-12-27T07:11:09Z'
+name: HiTechCloud NVIDIA AI Hub Models
+description: Curated custom model registry for NVIDIA AI Hub by Pho Tue SoftWare Solutions
+  JSC.
+standards_supported:
+- chatml
+- gguf
+- huggingface
+- mcp
+- mteb
+- openai-api
+- openai-audio-speech
+- openai-audio-transcriptions
+- openai-embeddings
+- openai-function-calling
+- openai-rerank
+- openai-structured-output
+- openai-vision
+- safetensors
+- tei-rerank
+total_models: 315
+categories:
+- slug: agent
+  label: Agent & Tools
+  count: 13
+  description: Tool-calling / function-calling model tuned for agents and automation.
+  description_vi: Mô hình hỗ trợ gọi công cụ (function calling) cho agent và tự động
+    hóa.
+- slug: asr
+  label: Speech Recognition
+  count: 12
+  description: Speech-to-text model for transcription and voice pipelines.
+  description_vi: Mô hình chuyển giọng nói thành văn bản cho bản ghi và pipeline giọng
+    nói.
+- slug: code
+  label: Code LLM
+  count: 28
+  description: Code-focused model for generation, completion, refactoring and debugging.
+  description_vi: Mô hình chuyên về sinh code, hoàn thiện, tái cấu trúc và gỡ lỗi.
+- slug: domain
+  label: Domain Expert
+  count: 12
+  description: Domain-specialized model (medical, finance, legal, science).
+  description_vi: Mô hình chuyên ngành (y tế, tài chính, pháp lý, khoa học).
+- slug: embedding
+  label: Embedding
+  count: 33
+  description: Text embedding model for semantic search, RAG and clustering.
+  description_vi: Mô hình embedding cho tìm kiếm ngữ nghĩa, RAG và phân cụm.
+- slug: llm
+  label: General LLM
+  count: 92
+  description: General-purpose large language model for chat, summarization and reasoning.
+  description_vi: Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt và suy luận.
+- slug: multimodal
+  label: Multimodal
+  count: 10
+  description: Multimodal model handling text, image, audio or video together.
+  description_vi: Mô hình đa phương thức xử lý text, ảnh, âm thanh hoặc video.
+- slug: reasoning
+  label: Reasoning LLM
+  count: 32
+  description: Reasoning-tuned model with long chain-of-thought for math, science
+    and planning.
+  description_vi: Mô hình tinh chỉnh suy luận chuỗi tư duy dài cho toán, khoa học
+    và lập kế hoạch.
+- slug: rerank
+  label: Reranker
+  count: 9
+  description: Reranking model to improve retrieval precision in RAG pipelines.
+  description_vi: Mô hình rerank tăng độ chính xác truy vấn trong pipeline RAG.
+- slug: safety
+  label: Safety & Moderation
+  count: 12
+  description: Guardrail model for prompt safety, content moderation and policy checks.
+  description_vi: Mô hình guardrail kiểm duyệt nội dung, an toàn prompt và chính sách.
+- slug: tts
+  label: Text-to-Speech
+  count: 14
+  description: Speech synthesis model for natural voice generation.
+  description_vi: Mô hình tổng hợp giọng nói tự nhiên.
+- slug: vietnamese
+  label: Vietnamese NLP
+  count: 10
+  description: Vietnamese language model tuned for local NLP workloads.
+  description_vi: Mô hình tiếng Việt tinh chỉnh cho các tác vụ NLP bản địa.
+- slug: vision
+  label: Vision & VLM
+  count: 38
+  description: Vision-language model for image understanding, OCR and visual Q&A.
+  description_vi: Mô hình thị giác-ngôn ngữ cho hiểu ảnh, OCR và hỏi đáp hình ảnh.
+capability_counts:
+  agent: 6
+  asr: 14
+  audio: 9
+  captioning: 2
+  chat: 209
+  chemistry: 2
+  classification: 2
+  code: 34
+  completion: 10
+  detection: 3
+  embedding: 35
+  emotive: 1
+  fill-in-middle: 19
+  finance: 1
+  function-calling: 7
+  hybrid-thinking: 11
+  image-qna: 2
+  json-mode: 27
+  legal: 1
+  long-context: 10
+  math: 29
+  medical: 5
+  moderation: 11
+  multilingual: 13
+  ocr: 17
+  pointing: 2
+  prompt-injection: 1
+  rag: 4
+  rag-guard: 3
+  reasoning: 44
+  reasoning-modes: 3
+  rerank: 9
+  retrieval: 42
+  safety-classifier: 12
+  science: 3
+  sound-effects: 1
+  structured-output: 3
+  summarization: 4
+  task-adapters: 1
+  timestamps: 12
+  tools: 78
+  translation: 8
+  tts: 17
+  vi: 14
+  video: 10
+  vision: 47
+  voice: 2
+  voice-cloning: 5
+  voice-cloning-lite: 1
+  voice-description: 2
+standard_counts:
+  chatml: 209
+  gguf: 315
+  huggingface: 315
+  mcp: 315
+  mteb: 35
+  openai-api: 315
+  openai-audio-speech: 17
+  openai-audio-transcriptions: 14
+  openai-embeddings: 35
+  openai-function-calling: 78
+  openai-rerank: 9
+  openai-structured-output: 27
+  openai-vision: 47
+  safetensors: 315
+  tei-rerank: 9
+models:
+- slug: firefunction-9b-v2
+  name: FireFunction 9B V2
+  family: FireFunction
+  publisher: Fireworks
+  category: agent
+  task: text-generation
+  params_b: 9.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - function-calling
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 13
+  hf_repo: fireworks-ai/firefunction-v2
+  ollama_tag: firefunction-v2:9b
+  path: agent/firefunction-9b-v2.yaml
+- slug: glm-4.5-air
+  name: GLM 4.5 Air
+  family: GLM-4.5
+  publisher: Zhipu AI
+  category: agent
+  task: text-generation
+  params_b: 106.0
+  context_window: 131072
+  license: mit
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  - agent
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 129
+  hf_repo: zai-org/GLM-4.5-Air
+  ollama_tag: glm4.5-air:106b
+  path: agent/glm-4.5-air.yaml
+- slug: hermes-3-405b-llama-3.1
+  name: Hermes 3 405B Llama 3.1
+  family: Hermes-3
+  publisher: NousResearch
+  category: agent
+  task: text-generation
+  params_b: 405.0
+  context_window: 131072
+  license: llama3.1
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - structured-output
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 488
+  hf_repo: NousResearch/Hermes-3-Llama-3.1-405B
+  ollama_tag: hermes3:405b
+  path: agent/hermes-3-405b-llama-3.1.yaml
+- slug: hermes-3-70b-llama-3.1
+  name: Hermes 3 70B Llama 3.1
+  family: Hermes-3
+  publisher: NousResearch
+  category: agent
+  task: text-generation
+  params_b: 70.0
+  context_window: 131072
+  license: llama3.1
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - structured-output
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 86
+  hf_repo: NousResearch/Hermes-3-Llama-3.1-70B
+  ollama_tag: hermes3:70b
+  path: agent/hermes-3-70b-llama-3.1.yaml
+- slug: hermes-3-8b-llama-3.1
+  name: Hermes 3 8B Llama 3.1
+  family: Hermes-3
+  publisher: NousResearch
+  category: agent
+  task: text-generation
+  params_b: 8.0
+  context_window: 131072
+  license: llama3.1
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - structured-output
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: NousResearch/Hermes-3-Llama-3.1-8B
+  ollama_tag: hermes3:8b
+  path: agent/hermes-3-8b-llama-3.1.yaml
+- slug: kimi-k2-instruct
+  name: Kimi K2 Instruct
+  family: Kimi-K2
+  publisher: Moonshot AI
+  category: agent
+  task: text-generation
+  params_b: 1000.0
+  context_window: 131072
+  license: modified-mit
+  capabilities:
+  - chat
+  - tools
+  - agent
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 1202
+  hf_repo: moonshotai/Kimi-K2-Instruct
+  ollama_tag: kimi-k2:1t
+  path: agent/kimi-k2-instruct.yaml
+- slug: minimax-m2
+  name: MiniMax M2
+  family: MiniMax-M2
+  publisher: MiniMax
+  category: agent
+  task: text-generation
+  params_b: 230.0
+  context_window: 204800
+  license: mit
+  capabilities:
+  - chat
+  - tools
+  - agent
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 278
+  hf_repo: MiniMaxAI/MiniMax-M2
+  ollama_tag: minimax-m2:230b
+  path: agent/minimax-m2.yaml
+- slug: toolace-8b
+  name: ToolACE 8B
+  family: ToolACE
+  publisher: ToolACE
+  category: agent
+  task: text-generation
+  params_b: 8.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - function-calling
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: Team-ACE/ToolACE-8B
+  ollama_tag: toolace:8b
+  path: agent/toolace-8b.yaml
+- slug: xlam-2-1b-fc
+  name: xLAM 2 1B fc
+  family: xLAM-2
+  publisher: Salesforce
+  category: agent
+  task: text-generation
+  params_b: 1.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - function-calling
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Salesforce/xLAM-2--1b-fc
+  ollama_tag: xlam:1b
+  path: agent/xlam-2-1b-fc.yaml
+- slug: xlam-2-32b-fc
+  name: xLAM 2 32B fc
+  family: xLAM-2
+  publisher: Salesforce
+  category: agent
+  task: text-generation
+  params_b: 32.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - function-calling
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: Salesforce/xLAM-2--32b-fc
+  ollama_tag: xlam:32b
+  path: agent/xlam-2-32b-fc.yaml
+- slug: xlam-2-3b-fc
+  name: xLAM 2 3B fc
+  family: xLAM-2
+  publisher: Salesforce
+  category: agent
+  task: text-generation
+  params_b: 3.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - function-calling
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: Salesforce/xLAM-2--3b-fc
+  ollama_tag: xlam:3b
+  path: agent/xlam-2-3b-fc.yaml
+- slug: xlam-2-70b-fc
+  name: xLAM 2 70B fc
+  family: xLAM-2
+  publisher: Salesforce
+  category: agent
+  task: text-generation
+  params_b: 70.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - function-calling
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 86
+  hf_repo: Salesforce/xLAM-2--70b-fc
+  ollama_tag: xlam:70b
+  path: agent/xlam-2-70b-fc.yaml
+- slug: xlam-2-8b-fc
+  name: xLAM 2 8B fc
+  family: xLAM-2
+  publisher: Salesforce
+  category: agent
+  task: text-generation
+  params_b: 8.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - function-calling
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: Salesforce/xLAM-2--8b-fc
+  ollama_tag: xlam:8b
+  path: agent/xlam-2-8b-fc.yaml
+- slug: canary-1b
+  name: Canary 1B
+  family: Canary
+  publisher: NVIDIA
+  category: asr
+  task: automatic-speech-recognition
+  params_b: 1.0
+  context_window: 448
+  license: cc-by-4.0
+  capabilities:
+  - asr
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: nvidia/canary-1b
+  ollama_tag: canary:1b
+  path: asr/canary-1b.yaml
+- slug: distil-whisper-large-v3
+  name: Distil Whisper Large-v3
+  family: Distil-Whisper
+  publisher: Hugging Face
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: distil-whisper/distil-large-v3
+  ollama_tag: distil-whisper:large-v3
+  path: asr/distil-whisper-large-v3.yaml
+- slug: distil-whisper-small
+  name: Distil Whisper Small
+  family: Distil-Whisper
+  publisher: Hugging Face
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: distil-whisper/distil-small.en
+  ollama_tag: distil-whisper:small
+  path: asr/distil-whisper-small.yaml
+- slug: parakeet-600m-ctc
+  name: Parakeet 600M ctc
+  family: Parakeet
+  publisher: NVIDIA
+  category: asr
+  task: automatic-speech-recognition
+  params_b: 0.6
+  context_window: 448
+  license: cc-by-4.0
+  capabilities:
+  - asr
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: nvidia/parakeet-tdt_ctc-0.6b-ctc
+  ollama_tag: parakeet:600m
+  path: asr/parakeet-600m-ctc.yaml
+- slug: whisper-base
+  name: Whisper Base
+  family: Whisper
+  publisher: OpenAI
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: openai/whisper-base
+  ollama_tag: whisper:base
+  path: asr/whisper-base.yaml
+- slug: whisper-large-v3
+  name: Whisper Large-v3
+  family: Whisper
+  publisher: OpenAI
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: openai/whisper-large-v3
+  ollama_tag: whisper:large-v3
+  path: asr/whisper-large-v3.yaml
+- slug: whisper-large-v3-turbo-vietnamese
+  name: Whisper Large v3 Turbo (Vietnamese tuned)
+  family: Whisper
+  publisher: Community
+  category: asr
+  task: automatic-speech-recognition
+  params_b: 809.0
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - vi
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 973
+  hf_repo: openai/whisper-large-v3-turbo
+  ollama_tag: whisper:large-v3-turbo-vi
+  path: asr/whisper-large-v3-turbo-vietnamese.yaml
+- slug: whisper-medium
+  name: Whisper Medium
+  family: Whisper
+  publisher: OpenAI
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: openai/whisper-medium
+  ollama_tag: whisper:medium
+  path: asr/whisper-medium.yaml
+- slug: whisper-small
+  name: Whisper Small
+  family: Whisper
+  publisher: OpenAI
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: openai/whisper-small
+  ollama_tag: whisper:small
+  path: asr/whisper-small.yaml
+- slug: whisper-small-vietnamese
+  name: Whisper Small (Vietnamese fine-tuned)
+  family: Whisper
+  publisher: Community
+  category: asr
+  task: automatic-speech-recognition
+  params_b: 244.0
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - vi
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 295
+  hf_repo: openai/whisper-small
+  ollama_tag: whisper:small-vi
+  path: asr/whisper-small-vietnamese.yaml
+- slug: whisper-tiny
+  name: Whisper Tiny
+  family: Whisper
+  publisher: OpenAI
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: openai/whisper-tiny
+  ollama_tag: whisper:tiny
+  path: asr/whisper-tiny.yaml
+- slug: whisper-turbo
+  name: Whisper Turbo
+  family: Whisper
+  publisher: OpenAI
+  category: asr
+  task: automatic-speech-recognition
+  params_b: null
+  context_window: 448
+  license: apache-2.0
+  capabilities:
+  - asr
+  - translation
+  - timestamps
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 4
+  hf_repo: openai/whisper-turbo
+  ollama_tag: whisper:turbo
+  path: asr/whisper-turbo.yaml
+- slug: codegemma-2b-it
+  name: CodeGemma 2B it
+  family: CodeGemma
+  publisher: Google
+  category: code
+  task: code-generation
+  params_b: 2.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: google/codegemma-2B-it
+  ollama_tag: codegemma:2b
+  path: code/codegemma-2b-it.yaml
+- slug: codegemma-7b-it
+  name: CodeGemma 7B it
+  family: CodeGemma
+  publisher: Google
+  category: code
+  task: code-generation
+  params_b: 7.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 10
+  hf_repo: google/codegemma-7B-it
+  ollama_tag: codegemma:7b
+  path: code/codegemma-7b-it.yaml
+- slug: codestral-22b
+  name: Codestral 22B
+  family: Codestral
+  publisher: Mistral AI
+  category: code
+  task: code-generation
+  params_b: 22.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - code
+  - fill-in-middle
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  min_gpu_ram_gb: 28
+  hf_repo: mistralai/Codestral--22B-v0.1
+  ollama_tag: codestral:22b
+  path: code/codestral-22b.yaml
+- slug: codestral-25b
+  name: Codestral 25B
+  family: Codestral
+  publisher: Mistral AI
+  category: code
+  task: code-generation
+  params_b: 25.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - code
+  - fill-in-middle
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  min_gpu_ram_gb: 32
+  hf_repo: mistralai/Codestral--2501
+  ollama_tag: codestral:25b
+  path: code/codestral-25b.yaml
+- slug: deepseek-coder-v2-16b-instruct
+  name: DeepSeek Coder V2 16B Instruct
+  family: DeepSeek-Coder-V2
+  publisher: DeepSeek
+  category: code
+  task: code-generation
+  params_b: 16.0
+  context_window: 131072
+  license: deepseek
+  capabilities:
+  - chat
+  - code
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 21
+  hf_repo: deepseek-ai/DeepSeek-Coder-V2--Lite-Instruct
+  ollama_tag: deepseek-coder-v2:16b
+  path: code/deepseek-coder-v2-16b-instruct.yaml
+- slug: deepseek-coder-v2-236b-instruct
+  name: DeepSeek Coder V2 236B Instruct
+  family: DeepSeek-Coder-V2
+  publisher: DeepSeek
+  category: code
+  task: code-generation
+  params_b: 236.0
+  context_window: 131072
+  license: deepseek
+  capabilities:
+  - chat
+  - code
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 285
+  hf_repo: deepseek-ai/DeepSeek-Coder-V2--Instruct
+  ollama_tag: deepseek-coder-v2:236b
+  path: code/deepseek-coder-v2-236b-instruct.yaml
+- slug: devstral-24b-instruct
+  name: Devstral 24B Instruct
+  family: Devstral
+  publisher: Mistral AI
+  category: code
+  task: code-generation
+  params_b: 24.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - code
+  - agent
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  min_gpu_ram_gb: 31
+  hf_repo: mistralai/Devstral-Small-2505
+  ollama_tag: devstral:24b
+  path: code/devstral-24b-instruct.yaml
+- slug: granite-code-20b-instruct-8k
+  name: Granite Code 20B instruct 8k
+  family: Granite-Code
+  publisher: IBM
+  category: code
+  task: code-generation
+  params_b: 20.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 26
+  hf_repo: ibm-granite/granite-20B-code--instruct-8k
+  ollama_tag: granite-code:20b
+  path: code/granite-code-20b-instruct-8k.yaml
+- slug: granite-code-34b-instruct-8k
+  name: Granite Code 34B instruct 8k
+  family: Granite-Code
+  publisher: IBM
+  category: code
+  task: code-generation
+  params_b: 34.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 43
+  hf_repo: ibm-granite/granite-34B-code--instruct-8k
+  ollama_tag: granite-code:34b
+  path: code/granite-code-34b-instruct-8k.yaml
+- slug: granite-code-3b-instruct-8k
+  name: Granite Code 3B instruct 8k
+  family: Granite-Code
+  publisher: IBM
+  category: code
+  task: code-generation
+  params_b: 3.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: ibm-granite/granite-3B-code--instruct-8k
+  ollama_tag: granite-code:3b
+  path: code/granite-code-3b-instruct-8k.yaml
+- slug: granite-code-8b-instruct-8k
+  name: Granite Code 8B instruct 8k
+  family: Granite-Code
+  publisher: IBM
+  category: code
+  task: code-generation
+  params_b: 8.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: ibm-granite/granite-8B-code--instruct-8k
+  ollama_tag: granite-code:8b
+  path: code/granite-code-8b-instruct-8k.yaml
+- slug: opencoder-1.5b-instruct
+  name: OpenCoder 1.5B Instruct
+  family: OpenCoder
+  publisher: OpenCoder
+  category: code
+  task: code-generation
+  params_b: 1.5
+  context_window: 16384
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: infly/OpenCoder-1.5B-Instruct
+  ollama_tag: opencoder:1.5b
+  path: code/opencoder-1.5b-instruct.yaml
+- slug: opencoder-8b-instruct
+  name: OpenCoder 8B Instruct
+  family: OpenCoder
+  publisher: OpenCoder
+  category: code
+  task: code-generation
+  params_b: 8.0
+  context_window: 16384
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: infly/OpenCoder-8B-Instruct
+  ollama_tag: opencoder:8b
+  path: code/opencoder-8b-instruct.yaml
+- slug: qwen2.5-coder-0.5b-instruct
+  name: Qwen2.5 Coder 0.5B Instruct
+  family: Qwen2.5-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 0.5
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2.5-Coder-0.5B-Instruct
+  ollama_tag: qwen2.5-coder:0.5b
+  path: code/qwen2.5-coder-0.5b-instruct.yaml
+- slug: qwen2.5-coder-1.5b-instruct
+  name: Qwen2.5 Coder 1.5B Instruct
+  family: Qwen2.5-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 1.5
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2.5-Coder-1.5B-Instruct
+  ollama_tag: qwen2.5-coder:1.5b
+  path: code/qwen2.5-coder-1.5b-instruct.yaml
+- slug: qwen2.5-coder-14b-instruct
+  name: Qwen2.5 Coder 14B Instruct
+  family: Qwen2.5-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 14.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: Qwen/Qwen2.5-Coder-14B-Instruct
+  ollama_tag: qwen2.5-coder:14b
+  path: code/qwen2.5-coder-14b-instruct.yaml
+- slug: qwen2.5-coder-32b-instruct
+  name: Qwen2.5 Coder 32B Instruct
+  family: Qwen2.5-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: Qwen/Qwen2.5-Coder-32B-Instruct
+  ollama_tag: qwen2.5-coder:32b
+  path: code/qwen2.5-coder-32b-instruct.yaml
+- slug: qwen2.5-coder-3b-instruct
+  name: Qwen2.5 Coder 3B Instruct
+  family: Qwen2.5-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 3.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: Qwen/Qwen2.5-Coder-3B-Instruct
+  ollama_tag: qwen2.5-coder:3b
+  path: code/qwen2.5-coder-3b-instruct.yaml
+- slug: qwen2.5-coder-7b-instruct
+  name: Qwen2.5 Coder 7B Instruct
+  family: Qwen2.5-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2.5-Coder-7B-Instruct
+  ollama_tag: qwen2.5-coder:7b
+  path: code/qwen2.5-coder-7b-instruct.yaml
+- slug: qwen3-coder-30b-a3b-instruct
+  name: Qwen3 Coder 30B A3B Instruct
+  family: Qwen3-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 30.5
+  context_window: 262144
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - agent
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 39
+  hf_repo: Qwen/Qwen3-Coder-30B-A3B-Instruct
+  ollama_tag: qwen3-coder:30b
+  path: code/qwen3-coder-30b-a3b-instruct.yaml
+- slug: qwen3-coder-480b-a35b-instruct
+  name: Qwen3 Coder 480B A35B Instruct
+  family: Qwen3-Coder
+  publisher: Qwen
+  category: code
+  task: code-generation
+  params_b: 480.0
+  context_window: 262144
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  - tools
+  - agent
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 578
+  hf_repo: Qwen/Qwen3-Coder-480B-A35B-Instruct
+  ollama_tag: qwen3-coder:480b
+  path: code/qwen3-coder-480b-a35b-instruct.yaml
+- slug: starcoder2-15b
+  name: StarCoder2 15B
+  family: StarCoder2
+  publisher: BigCode
+  category: code
+  task: code-generation
+  params_b: 15.0
+  context_window: 16384
+  license: bigcode-openrail-m
+  capabilities:
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 20
+  hf_repo: bigcode/starcoder2-15B
+  ollama_tag: starcoder2:15b
+  path: code/starcoder2-15b.yaml
+- slug: starcoder2-3b
+  name: StarCoder2 3B
+  family: StarCoder2
+  publisher: BigCode
+  category: code
+  task: code-generation
+  params_b: 3.0
+  context_window: 16384
+  license: bigcode-openrail-m
+  capabilities:
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 6
+  hf_repo: bigcode/starcoder2-3B
+  ollama_tag: starcoder2:3b
+  path: code/starcoder2-3b.yaml
+- slug: starcoder2-7b
+  name: StarCoder2 7B
+  family: StarCoder2
+  publisher: BigCode
+  category: code
+  task: code-generation
+  params_b: 7.0
+  context_window: 16384
+  license: bigcode-openrail-m
+  capabilities:
+  - code
+  - fill-in-middle
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 10
+  hf_repo: bigcode/starcoder2-7B
+  ollama_tag: starcoder2:7b
+  path: code/starcoder2-7b.yaml
+- slug: wizardcoder-15b-v1.0
+  name: WizardCoder 15B V1.0
+  family: WizardCoder
+  publisher: WizardLM
+  category: code
+  task: code-generation
+  params_b: 15.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 20
+  hf_repo: WizardLM/WizardCoder--Python--V1.0
+  ollama_tag: wizardcoder:15b
+  path: code/wizardcoder-15b-v1.0.yaml
+- slug: wizardcoder-1b-v1.0
+  name: WizardCoder 1B V1.0
+  family: WizardCoder
+  publisher: WizardLM
+  category: code
+  task: code-generation
+  params_b: 1.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: WizardLM/WizardCoder--Python--V1.0
+  ollama_tag: wizardcoder:1b
+  path: code/wizardcoder-1b-v1.0.yaml
+- slug: wizardcoder-3b-v1.0
+  name: WizardCoder 3B V1.0
+  family: WizardCoder
+  publisher: WizardLM
+  category: code
+  task: code-generation
+  params_b: 3.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: WizardLM/WizardCoder--Python--V1.0
+  ollama_tag: wizardcoder:3b
+  path: code/wizardcoder-3b-v1.0.yaml
+- slug: wizardcoder-7b-v1.0
+  name: WizardCoder 7B V1.0
+  family: WizardCoder
+  publisher: WizardLM
+  category: code
+  task: code-generation
+  params_b: 7.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: WizardLM/WizardCoder--Python--V1.0
+  ollama_tag: wizardcoder:7b
+  path: code/wizardcoder-7b-v1.0.yaml
+- slug: biomistral-7b
+  name: BioMistral 7B
+  family: BioMistral
+  publisher: BioMistral
+  category: domain
+  task: text-generation
+  params_b: 7.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - medical
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: BioMistral/BioMistral-7B
+  ollama_tag: biomistral:7b
+  path: domain/biomistral-7b.yaml
+- slug: chemllm-20b
+  name: ChemLLM 20B
+  family: ChemLLM
+  publisher: OpenScience
+  category: domain
+  task: text-generation
+  params_b: 20.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - chemistry
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 26
+  hf_repo: OpenScience/ChemLLM-20B
+  ollama_tag: chemllm:20b
+  path: domain/chemllm-20b.yaml
+- slug: chemllm-7b
+  name: ChemLLM 7B
+  family: ChemLLM
+  publisher: OpenScience
+  category: domain
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - chemistry
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: OpenScience/ChemLLM-7B
+  ollama_tag: chemllm:7b
+  path: domain/chemllm-7b.yaml
+- slug: fintral-7b-instruct
+  name: FinTral 7B Instruct
+  family: FinTral
+  publisher: FinTral
+  category: domain
+  task: text-generation
+  params_b: 7.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - finance
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: TheFinAI/FinTral-7B-Instruct
+  ollama_tag: fintral:7b
+  path: domain/fintral-7b-instruct.yaml
+- slug: galactica-120b
+  name: Galactica 120B
+  family: Galactica
+  publisher: Meta
+  category: domain
+  task: text-generation
+  params_b: 120.0
+  context_window: 2048
+  license: cc-by-sa-4.0
+  capabilities:
+  - completion
+  - science
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 146
+  hf_repo: facebook/galactica-120B
+  ollama_tag: galactica:120b
+  path: domain/galactica-120b.yaml
+- slug: galactica-30b
+  name: Galactica 30B
+  family: Galactica
+  publisher: Meta
+  category: domain
+  task: text-generation
+  params_b: 30.0
+  context_window: 2048
+  license: cc-by-sa-4.0
+  capabilities:
+  - completion
+  - science
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 38
+  hf_repo: facebook/galactica-30B
+  ollama_tag: galactica:30b
+  path: domain/galactica-30b.yaml
+- slug: galactica-6.7b
+  name: Galactica 6.7B
+  family: Galactica
+  publisher: Meta
+  category: domain
+  task: text-generation
+  params_b: 6.7
+  context_window: 2048
+  license: cc-by-sa-4.0
+  capabilities:
+  - completion
+  - science
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 10
+  hf_repo: facebook/galactica-6.7B
+  ollama_tag: galactica:6.7b
+  path: domain/galactica-6.7b.yaml
+- slug: lexilaw-6b
+  name: LexiLaw 6B
+  family: LexiLaw
+  publisher: LexiLaw
+  category: domain
+  task: text-generation
+  params_b: 6.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - legal
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 9
+  hf_repo: LexiLaw/LexiLaw-6B
+  ollama_tag: lexilaw:6b
+  path: domain/lexilaw-6b.yaml
+- slug: medgemma-27b-it
+  name: MedGemma 27B it
+  family: MedGemma
+  publisher: Google
+  category: domain
+  task: text-generation
+  params_b: 27.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - chat
+  - medical
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 34
+  hf_repo: google/medgemma-27B-it
+  ollama_tag: medgemma:27b
+  path: domain/medgemma-27b-it.yaml
+- slug: medgemma-4b-it
+  name: MedGemma 4B it
+  family: MedGemma
+  publisher: Google
+  category: domain
+  task: text-generation
+  params_b: 4.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - chat
+  - medical
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 7
+  hf_repo: google/medgemma-4B-it
+  ollama_tag: medgemma:4b
+  path: domain/medgemma-4b-it.yaml
+- slug: meditron-70b
+  name: Meditron 70B
+  family: Meditron
+  publisher: EPFL
+  category: domain
+  task: text-generation
+  params_b: 70.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - medical
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 86
+  hf_repo: epfl-llm/meditron-70B
+  ollama_tag: meditron:70b
+  path: domain/meditron-70b.yaml
+- slug: meditron-7b
+  name: Meditron 7B
+  family: Meditron
+  publisher: EPFL
+  category: domain
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - medical
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: epfl-llm/meditron-7B
+  ollama_tag: meditron:7b
+  path: domain/meditron-7b.yaml
+- slug: all-minilm-l6-v2
+  name: all-MiniLM-L6-v2
+  family: all-MiniLM
+  publisher: Sentence Transformers
+  category: embedding
+  task: feature-extraction
+  params_b: 0.023
+  context_window: 256
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: sentence-transformers/all-MiniLM-L6-v2
+  ollama_tag: all-minilm:latest
+  path: embedding/all-minilm-l6-v2.yaml
+- slug: all-mpnet-base-v2
+  name: all-mpnet-base-v2
+  family: all-mpnet
+  publisher: Sentence Transformers
+  category: embedding
+  task: feature-extraction
+  params_b: 0.109
+  context_window: 384
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: sentence-transformers/all-mpnet-base-v2
+  ollama_tag: all-mpnet:latest
+  path: embedding/all-mpnet-base-v2.yaml
+- slug: bge-base-en-v1.5
+  name: BGE Base en v1.5
+  family: BGE
+  publisher: BAAI
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-base-en-v1.5
+  ollama_tag: bge-base:latest
+  path: embedding/bge-base-en-v1.5.yaml
+- slug: bge-large-en-v1.5
+  name: BGE Large en v1.5
+  family: BGE
+  publisher: BAAI
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-large-en-v1.5
+  ollama_tag: bge-large:latest
+  path: embedding/bge-large-en-v1.5.yaml
+- slug: bge-m3-568m
+  name: BGE M3 568M
+  family: BGE-M3
+  publisher: BAAI
+  category: embedding
+  task: feature-extraction
+  params_b: 0.568
+  context_window: 8192
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-m3
+  ollama_tag: bge-m3:latest
+  path: embedding/bge-m3-568m.yaml
+- slug: bge-small-en-v1.5
+  name: BGE Small en v1.5
+  family: BGE
+  publisher: BAAI
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-small-en-v1.5
+  ollama_tag: bge-small:latest
+  path: embedding/bge-small-en-v1.5.yaml
+- slug: bge-zh-base-zh-v1.5
+  name: BGE ZH Base zh v1.5
+  family: BGE-ZH
+  publisher: BAAI
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-base-zh-v1.5
+  ollama_tag: bge-base-zh:latest
+  path: embedding/bge-zh-base-zh-v1.5.yaml
+- slug: bge-zh-large-zh-v1.5
+  name: BGE ZH Large zh v1.5
+  family: BGE-ZH
+  publisher: BAAI
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-large-zh-v1.5
+  ollama_tag: bge-large-zh:latest
+  path: embedding/bge-zh-large-zh-v1.5.yaml
+- slug: bge-zh-small-zh-v1.5
+  name: BGE ZH Small zh v1.5
+  family: BGE-ZH
+  publisher: BAAI
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-small-zh-v1.5
+  ollama_tag: bge-small-zh:latest
+  path: embedding/bge-zh-small-zh-v1.5.yaml
+- slug: e5-base-v2
+  name: E5 Base v2
+  family: E5
+  publisher: Intfloat
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: intfloat/e5-base-v2
+  ollama_tag: e5:base
+  path: embedding/e5-base-v2.yaml
+- slug: e5-large-v2
+  name: E5 Large v2
+  family: E5
+  publisher: Intfloat
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: intfloat/e5-large-v2
+  ollama_tag: e5:large
+  path: embedding/e5-large-v2.yaml
+- slug: e5-mistral-7b-v2
+  name: E5 Mistral-7B v2
+  family: E5
+  publisher: Intfloat
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: intfloat/e5-mistral-7b-v2
+  ollama_tag: e5:mistral-7b
+  path: embedding/e5-mistral-7b-v2.yaml
+- slug: e5-small-v2
+  name: E5 Small v2
+  family: E5
+  publisher: Intfloat
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: intfloat/e5-small-v2
+  ollama_tag: e5:small
+  path: embedding/e5-small-v2.yaml
+- slug: granite-embedding-125m
+  name: Granite Embedding 125M
+  family: Granite-Embedding
+  publisher: IBM
+  category: embedding
+  task: feature-extraction
+  params_b: 0.125
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: ibm-granite/granite-embedding-125m
+  ollama_tag: granite-embedding:125m
+  path: embedding/granite-embedding-125m.yaml
+- slug: granite-embedding-278m
+  name: Granite Embedding 278M
+  family: Granite-Embedding
+  publisher: IBM
+  category: embedding
+  task: feature-extraction
+  params_b: 0.278
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: ibm-granite/granite-embedding-278m
+  ollama_tag: granite-embedding:278m
+  path: embedding/granite-embedding-278m.yaml
+- slug: granite-embedding-30m
+  name: Granite Embedding 30M
+  family: Granite-Embedding
+  publisher: IBM
+  category: embedding
+  task: feature-extraction
+  params_b: 0.03
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: ibm-granite/granite-embedding-30m
+  ollama_tag: granite-embedding:30m
+  path: embedding/granite-embedding-30m.yaml
+- slug: granite-embedding-78m
+  name: Granite Embedding 78M
+  family: Granite-Embedding
+  publisher: IBM
+  category: embedding
+  task: feature-extraction
+  params_b: 0.078
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: ibm-granite/granite-embedding-78m
+  ollama_tag: granite-embedding:78m
+  path: embedding/granite-embedding-78m.yaml
+- slug: gte-0.5b-instruct
+  name: GTE 0.5B instruct
+  family: GTE
+  publisher: Alibaba
+  category: embedding
+  task: feature-extraction
+  params_b: 0.5
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: Alibaba-NLP/gte-Qwen2-0.5b-instruct
+  ollama_tag: gte-qwen2:0.5b
+  path: embedding/gte-0.5b-instruct.yaml
+- slug: gte-1.5b-instruct
+  name: GTE 1.5B instruct
+  family: GTE
+  publisher: Alibaba
+  category: embedding
+  task: feature-extraction
+  params_b: 1.5
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: Alibaba-NLP/gte-Qwen2-1.5b-instruct
+  ollama_tag: gte-qwen2:1.5b
+  path: embedding/gte-1.5b-instruct.yaml
+- slug: gte-7b-instruct
+  name: GTE 7B instruct
+  family: GTE
+  publisher: Alibaba
+  category: embedding
+  task: feature-extraction
+  params_b: 7.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 10
+  hf_repo: Alibaba-NLP/gte-Qwen2-7b-instruct
+  ollama_tag: gte-qwen2:7b
+  path: embedding/gte-7b-instruct.yaml
+- slug: jina-embeddings-v3-572m
+  name: Jina Embeddings v3 572M
+  family: Jina-Embeddings-v3
+  publisher: Jina AI
+  category: embedding
+  task: feature-extraction
+  params_b: 0.572
+  context_window: 8192
+  license: cc-by-nc-4.0
+  capabilities:
+  - embedding
+  - retrieval
+  - long-context
+  - task-adapters
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: jinaai/jina-embeddings-v3
+  ollama_tag: jina-embeddings-v3:latest
+  path: embedding/jina-embeddings-v3-572m.yaml
+- slug: mxbai-embed-335m
+  name: MxBai Embed 335M
+  family: MxBai-Embed
+  publisher: mixedbread-ai
+  category: embedding
+  task: feature-extraction
+  params_b: 0.335
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: mixedbread-ai/mxbai-embed-large-v1
+  ollama_tag: mxbai-embed-large:latest
+  path: embedding/mxbai-embed-335m.yaml
+- slug: nomic-embed-137m
+  name: Nomic Embed 137M
+  family: Nomic-Embed
+  publisher: Nomic AI
+  category: embedding
+  task: feature-extraction
+  params_b: 0.137
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: nomic-ai/nomic-embed-text-v1
+  ollama_tag: nomic-embed-text:latest
+  path: embedding/nomic-embed-137m.yaml
+- slug: nomic-embed-137m-v1.5
+  name: Nomic Embed 137M-v1.5
+  family: Nomic-Embed
+  publisher: Nomic AI
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: nomic-ai/nomic-embed-text-v1.5
+  ollama_tag: nomic-embed-text:latest
+  path: embedding/nomic-embed-137m-v1.5.yaml
+- slug: qwen3-embedding-0.6b
+  name: Qwen3 Embedding 0.6B
+  family: Qwen3-Embedding
+  publisher: Qwen
+  category: embedding
+  task: feature-extraction
+  params_b: 0.6
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-Embedding-0.6B
+  ollama_tag: qwen3-embedding:0.6b
+  path: embedding/qwen3-embedding-0.6b.yaml
+- slug: qwen3-embedding-4b
+  name: Qwen3 Embedding 4B
+  family: Qwen3-Embedding
+  publisher: Qwen
+  category: embedding
+  task: feature-extraction
+  params_b: 4.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 7
+  hf_repo: Qwen/Qwen3-Embedding-4B
+  ollama_tag: qwen3-embedding:4b
+  path: embedding/qwen3-embedding-4b.yaml
+- slug: qwen3-embedding-8b
+  name: Qwen3 Embedding 8B
+  family: Qwen3-Embedding
+  publisher: Qwen
+  category: embedding
+  task: feature-extraction
+  params_b: 8.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 12
+  hf_repo: Qwen/Qwen3-Embedding-8B
+  ollama_tag: qwen3-embedding:8b
+  path: embedding/qwen3-embedding-8b.yaml
+- slug: snowflake-arctic-embed-l
+  name: Snowflake Arctic Embed L
+  family: Snowflake-Arctic-Embed
+  publisher: Snowflake
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: Snowflake/snowflake-arctic-embed-l
+  ollama_tag: snowflake-arctic-embed:l
+  path: embedding/snowflake-arctic-embed-l.yaml
+- slug: snowflake-arctic-embed-m
+  name: Snowflake Arctic Embed M
+  family: Snowflake-Arctic-Embed
+  publisher: Snowflake
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: Snowflake/snowflake-arctic-embed-m
+  ollama_tag: snowflake-arctic-embed:m
+  path: embedding/snowflake-arctic-embed-m.yaml
+- slug: snowflake-arctic-embed-s
+  name: Snowflake Arctic Embed S
+  family: Snowflake-Arctic-Embed
+  publisher: Snowflake
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: Snowflake/snowflake-arctic-embed-s
+  ollama_tag: snowflake-arctic-embed:s
+  path: embedding/snowflake-arctic-embed-s.yaml
+- slug: snowflake-arctic-embed-xs
+  name: Snowflake Arctic Embed XS
+  family: Snowflake-Arctic-Embed
+  publisher: Snowflake
+  category: embedding
+  task: feature-extraction
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: Snowflake/snowflake-arctic-embed-xs
+  ollama_tag: snowflake-arctic-embed:xs
+  path: embedding/snowflake-arctic-embed-xs.yaml
+- slug: stella-1.5b-en-v5
+  name: Stella 1.5B en v5
+  family: Stella
+  publisher: dunzhang
+  category: embedding
+  task: feature-extraction
+  params_b: 1.5
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: dunzhang/stella_en_1.5b_v5
+  ollama_tag: stella:1.5b
+  path: embedding/stella-1.5b-en-v5.yaml
+- slug: stella-400m-en-v5
+  name: Stella 400M en v5
+  family: Stella
+  publisher: dunzhang
+  category: embedding
+  task: feature-extraction
+  params_b: 0.4
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: dunzhang/stella_en_400m_v5
+  ollama_tag: stella:400m
+  path: embedding/stella-400m-en-v5.yaml
+- slug: aya-expanse-32b
+  name: Aya Expanse 32B
+  family: Aya-Expanse
+  publisher: CohereForAI
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 8192
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: CohereForAI/aya-expanse-32B
+  ollama_tag: aya-expanse:32b
+  path: llm/aya-expanse-32b.yaml
+- slug: aya-expanse-8b
+  name: Aya Expanse 8B
+  family: Aya-Expanse
+  publisher: CohereForAI
+  category: llm
+  task: text-generation
+  params_b: 8.0
+  context_window: 8192
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: CohereForAI/aya-expanse-8B
+  ollama_tag: aya-expanse:8b
+  path: llm/aya-expanse-8b.yaml
+- slug: command-a
+  name: Command A
+  family: Command-A
+  publisher: Cohere
+  category: llm
+  task: text-generation
+  params_b: 111.0
+  context_window: 256000
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - rag
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 135
+  hf_repo: CohereForAI/command-a-03-2025
+  ollama_tag: command-a:111b
+  path: llm/command-a.yaml
+- slug: command-r-104b
+  name: Command R 104B
+  family: Command-R
+  publisher: Cohere
+  category: llm
+  task: text-generation
+  params_b: 104.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - rag
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 127
+  hf_repo: CohereForAI/c4ai-command-r-plus-v01
+  ollama_tag: command-r:104b
+  path: llm/command-r-104b.yaml
+- slug: command-r-35b
+  name: Command R 35B
+  family: Command-R
+  publisher: Cohere
+  category: llm
+  task: text-generation
+  params_b: 35.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - rag
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 44
+  hf_repo: CohereForAI/c4ai-command-r-v01
+  ollama_tag: command-r:35b
+  path: llm/command-r-35b.yaml
+- slug: command-r-7b
+  name: Command R 7B
+  family: Command-R
+  publisher: Cohere
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 131072
+  license: cc-by-nc-4.0
+  capabilities:
+  - chat
+  - tools
+  - rag
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: CohereForAI/c4ai-command-r-7b
+  ollama_tag: command-r:7b
+  path: llm/command-r-7b.yaml
+- slug: deepseek-v3-0324
+  name: DeepSeek V3 0324
+  family: DeepSeek-V3
+  publisher: DeepSeek
+  category: llm
+  task: text-generation
+  params_b: 671.0
+  context_window: 131072
+  license: deepseek
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 807
+  hf_repo: deepseek-ai/DeepSeek-V3-0324
+  ollama_tag: deepseek-v3:671b
+  path: llm/deepseek-v3-0324.yaml
+- slug: deepseek-v4-flash
+  name: DeepSeek V4 Flash
+  family: DeepSeek-V4
+  publisher: DeepSeek
+  category: llm
+  task: text-generation
+  params_b: 84.0
+  context_window: 131072
+  license: mit
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 103
+  hf_repo: deepseek-ai/DeepSeek-V4-Flash
+  ollama_tag: deepseek-v4-flash:84b
+  path: llm/deepseek-v4-flash.yaml
+- slug: exaone-3.5-32b-instruct
+  name: EXAONE 3.5 32B Instruct
+  family: EXAONE-3.5
+  publisher: LG AI Research
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 32768
+  license: exaone
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: LGAI-EXAONE/EXAONE-3.5-32B-Instruct
+  ollama_tag: exaone3.5:32b
+  path: llm/exaone-3.5-32b-instruct.yaml
+- slug: exaone-3.5-7.8b-instruct
+  name: EXAONE 3.5 7.8B Instruct
+  family: EXAONE-3.5
+  publisher: LG AI Research
+  category: llm
+  task: text-generation
+  params_b: 7.8
+  context_window: 32768
+  license: exaone
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 11
+  hf_repo: LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct
+  ollama_tag: exaone3.5:7.8b
+  path: llm/exaone-3.5-7.8b-instruct.yaml
+- slug: falcon3-10b-instruct
+  name: Falcon3 10B Instruct
+  family: Falcon3
+  publisher: TII
+  category: llm
+  task: text-generation
+  params_b: 10.0
+  context_window: 32768
+  license: falcon
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 14
+  hf_repo: tiiuae/Falcon3-10B-Instruct
+  ollama_tag: falcon3:10b
+  path: llm/falcon3-10b-instruct.yaml
+- slug: falcon3-1b-instruct
+  name: Falcon3 1B Instruct
+  family: Falcon3
+  publisher: TII
+  category: llm
+  task: text-generation
+  params_b: 1.0
+  context_window: 32768
+  license: falcon
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: tiiuae/Falcon3-1B-Instruct
+  ollama_tag: falcon3:1b
+  path: llm/falcon3-1b-instruct.yaml
+- slug: falcon3-3b-instruct
+  name: Falcon3 3B Instruct
+  family: Falcon3
+  publisher: TII
+  category: llm
+  task: text-generation
+  params_b: 3.0
+  context_window: 32768
+  license: falcon
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: tiiuae/Falcon3-3B-Instruct
+  ollama_tag: falcon3:3b
+  path: llm/falcon3-3b-instruct.yaml
+- slug: falcon3-7b-instruct
+  name: Falcon3 7B Instruct
+  family: Falcon3
+  publisher: TII
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 32768
+  license: falcon
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: tiiuae/Falcon3-7B-Instruct
+  ollama_tag: falcon3:7b
+  path: llm/falcon3-7b-instruct.yaml
+- slug: gemma-2-27b-it
+  name: Gemma 2 27B it
+  family: Gemma-2
+  publisher: Google
+  category: llm
+  task: text-generation
+  params_b: 27.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 34
+  hf_repo: google/gemma-2-27B-it
+  ollama_tag: gemma2:27b
+  path: llm/gemma-2-27b-it.yaml
+- slug: gemma-2-2b-it
+  name: Gemma 2 2B it
+  family: Gemma-2
+  publisher: Google
+  category: llm
+  task: text-generation
+  params_b: 2.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: google/gemma-2-2B-it
+  ollama_tag: gemma2:2b
+  path: llm/gemma-2-2b-it.yaml
+- slug: gemma-2-9b-it
+  name: Gemma 2 9B it
+  family: Gemma-2
+  publisher: Google
+  category: llm
+  task: text-generation
+  params_b: 9.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 13
+  hf_repo: google/gemma-2-9B-it
+  ollama_tag: gemma2:9b
+  path: llm/gemma-2-9b-it.yaml
+- slug: gemma-3-12b-it
+  name: Gemma 3 12B it
+  family: Gemma-3
+  publisher: Google
+  category: llm
+  task: text-generation
+  params_b: 12.0
+  context_window: 131072
+  license: gemma
+  capabilities:
+  - chat
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 16
+  hf_repo: google/gemma-3-12B-it
+  ollama_tag: gemma3:12b
+  path: llm/gemma-3-12b-it.yaml
+- slug: gemma-3-1b-it
+  name: Gemma 3 1B it
+  family: Gemma-3
+  publisher: Google
+  category: llm
+  task: text-generation
+  params_b: 1.0
+  context_window: 131072
+  license: gemma
+  capabilities:
+  - chat
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: google/gemma-3-1B-it
+  ollama_tag: gemma3:1b
+  path: llm/gemma-3-1b-it.yaml
+- slug: gemma-3-27b-it
+  name: Gemma 3 27B it
+  family: Gemma-3
+  publisher: Google
+  category: llm
+  task: text-generation
+  params_b: 27.0
+  context_window: 131072
+  license: gemma
+  capabilities:
+  - chat
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 34
+  hf_repo: google/gemma-3-27B-it
+  ollama_tag: gemma3:27b
+  path: llm/gemma-3-27b-it.yaml
+- slug: gemma-3-4b-it
+  name: Gemma 3 4B it
+  family: Gemma-3
+  publisher: Google
+  category: llm
+  task: text-generation
+  params_b: 4.0
+  context_window: 131072
+  license: gemma
+  capabilities:
+  - chat
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 7
+  hf_repo: google/gemma-3-4B-it
+  ollama_tag: gemma3:4b
+  path: llm/gemma-3-4b-it.yaml
+- slug: glm-4-32b-chat
+  name: GLM 4 32B Chat
+  family: GLM-4
+  publisher: Zhipu AI
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: THUDM/GLM-4-32B-Chat
+  ollama_tag: glm4:32b
+  path: llm/glm-4-32b-chat.yaml
+- slug: glm-4-9b-chat
+  name: GLM 4 9B Chat
+  family: GLM-4
+  publisher: Zhipu AI
+  category: llm
+  task: text-generation
+  params_b: 9.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 13
+  hf_repo: THUDM/GLM-4-9B-Chat
+  ollama_tag: glm4:9b
+  path: llm/glm-4-9b-chat.yaml
+- slug: glm-4.7-flash
+  name: GLM 4.7 Flash
+  family: GLM-4.7
+  publisher: Zhipu AI
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 131072
+  license: mit
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: zai-org/GLM-4.7-Flash
+  ollama_tag: glm4.7-flash:32b
+  path: llm/glm-4.7-flash.yaml
+- slug: gpt-oss-120b
+  name: GPT-OSS 120B
+  family: GPT-OSS
+  publisher: OpenAI
+  category: llm
+  task: text-generation
+  params_b: 117.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 142
+  hf_repo: openai/gpt-oss-120b
+  ollama_tag: gpt-oss:120b
+  path: llm/gpt-oss-120b.yaml
+- slug: gpt-oss-20b
+  name: GPT-OSS 20B
+  family: GPT-OSS
+  publisher: OpenAI
+  category: llm
+  task: text-generation
+  params_b: 21.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 27
+  hf_repo: openai/gpt-oss-20b
+  ollama_tag: gpt-oss:20b
+  path: llm/gpt-oss-20b.yaml
+- slug: granite-3-2b-instruct
+  name: Granite 3 2B Instruct
+  family: Granite-3
+  publisher: IBM
+  category: llm
+  task: text-generation
+  params_b: 2.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: ibm-granite/granite-3.3-2B-Instruct
+  ollama_tag: granite3.3:2b
+  path: llm/granite-3-2b-instruct.yaml
+- slug: granite-3-8b-instruct
+  name: Granite 3 8B Instruct
+  family: Granite-3
+  publisher: IBM
+  category: llm
+  task: text-generation
+  params_b: 8.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: ibm-granite/granite-3.3-8B-Instruct
+  ollama_tag: granite3.3:8b
+  path: llm/granite-3-8b-instruct.yaml
+- slug: internlm2.5-1.8b-chat
+  name: InternLM2.5 1.8B Chat
+  family: InternLM2.5
+  publisher: Shanghai AI Lab
+  category: llm
+  task: text-generation
+  params_b: 1.8
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: internlm/internlm2_5--1_8b-Chat
+  ollama_tag: internlm2:1.8b
+  path: llm/internlm2.5-1.8b-chat.yaml
+- slug: internlm2.5-20b-chat
+  name: InternLM2.5 20B Chat
+  family: InternLM2.5
+  publisher: Shanghai AI Lab
+  category: llm
+  task: text-generation
+  params_b: 20.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 26
+  hf_repo: internlm/internlm2_5--20b-Chat
+  ollama_tag: internlm2:20b
+  path: llm/internlm2.5-20b-chat.yaml
+- slug: internlm2.5-7b-chat
+  name: InternLM2.5 7B Chat
+  family: InternLM2.5
+  publisher: Shanghai AI Lab
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: internlm/internlm2_5--7b-Chat
+  ollama_tag: internlm2:7b
+  path: llm/internlm2.5-7b-chat.yaml
+- slug: lfm2-1.2b
+  name: LFM2 1.2B
+  family: LFM2
+  publisher: Liquid AI
+  category: llm
+  task: text-generation
+  params_b: 1.2
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: LiquidAI/LFM2-1.2B
+  ollama_tag: lfm2:1.2b
+  path: llm/lfm2-1.2b.yaml
+- slug: lfm2-2.6b
+  name: LFM2 2.6B
+  family: LFM2
+  publisher: Liquid AI
+  category: llm
+  task: text-generation
+  params_b: 2.6
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 5
+  hf_repo: LiquidAI/LFM2-2.6B
+  ollama_tag: lfm2:2.6b
+  path: llm/lfm2-2.6b.yaml
+- slug: llama-2-13b-chat
+  name: Llama 2 13B chat
+  family: Llama-2
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 13.0
+  context_window: 4096
+  license: llama2
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 18
+  hf_repo: meta-llama/Llama-2-13B-chat-hf
+  ollama_tag: llama2:13b
+  path: llm/llama-2-13b-chat.yaml
+- slug: llama-2-70b-chat
+  name: Llama 2 70B chat
+  family: Llama-2
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 70.0
+  context_window: 4096
+  license: llama2
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 86
+  hf_repo: meta-llama/Llama-2-70B-chat-hf
+  ollama_tag: llama2:70b
+  path: llm/llama-2-70b-chat.yaml
+- slug: llama-2-7b-chat
+  name: Llama 2 7B chat
+  family: Llama-2
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: llama2
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: meta-llama/Llama-2-7B-chat-hf
+  ollama_tag: llama2:7b
+  path: llm/llama-2-7b-chat.yaml
+- slug: llama-3.1-405b-instruct
+  name: Llama 3.1 405B Instruct
+  family: Llama-3.1
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 405.0
+  context_window: 131072
+  license: llama3.1
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 488
+  hf_repo: meta-llama/Llama-3.1-405B-Instruct
+  ollama_tag: llama3.1:405b
+  path: llm/llama-3.1-405b-instruct.yaml
+- slug: llama-3.1-70b-instruct
+  name: Llama 3.1 70B Instruct
+  family: Llama-3.1
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 70.0
+  context_window: 131072
+  license: llama3.1
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 86
+  hf_repo: meta-llama/Llama-3.1-70B-Instruct
+  ollama_tag: llama3.1:70b
+  path: llm/llama-3.1-70b-instruct.yaml
+- slug: llama-3.1-8b-instruct
+  name: Llama 3.1 8B Instruct
+  family: Llama-3.1
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 8.0
+  context_window: 131072
+  license: llama3.1
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: meta-llama/Llama-3.1-8B-Instruct
+  ollama_tag: llama3.1:8b
+  path: llm/llama-3.1-8b-instruct.yaml
+- slug: llama-3.2-1b-instruct
+  name: Llama 3.2 1B Instruct
+  family: Llama-3.2
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 1.0
+  context_window: 131072
+  license: llama3.2
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: meta-llama/Llama-3.2-1B-Instruct
+  ollama_tag: llama3.2:1b
+  path: llm/llama-3.2-1b-instruct.yaml
+- slug: llama-3.2-3b-instruct
+  name: Llama 3.2 3B Instruct
+  family: Llama-3.2
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 3.0
+  context_window: 131072
+  license: llama3.2
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: meta-llama/Llama-3.2-3B-Instruct
+  ollama_tag: llama3.2:3b
+  path: llm/llama-3.2-3b-instruct.yaml
+- slug: llama-3.3-70b-instruct
+  name: Llama 3.3 70B Instruct
+  family: Llama-3.3
+  publisher: Meta
+  category: llm
+  task: text-generation
+  params_b: 70.6
+  context_window: 131072
+  license: llama3.3
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 87
+  hf_repo: meta-llama/Llama-3.3-70B-Instruct
+  ollama_tag: llama3.3:70b
+  path: llm/llama-3.3-70b-instruct.yaml
+- slug: minicpm3-4b
+  name: MiniCPM3 4B
+  family: MiniCPM3
+  publisher: OpenBMB
+  category: llm
+  task: text-generation
+  params_b: 4.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 7
+  hf_repo: openbmb/MiniCPM3-4B
+  ollama_tag: minicpm3:4b
+  path: llm/minicpm3-4b.yaml
+- slug: mistral-12b-instruct
+  name: Mistral 12B Instruct
+  family: Mistral
+  publisher: Mistral AI
+  category: llm
+  task: text-generation
+  params_b: 12.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 16
+  hf_repo: mistralai/Mistral--Nemo-Instruct
+  ollama_tag: mistral:12b
+  path: llm/mistral-12b-instruct.yaml
+- slug: mistral-24b-instruct
+  name: Mistral 24B Instruct
+  family: Mistral
+  publisher: Mistral AI
+  category: llm
+  task: text-generation
+  params_b: 24.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 31
+  hf_repo: mistralai/Mistral--Small-3.2-24B-Instruct-Instruct
+  ollama_tag: mistral:24b
+  path: llm/mistral-24b-instruct.yaml
+- slug: mistral-7b-instruct
+  name: Mistral 7B Instruct
+  family: Mistral
+  publisher: Mistral AI
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: mistralai/Mistral--7B-v0.3-Instruct
+  ollama_tag: mistral:7b
+  path: llm/mistral-7b-instruct.yaml
+- slug: mixtral-8x22b-instruct
+  name: Mixtral 8x22B Instruct
+  family: Mixtral
+  publisher: Mistral AI
+  category: llm
+  task: text-generation
+  params_b: null
+  context_window: 65536
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: mistralai/Mixtral-8x22B-Instruct
+  ollama_tag: mixtral:8x22b
+  path: llm/mixtral-8x22b-instruct.yaml
+- slug: mixtral-8x7b-instruct
+  name: Mixtral 8x7B Instruct
+  family: Mixtral
+  publisher: Mistral AI
+  category: llm
+  task: text-generation
+  params_b: null
+  context_window: 65536
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: mistralai/Mixtral-8x7B-Instruct
+  ollama_tag: mixtral:8x7b
+  path: llm/mixtral-8x7b-instruct.yaml
+- slug: neural-chat-7b-v3.3
+  name: Neural Chat 7B v3.3
+  family: NeuralChat
+  publisher: Intel
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: Intel/neural-chat-7b-v3-3
+  ollama_tag: neural-chat:7b
+  path: llm/neural-chat-7b-v3.3.yaml
+- slug: olmo-2-13b-instruct
+  name: OLMo 2 13B Instruct
+  family: OLMo-2
+  publisher: AI2
+  category: llm
+  task: text-generation
+  params_b: 13.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 18
+  hf_repo: allenai/OLMo-2--1124-Instruct
+  ollama_tag: olmo2:13b
+  path: llm/olmo-2-13b-instruct.yaml
+- slug: olmo-2-32b-instruct
+  name: OLMo 2 32B Instruct
+  family: OLMo-2
+  publisher: AI2
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: allenai/OLMo-2--0325-Instruct
+  ollama_tag: olmo2:32b
+  path: llm/olmo-2-32b-instruct.yaml
+- slug: olmo-2-7b-instruct
+  name: OLMo 2 7B Instruct
+  family: OLMo-2
+  publisher: AI2
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: allenai/OLMo-2--1124-Instruct
+  ollama_tag: olmo2:7b
+  path: llm/olmo-2-7b-instruct.yaml
+- slug: openhermes-2.5-mistral-7b
+  name: OpenHermes 2.5 Mistral 7B
+  family: OpenHermes
+  publisher: Teknium
+  category: llm
+  task: text-generation
+  params_b: 7.2
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 11
+  hf_repo: teknium/OpenHermes-2.5-Mistral-7B
+  ollama_tag: openhermes2.5:7b
+  path: llm/openhermes-2.5-mistral-7b.yaml
+- slug: phi-3-14b-instruct
+  name: Phi 3 14B instruct
+  family: Phi-3
+  publisher: Microsoft
+  category: llm
+  task: text-generation
+  params_b: 14.0
+  context_window: 131072
+  license: mit
+  capabilities:
+  - chat
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: microsoft/Phi-3-medium-instruct
+  ollama_tag: phi3:14b
+  path: llm/phi-3-14b-instruct.yaml
+- slug: phi-3-3.8b-instruct
+  name: Phi 3 3.8B instruct
+  family: Phi-3
+  publisher: Microsoft
+  category: llm
+  task: text-generation
+  params_b: 3.8
+  context_window: 131072
+  license: mit
+  capabilities:
+  - chat
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 7
+  hf_repo: microsoft/Phi-3-mini-instruct
+  ollama_tag: phi3:3.8b
+  path: llm/phi-3-3.8b-instruct.yaml
+- slug: phi-3-7b-instruct
+  name: Phi 3 7B instruct
+  family: Phi-3
+  publisher: Microsoft
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 131072
+  license: mit
+  capabilities:
+  - chat
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: microsoft/Phi-3-small-instruct
+  ollama_tag: phi3:7b
+  path: llm/phi-3-7b-instruct.yaml
+- slug: phi-4-14b-instruct
+  name: Phi 4 14B instruct
+  family: Phi-4
+  publisher: Microsoft
+  category: llm
+  task: text-generation
+  params_b: 14.0
+  context_window: 16384
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: microsoft/Phi-4--instruct
+  ollama_tag: phi4:14b
+  path: llm/phi-4-14b-instruct.yaml
+- slug: phi-4-3.8b-instruct
+  name: Phi 4 3.8B instruct
+  family: Phi-4
+  publisher: Microsoft
+  category: llm
+  task: text-generation
+  params_b: 3.8
+  context_window: 16384
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 7
+  hf_repo: microsoft/Phi-4--mini-instruct
+  ollama_tag: phi4:3.8b
+  path: llm/phi-4-3.8b-instruct.yaml
+- slug: qwen2.5-0.5b
+  name: Qwen2.5 0.5B
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 0.5
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - completion
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2.5-0.5B
+  ollama_tag: qwen2.5:0.5b
+  path: llm/qwen2.5-0.5b.yaml
+- slug: qwen2.5-0.5b-instruct
+  name: Qwen2.5 0.5B Instruct
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 0.5
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2.5-0.5B-Instruct
+  ollama_tag: qwen2.5:0.5b
+  path: llm/qwen2.5-0.5b-instruct.yaml
+- slug: qwen2.5-1.5b
+  name: Qwen2.5 1.5B
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 1.5
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - completion
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2.5-1.5B
+  ollama_tag: qwen2.5:1.5b
+  path: llm/qwen2.5-1.5b.yaml
+- slug: qwen2.5-1.5b-instruct
+  name: Qwen2.5 1.5B Instruct
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 1.5
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2.5-1.5B-Instruct
+  ollama_tag: qwen2.5:1.5b
+  path: llm/qwen2.5-1.5b-instruct.yaml
+- slug: qwen2.5-14b
+  name: Qwen2.5 14B
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 14.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - completion
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 19
+  hf_repo: Qwen/Qwen2.5-14B
+  ollama_tag: qwen2.5:14b
+  path: llm/qwen2.5-14b.yaml
+- slug: qwen2.5-14b-instruct
+  name: Qwen2.5 14B Instruct
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 14.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: Qwen/Qwen2.5-14B-Instruct
+  ollama_tag: qwen2.5:14b
+  path: llm/qwen2.5-14b-instruct.yaml
+- slug: qwen2.5-32b
+  name: Qwen2.5 32B
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - completion
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 40
+  hf_repo: Qwen/Qwen2.5-32B
+  ollama_tag: qwen2.5:32b
+  path: llm/qwen2.5-32b.yaml
+- slug: qwen2.5-32b-instruct
+  name: Qwen2.5 32B Instruct
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: Qwen/Qwen2.5-32B-Instruct
+  ollama_tag: qwen2.5:32b
+  path: llm/qwen2.5-32b-instruct.yaml
+- slug: qwen2.5-3b
+  name: Qwen2.5 3B
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 3.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - completion
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 6
+  hf_repo: Qwen/Qwen2.5-3B
+  ollama_tag: qwen2.5:3b
+  path: llm/qwen2.5-3b.yaml
+- slug: qwen2.5-3b-instruct
+  name: Qwen2.5 3B Instruct
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 3.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: Qwen/Qwen2.5-3B-Instruct
+  ollama_tag: qwen2.5:3b
+  path: llm/qwen2.5-3b-instruct.yaml
+- slug: qwen2.5-72b
+  name: Qwen2.5 72B
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 72.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - completion
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 88
+  hf_repo: Qwen/Qwen2.5-72B
+  ollama_tag: qwen2.5:72b
+  path: llm/qwen2.5-72b.yaml
+- slug: qwen2.5-72b-instruct
+  name: Qwen2.5 72B Instruct
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 72.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 88
+  hf_repo: Qwen/Qwen2.5-72B-Instruct
+  ollama_tag: qwen2.5:72b
+  path: llm/qwen2.5-72b-instruct.yaml
+- slug: qwen2.5-7b
+  name: Qwen2.5 7B
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - completion
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2.5-7B
+  ollama_tag: qwen2.5:7b
+  path: llm/qwen2.5-7b.yaml
+- slug: qwen2.5-7b-instruct
+  name: Qwen2.5 7B Instruct
+  family: Qwen2.5
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2.5-7B-Instruct
+  ollama_tag: qwen2.5:7b
+  path: llm/qwen2.5-7b-instruct.yaml
+- slug: qwen3-0.6b
+  name: Qwen3 0.6B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 0.6
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-0.6B
+  ollama_tag: qwen3:0.6b
+  path: llm/qwen3-0.6b.yaml
+- slug: qwen3-1.7b
+  name: Qwen3 1.7B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 1.7
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-1.7B
+  ollama_tag: qwen3:1.7b
+  path: llm/qwen3-1.7b.yaml
+- slug: qwen3-14b
+  name: Qwen3 14B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 14.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: Qwen/Qwen3-14B
+  ollama_tag: qwen3:14b
+  path: llm/qwen3-14b.yaml
+- slug: qwen3-235b-a22b
+  name: Qwen3 235B-A22B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: null
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-235B-A22B
+  ollama_tag: qwen3:235b-a22b
+  path: llm/qwen3-235b-a22b.yaml
+- slug: qwen3-30b-a3b
+  name: Qwen3 30B-A3B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: null
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-30B-A3B
+  ollama_tag: qwen3:30b-a3b
+  path: llm/qwen3-30b-a3b.yaml
+- slug: qwen3-32b
+  name: Qwen3 32B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: Qwen/Qwen3-32B
+  ollama_tag: qwen3:32b
+  path: llm/qwen3-32b.yaml
+- slug: qwen3-4b
+  name: Qwen3 4B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 4.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 7
+  hf_repo: Qwen/Qwen3-4B
+  ollama_tag: qwen3:4b
+  path: llm/qwen3-4b.yaml
+- slug: qwen3-8b
+  name: Qwen3 8B
+  family: Qwen3
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 8.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - json-mode
+  - hybrid-thinking
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: Qwen/Qwen3-8B
+  ollama_tag: qwen3:8b
+  path: llm/qwen3-8b.yaml
+- slug: qwen3-next-80b-a3b
+  name: Qwen3 Next 80B A3B
+  family: Qwen3-Next
+  publisher: Qwen
+  category: llm
+  task: text-generation
+  params_b: 80.0
+  context_window: 262144
+  license: apache-2.0
+  capabilities:
+  - chat
+  - tools
+  - reasoning
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 98
+  hf_repo: Qwen/Qwen3-Next-80B-A3B-Instruct
+  ollama_tag: qwen3-next:80b
+  path: llm/qwen3-next-80b-a3b.yaml
+- slug: smollm2-1.7b-instruct
+  name: SmolLM2 1.7B Instruct
+  family: SmolLM2
+  publisher: Hugging Face
+  category: llm
+  task: text-generation
+  params_b: 1.7
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: HuggingFaceTB/SmolLM2-1.7B-Instruct
+  ollama_tag: smollm2:1.7b
+  path: llm/smollm2-1.7b-instruct.yaml
+- slug: smollm2-135m-instruct
+  name: SmolLM2 135M Instruct
+  family: SmolLM2
+  publisher: Hugging Face
+  category: llm
+  task: text-generation
+  params_b: 0.135
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: HuggingFaceTB/SmolLM2-135M-Instruct
+  ollama_tag: smollm2:135m
+  path: llm/smollm2-135m-instruct.yaml
+- slug: smollm2-360m-instruct
+  name: SmolLM2 360M Instruct
+  family: SmolLM2
+  publisher: Hugging Face
+  category: llm
+  task: text-generation
+  params_b: 0.36
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: HuggingFaceTB/SmolLM2-360M-Instruct
+  ollama_tag: smollm2:360m
+  path: llm/smollm2-360m-instruct.yaml
+- slug: smollm3-3b
+  name: SmolLM3 3B
+  family: SmolLM3
+  publisher: Hugging Face
+  category: llm
+  task: text-generation
+  params_b: 3.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - hybrid-thinking
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: HuggingFaceTB/SmolLM3-3B
+  ollama_tag: smollm3:3b
+  path: llm/smollm3-3b.yaml
+- slug: vicuna-13b-v1.5
+  name: Vicuna 13B v1.5
+  family: Vicuna
+  publisher: LMSYS
+  category: llm
+  task: text-generation
+  params_b: 13.0
+  context_window: 4096
+  license: llama2
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 18
+  hf_repo: lmsys/vicuna-13B-v1.5
+  ollama_tag: vicuna:13b
+  path: llm/vicuna-13b-v1.5.yaml
+- slug: vicuna-7b-v1.5
+  name: Vicuna 7B v1.5
+  family: Vicuna
+  publisher: LMSYS
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: llama2
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: lmsys/vicuna-7B-v1.5
+  ollama_tag: vicuna:7b
+  path: llm/vicuna-7b-v1.5.yaml
+- slug: yi-1.5-34b-chat
+  name: Yi 1.5 34B Chat
+  family: Yi-1.5
+  publisher: 01.AI
+  category: llm
+  task: text-generation
+  params_b: 34.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 43
+  hf_repo: 01-ai/Yi-1.5-34B-Chat
+  ollama_tag: yi1.5:34b
+  path: llm/yi-1.5-34b-chat.yaml
+- slug: yi-1.5-6b-chat
+  name: Yi 1.5 6B Chat
+  family: Yi-1.5
+  publisher: 01.AI
+  category: llm
+  task: text-generation
+  params_b: 6.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 9
+  hf_repo: 01-ai/Yi-1.5-6B-Chat
+  ollama_tag: yi1.5:6b
+  path: llm/yi-1.5-6b-chat.yaml
+- slug: yi-1.5-9b-chat
+  name: Yi 1.5 9B Chat
+  family: Yi-1.5
+  publisher: 01.AI
+  category: llm
+  task: text-generation
+  params_b: 9.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 13
+  hf_repo: 01-ai/Yi-1.5-9B-Chat
+  ollama_tag: yi1.5:9b
+  path: llm/yi-1.5-9b-chat.yaml
+- slug: zephyr-3b-beta
+  name: Zephyr 3B beta
+  family: Zephyr
+  publisher: Hugging Face
+  category: llm
+  task: text-generation
+  params_b: 3.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 6
+  hf_repo: HuggingFaceH4/zephyr-3b-beta
+  ollama_tag: zephyr:3b
+  path: llm/zephyr-3b-beta.yaml
+- slug: zephyr-7b-beta
+  name: Zephyr 7B beta
+  family: Zephyr
+  publisher: Hugging Face
+  category: llm
+  task: text-generation
+  params_b: 7.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: HuggingFaceH4/zephyr-7b-beta
+  ollama_tag: zephyr:7b
+  path: llm/zephyr-7b-beta.yaml
+- slug: gemma-3n-e2b
+  name: Gemma 3n E2B
+  family: Gemma-3n
+  publisher: Google
+  category: multimodal
+  task: multimodal
+  params_b: null
+  context_window: 32768
+  license: gemma
+  capabilities:
+  - chat
+  - vision
+  - audio
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: google/gemma-3n-E2B-it
+  ollama_tag: gemma3n:e2b
+  path: multimodal/gemma-3n-e2b.yaml
+- slug: gemma-3n-e4b
+  name: Gemma 3n E4B
+  family: Gemma-3n
+  publisher: Google
+  category: multimodal
+  task: multimodal
+  params_b: null
+  context_window: 32768
+  license: gemma
+  capabilities:
+  - chat
+  - vision
+  - audio
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: google/gemma-3n-E4B-it
+  ollama_tag: gemma3n:e4b
+  path: multimodal/gemma-3n-e4b.yaml
+- slug: minicpm-o-8b
+  name: MiniCPM o 8B
+  family: MiniCPM-o
+  publisher: OpenBMB
+  category: multimodal
+  task: multimodal
+  params_b: 8.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - audio
+  - tts
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-audio-speech
+  - openai-vision
+  min_gpu_ram_gb: 12
+  hf_repo: openbmb/MiniCPM-o-2_6
+  ollama_tag: minicpm-v:8b
+  path: multimodal/minicpm-o-8b.yaml
+- slug: phi-4-multimodal
+  name: Phi-4 Multimodal
+  family: Phi-4
+  publisher: Microsoft
+  category: multimodal
+  task: multimodal
+  params_b: 5.6
+  context_window: 131072
+  license: mit
+  capabilities:
+  - chat
+  - vision
+  - audio
+  - asr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-audio-transcriptions
+  - openai-vision
+  min_gpu_ram_gb: 9
+  hf_repo: microsoft/Phi-4-multimodal-instruct
+  ollama_tag: phi4-multimodal:5.6b
+  path: multimodal/phi-4-multimodal.yaml
+- slug: qwen2-audio-7b-instruct
+  name: Qwen2 Audio 7B Instruct
+  family: Qwen2-Audio
+  publisher: Qwen
+  category: multimodal
+  task: multimodal
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - audio
+  - asr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-audio-transcriptions
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2-Audio-7B-Instruct
+  ollama_tag: qwen2-audio:7b
+  path: multimodal/qwen2-audio-7b-instruct.yaml
+- slug: qwen2.5-omni-3b
+  name: Qwen2.5 Omni 3B
+  family: Qwen2.5-Omni
+  publisher: Qwen
+  category: multimodal
+  task: multimodal
+  params_b: 3.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - audio
+  - tts
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-audio-speech
+  - openai-vision
+  min_gpu_ram_gb: 6
+  hf_repo: Qwen/Qwen2.5-Omni-3B
+  ollama_tag: qwen2.5-omni:3b
+  path: multimodal/qwen2.5-omni-3b.yaml
+- slug: qwen2.5-omni-7b
+  name: Qwen2.5 Omni 7B
+  family: Qwen2.5-Omni
+  publisher: Qwen
+  category: multimodal
+  task: multimodal
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - audio
+  - tts
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-audio-speech
+  - openai-vision
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2.5-Omni-7B
+  ollama_tag: qwen2.5-omni:7b
+  path: multimodal/qwen2.5-omni-7b.yaml
+- slug: ultravox-70b
+  name: Ultravox 70B
+  family: Ultravox
+  publisher: fixie-ai
+  category: multimodal
+  task: multimodal
+  params_b: 70.0
+  context_window: 8192
+  license: mit
+  capabilities:
+  - chat
+  - audio
+  - voice
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 86
+  hf_repo: fixie-ai/ultravox-v0_5-llama-3_3-70b
+  ollama_tag: ultravox:70b
+  path: multimodal/ultravox-70b.yaml
+- slug: ultravox-8b
+  name: Ultravox 8B
+  family: Ultravox
+  publisher: fixie-ai
+  category: multimodal
+  task: multimodal
+  params_b: 8.0
+  context_window: 8192
+  license: mit
+  capabilities:
+  - chat
+  - audio
+  - voice
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: fixie-ai/ultravox-v0_5-llama-3_1-8b
+  ollama_tag: ultravox:8b
+  path: multimodal/ultravox-8b.yaml
+- slug: video-llama2-7b
+  name: VideoLLaMA2 7B
+  family: VideoLLaMA2
+  publisher: DAMO-NLP-SG
+  category: multimodal
+  task: video-text-to-text
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 10
+  hf_repo: DAMO-NLP-SG/VideoLLaMA2-7B
+  ollama_tag: video-llama2:7b
+  path: multimodal/video-llama2-7b.yaml
+- slug: bespoke-stratos-32b
+  name: Bespoke Stratos 32B
+  family: Bespoke-Stratos
+  publisher: Bespoke Labs
+  category: reasoning
+  task: text-generation
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: bespokelabs/Bespoke-Stratos-32B
+  ollama_tag: stratos:32b
+  path: reasoning/bespoke-stratos-32b.yaml
+- slug: deepseek-prover-v2-7b
+  name: DeepSeek Prover V2 7B
+  family: DeepSeek-Prover
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: mit
+  capabilities:
+  - chat
+  - math
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: deepseek-ai/DeepSeek-Prover-V2-7B
+  ollama_tag: deepseek-prover:7b
+  path: reasoning/deepseek-prover-v2-7b.yaml
+- slug: deepseek-r1-0528
+  name: DeepSeek R1 0528
+  family: DeepSeek-R1
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 671.0
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 807
+  hf_repo: deepseek-ai/DeepSeek-R1-0528
+  ollama_tag: deepseek-r1:0528
+  path: reasoning/deepseek-r1-0528.yaml
+- slug: deepseek-r1-671b
+  name: DeepSeek R1 671B
+  family: DeepSeek-R1
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 671.0
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 807
+  hf_repo: deepseek-ai/DeepSeek-R1
+  ollama_tag: deepseek-r1:671b
+  path: reasoning/deepseek-r1-671b.yaml
+- slug: deepseek-r1-distill-llama-70b
+  name: DeepSeek R1 Distill Llama 70B
+  family: DeepSeek-R1-Distill-Llama
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 70.0
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 86
+  hf_repo: deepseek-ai/DeepSeek-R1-Distill-Llama-70B
+  ollama_tag: deepseek-r1:70b
+  path: reasoning/deepseek-r1-distill-llama-70b.yaml
+- slug: deepseek-r1-distill-llama-8b
+  name: DeepSeek R1 Distill Llama 8B
+  family: DeepSeek-R1-Distill-Llama
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 8.0
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+  ollama_tag: deepseek-r1:8b
+  path: reasoning/deepseek-r1-distill-llama-8b.yaml
+- slug: deepseek-r1-distill-qwen-1.5b
+  name: DeepSeek R1 Distill Qwen 1.5B
+  family: DeepSeek-R1-Distill-Qwen
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 1.5
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+  ollama_tag: deepseek-r1:1.5b
+  path: reasoning/deepseek-r1-distill-qwen-1.5b.yaml
+- slug: deepseek-r1-distill-qwen-14b
+  name: DeepSeek R1 Distill Qwen 14B
+  family: DeepSeek-R1-Distill-Qwen
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 14.0
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: deepseek-ai/DeepSeek-R1-Distill-Qwen-14B
+  ollama_tag: deepseek-r1:14b
+  path: reasoning/deepseek-r1-distill-qwen-14b.yaml
+- slug: deepseek-r1-distill-qwen-32b
+  name: DeepSeek R1 Distill Qwen 32B
+  family: DeepSeek-R1-Distill-Qwen
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 32.0
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
+  ollama_tag: deepseek-r1:32b
+  path: reasoning/deepseek-r1-distill-qwen-32b.yaml
+- slug: deepseek-r1-distill-qwen-7b
+  name: DeepSeek R1 Distill Qwen 7B
+  family: DeepSeek-R1-Distill-Qwen
+  publisher: DeepSeek
+  category: reasoning
+  task: text-generation
+  params_b: 7.0
+  context_window: 65536
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+  ollama_tag: deepseek-r1:7b
+  path: reasoning/deepseek-r1-distill-qwen-7b.yaml
+- slug: glm-z1-32b-0414
+  name: GLM Z1 32B 0414
+  family: GLM-Z1
+  publisher: Zhipu AI
+  category: reasoning
+  task: text-generation
+  params_b: 32.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: THUDM/GLM-Z1-32B-0414
+  ollama_tag: glm-z1:32b
+  path: reasoning/glm-z1-32b-0414.yaml
+- slug: glm-z1-9b-0414
+  name: GLM Z1 9B 0414
+  family: GLM-Z1
+  publisher: Zhipu AI
+  category: reasoning
+  task: text-generation
+  params_b: 9.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 13
+  hf_repo: THUDM/GLM-Z1-9B-0414
+  ollama_tag: glm-z1:9b
+  path: reasoning/glm-z1-9b-0414.yaml
+- slug: llama-nemotron-253b-instruct
+  name: Llama Nemotron 253B Instruct
+  family: Llama-Nemotron
+  publisher: NVIDIA
+  category: reasoning
+  task: text-generation
+  params_b: 253.0
+  context_window: 131072
+  license: nvidia-open-model
+  capabilities:
+  - chat
+  - reasoning
+  - tools
+  - reasoning-modes
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 306
+  hf_repo: nvidia/Llama-3.3-Nemotron--Ultra-Instruct
+  ollama_tag: llama3.3-nemotron:253b
+  path: reasoning/llama-nemotron-253b-instruct.yaml
+- slug: llama-nemotron-49b-instruct
+  name: Llama Nemotron 49B Instruct
+  family: Llama-Nemotron
+  publisher: NVIDIA
+  category: reasoning
+  task: text-generation
+  params_b: 49.0
+  context_window: 131072
+  license: nvidia-open-model
+  capabilities:
+  - chat
+  - reasoning
+  - tools
+  - reasoning-modes
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 61
+  hf_repo: nvidia/Llama-3.3-Nemotron--Super-Instruct
+  ollama_tag: llama3.3-nemotron:49b
+  path: reasoning/llama-nemotron-49b-instruct.yaml
+- slug: llama-nemotron-8b-instruct
+  name: Llama Nemotron 8B Instruct
+  family: Llama-Nemotron
+  publisher: NVIDIA
+  category: reasoning
+  task: text-generation
+  params_b: 8.0
+  context_window: 131072
+  license: nvidia-open-model
+  capabilities:
+  - chat
+  - reasoning
+  - tools
+  - reasoning-modes
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-function-calling
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: nvidia/Llama-3.3-Nemotron--Nano-Instruct
+  ollama_tag: llama3.3-nemotron:8b
+  path: reasoning/llama-nemotron-8b-instruct.yaml
+- slug: numinamath-7b-tir
+  name: NuminaMath 7B TIR
+  family: NuminaMath
+  publisher: Numina
+  category: reasoning
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - math
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: AI-MO/NuminaMath-7B-TIR
+  ollama_tag: numinamath:7b
+  path: reasoning/numinamath-7b-tir.yaml
+- slug: openthinker-32b
+  name: OpenThinker 32B
+  family: OpenThinker
+  publisher: OpenThoughts
+  category: reasoning
+  task: text-generation
+  params_b: 32.0
+  context_window: 65536
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: open-thoughts/OpenThinker-32B
+  ollama_tag: openthinker:32b
+  path: reasoning/openthinker-32b.yaml
+- slug: openthinker-7b
+  name: OpenThinker 7B
+  family: OpenThinker
+  publisher: OpenThoughts
+  category: reasoning
+  task: text-generation
+  params_b: 7.0
+  context_window: 65536
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: open-thoughts/OpenThinker-7B
+  ollama_tag: openthinker:7b
+  path: reasoning/openthinker-7b.yaml
+- slug: phi-4-reasoning-14b
+  name: Phi 4 Reasoning 14B
+  family: Phi-4-Reasoning
+  publisher: Microsoft
+  category: reasoning
+  task: text-generation
+  params_b: 14.0
+  context_window: 32768
+  license: mit
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: microsoft/Phi-4-reasoning
+  ollama_tag: phi4-reasoning:14b
+  path: reasoning/phi-4-reasoning-14b.yaml
+- slug: qwen2.5-math-1.5b-instruct
+  name: Qwen2.5 Math 1.5B Instruct
+  family: Qwen2.5-Math
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 1.5
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - math
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2.5-Math-1.5B-Instruct
+  ollama_tag: qwen2.5-math:1.5b
+  path: reasoning/qwen2.5-math-1.5b-instruct.yaml
+- slug: qwen2.5-math-72b-instruct
+  name: Qwen2.5 Math 72B Instruct
+  family: Qwen2.5-Math
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 72.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - math
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 88
+  hf_repo: Qwen/Qwen2.5-Math-72B-Instruct
+  ollama_tag: qwen2.5-math:72b
+  path: reasoning/qwen2.5-math-72b-instruct.yaml
+- slug: qwen2.5-math-7b-instruct
+  name: Qwen2.5 Math 7B Instruct
+  family: Qwen2.5-Math
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - math
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2.5-Math-7B-Instruct
+  ollama_tag: qwen2.5-math:7b
+  path: reasoning/qwen2.5-math-7b-instruct.yaml
+- slug: qwen2.5-math-7b-ppo
+  name: Qwen2.5 Math 7B PPO
+  family: Qwen2.5-Math
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 7.6
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - math
+  - reasoning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 11
+  hf_repo: Qwen/Qwen2.5-Math-7B-PPO
+  ollama_tag: qwen2.5-math:7b-ppo
+  path: reasoning/qwen2.5-math-7b-ppo.yaml
+- slug: qwen3-thinking-14b
+  name: Qwen3 Thinking 14B
+  family: Qwen3-Thinking
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 14.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 19
+  hf_repo: Qwen/Qwen3-14B-Thinking
+  ollama_tag: qwen3:14b-thinking
+  path: reasoning/qwen3-thinking-14b.yaml
+- slug: qwen3-thinking-235b-a22b
+  name: Qwen3 Thinking 235B-A22B
+  family: Qwen3-Thinking
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: null
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-235B-A22B-Thinking
+  ollama_tag: qwen3:235b-a22b-thinking
+  path: reasoning/qwen3-thinking-235b-a22b.yaml
+- slug: qwen3-thinking-30b-a3b
+  name: Qwen3 Thinking 30B-A3B
+  family: Qwen3-Thinking
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: null
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-30B-A3B-Thinking
+  ollama_tag: qwen3:30b-a3b-thinking
+  path: reasoning/qwen3-thinking-30b-a3b.yaml
+- slug: qwen3-thinking-32b
+  name: Qwen3 Thinking 32B
+  family: Qwen3-Thinking
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: Qwen/Qwen3-32B-Thinking
+  ollama_tag: qwen3:32b-thinking
+  path: reasoning/qwen3-thinking-32b.yaml
+- slug: qwen3-thinking-4b
+  name: Qwen3 Thinking 4B
+  family: Qwen3-Thinking
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 4.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 7
+  hf_repo: Qwen/Qwen3-4B-Thinking
+  ollama_tag: qwen3:4b-thinking
+  path: reasoning/qwen3-thinking-4b.yaml
+- slug: qwen3-thinking-8b
+  name: Qwen3 Thinking 8B
+  family: Qwen3-Thinking
+  publisher: Qwen
+  category: reasoning
+  task: text-generation
+  params_b: 8.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 12
+  hf_repo: Qwen/Qwen3-8B-Thinking
+  ollama_tag: qwen3:8b-thinking
+  path: reasoning/qwen3-thinking-8b.yaml
+- slug: s1-32b
+  name: s1 32B Reasoning
+  family: s1
+  publisher: Stanford
+  category: reasoning
+  task: text-generation
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: simplescaling/s1-32B
+  ollama_tag: s1:32b
+  path: reasoning/s1-32b.yaml
+- slug: sky-t1-32b
+  name: Sky T1 32B
+  family: Sky-T1
+  publisher: NovaSky
+  category: reasoning
+  task: text-generation
+  params_b: 32.0
+  context_window: 65536
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 40
+  hf_repo: NovaSky-AI/Sky-T1--32B-Preview
+  ollama_tag: sky-t1:32b
+  path: reasoning/sky-t1-32b.yaml
+- slug: sky-t1-7b
+  name: Sky T1 7B
+  family: Sky-T1
+  publisher: NovaSky
+  category: reasoning
+  task: text-generation
+  params_b: 7.0
+  context_window: 65536
+  license: apache-2.0
+  capabilities:
+  - chat
+  - reasoning
+  - math
+  - code
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: NovaSky-AI/Sky-T1--7B-Preview
+  ollama_tag: sky-t1:7b
+  path: reasoning/sky-t1-7b.yaml
+- slug: bge-reranker-base
+  name: BGE Reranker Base
+  family: BGE-Reranker
+  publisher: BAAI
+  category: rerank
+  task: text-ranking
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - rerank
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-reranker-base
+  ollama_tag: bge-reranker:base
+  path: rerank/bge-reranker-base.yaml
+- slug: bge-reranker-large
+  name: BGE Reranker Large
+  family: BGE-Reranker
+  publisher: BAAI
+  category: rerank
+  task: text-ranking
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - rerank
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-reranker-large
+  ollama_tag: bge-reranker:large
+  path: rerank/bge-reranker-large.yaml
+- slug: bge-reranker-m3
+  name: BGE Reranker M3
+  family: BGE-Reranker
+  publisher: BAAI
+  category: rerank
+  task: text-ranking
+  params_b: null
+  context_window: 512
+  license: mit
+  capabilities:
+  - rerank
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 4
+  hf_repo: BAAI/bge-reranker-m3
+  ollama_tag: bge-reranker:m3
+  path: rerank/bge-reranker-m3.yaml
+- slug: gte-reranker-base
+  name: GTE Reranker Base
+  family: GTE-Reranker
+  publisher: Alibaba
+  category: rerank
+  task: text-ranking
+  params_b: null
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - rerank
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 4
+  hf_repo: Alibaba-NLP/gte-multilingual-reranker-base
+  ollama_tag: gte-rerank:latest
+  path: rerank/gte-reranker-base.yaml
+- slug: jina-reranker-v2-base
+  name: Jina Reranker v2 Base
+  family: Jina-Reranker-v2
+  publisher: Jina AI
+  category: rerank
+  task: text-ranking
+  params_b: null
+  context_window: 8192
+  license: cc-by-nc-4.0
+  capabilities:
+  - rerank
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 4
+  hf_repo: jinaai/jina-reranker-v2-base-multilingual
+  ollama_tag: jina-reranker-v2:latest
+  path: rerank/jina-reranker-v2-base.yaml
+- slug: qwen3-reranker-0.6b
+  name: Qwen3 Reranker 0.6B
+  family: Qwen3-Reranker
+  publisher: Qwen
+  category: rerank
+  task: text-ranking
+  params_b: 0.6
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - rerank
+  - retrieval
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen3-Reranker-0.6B
+  ollama_tag: qwen3-reranker:0.6b
+  path: rerank/qwen3-reranker-0.6b.yaml
+- slug: qwen3-reranker-4b
+  name: Qwen3 Reranker 4B
+  family: Qwen3-Reranker
+  publisher: Qwen
+  category: rerank
+  task: text-ranking
+  params_b: 4.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - rerank
+  - retrieval
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 7
+  hf_repo: Qwen/Qwen3-Reranker-4B
+  ollama_tag: qwen3-reranker:4b
+  path: rerank/qwen3-reranker-4b.yaml
+- slug: qwen3-reranker-8b
+  name: Qwen3 Reranker 8B
+  family: Qwen3-Reranker
+  publisher: Qwen
+  category: rerank
+  task: text-ranking
+  params_b: 8.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - rerank
+  - retrieval
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 12
+  hf_repo: Qwen/Qwen3-Reranker-8B
+  ollama_tag: qwen3-reranker:8b
+  path: rerank/qwen3-reranker-8b.yaml
+- slug: rankgemma-27b
+  name: RankGemma 27B
+  family: RankGemma
+  publisher: Google
+  category: rerank
+  task: text-ranking
+  params_b: 27.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - rerank
+  - retrieval
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-rerank
+  - tei-rerank
+  min_gpu_ram_gb: 34
+  hf_repo: google/rankgemma-27b-mcs
+  ollama_tag: rankgemma:27b
+  path: rerank/rankgemma-27b.yaml
+- slug: aegis-llama-3.1-8b
+  name: Aegis Llama 3.1 8B
+  family: Aegis
+  publisher: NVIDIA
+  category: safety
+  task: text-classification
+  params_b: 8.0
+  context_window: 8192
+  license: llama3.1
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 12
+  hf_repo: nvidia/Aegis-Llama-3.1-8B
+  ollama_tag: aegis:8b
+  path: safety/aegis-llama-3.1-8b.yaml
+- slug: granite-guardian-2b
+  name: Granite Guardian 2B
+  family: Granite-Guardian
+  publisher: IBM
+  category: safety
+  task: text-classification
+  params_b: 2.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - moderation
+  - safety-classifier
+  - rag-guard
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: ibm-granite/granite-guardian-h1-r2
+  ollama_tag: granite-guardian:2b
+  path: safety/granite-guardian-2b.yaml
+- slug: granite-guardian-8b
+  name: Granite Guardian 8B
+  family: Granite-Guardian
+  publisher: IBM
+  category: safety
+  task: text-classification
+  params_b: 8.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - moderation
+  - safety-classifier
+  - rag-guard
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 12
+  hf_repo: ibm-granite/granite-guardian-h1-r2-8b
+  ollama_tag: granite-guardian:8b
+  path: safety/granite-guardian-8b.yaml
+- slug: granite-guardian-h1-8b
+  name: Granite Guardian H1 8B
+  family: Granite-Guardian
+  publisher: IBM
+  category: safety
+  task: text-classification
+  params_b: 8.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - moderation
+  - safety-classifier
+  - rag-guard
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 12
+  hf_repo: ibm-granite/granite-guardian-h1-r2-8b
+  ollama_tag: granite-guardian:8b-h1
+  path: safety/granite-guardian-h1-8b.yaml
+- slug: llama-guard-2-7b
+  name: Llama Guard 2 7B
+  family: Llama-Guard
+  publisher: Meta
+  category: safety
+  task: text-classification
+  params_b: 7.0
+  context_window: 8192
+  license: llama3
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 10
+  hf_repo: meta-llama/Meta-Llama-Guard-2-8B
+  ollama_tag: llama-guard2:8b
+  path: safety/llama-guard-2-7b.yaml
+- slug: llama-guard-3-1b
+  name: Llama Guard 3 1B
+  family: Llama-Guard-3
+  publisher: Meta
+  category: safety
+  task: text-classification
+  params_b: 1.0
+  context_window: 8192
+  license: llama3.1
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: meta-llama/Llama-Guard-3-1B
+  ollama_tag: llama-guard3:1b
+  path: safety/llama-guard-3-1b.yaml
+- slug: llama-guard-3-8b
+  name: Llama Guard 3 8B
+  family: Llama-Guard-3
+  publisher: Meta
+  category: safety
+  task: text-classification
+  params_b: 8.0
+  context_window: 8192
+  license: llama3.1
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 12
+  hf_repo: meta-llama/Llama-Guard-3-8B
+  ollama_tag: llama-guard3:8b
+  path: safety/llama-guard-3-8b.yaml
+- slug: prompt-guard-86m
+  name: Prompt Guard 86M
+  family: Prompt-Guard
+  publisher: Meta
+  category: safety
+  task: text-classification
+  params_b: 0.086
+  context_window: 512
+  license: llama3.1
+  capabilities:
+  - prompt-injection
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: meta-llama/Llama-Prompt-Guard-86M
+  ollama_tag: prompt-guard:86m
+  path: safety/prompt-guard-86m.yaml
+- slug: shieldgemma-27b-it
+  name: ShieldGemma 27B it
+  family: ShieldGemma
+  publisher: Google
+  category: safety
+  task: text-classification
+  params_b: 27.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 34
+  hf_repo: google/shieldgemma-27B-it
+  ollama_tag: shieldgemma:27b
+  path: safety/shieldgemma-27b-it.yaml
+- slug: shieldgemma-2b-it
+  name: ShieldGemma 2B it
+  family: ShieldGemma
+  publisher: Google
+  category: safety
+  task: text-classification
+  params_b: 2.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: google/shieldgemma-2B-it
+  ollama_tag: shieldgemma:2b
+  path: safety/shieldgemma-2b-it.yaml
+- slug: shieldgemma-9b-it
+  name: ShieldGemma 9B it
+  family: ShieldGemma
+  publisher: Google
+  category: safety
+  task: text-classification
+  params_b: 9.0
+  context_window: 8192
+  license: gemma
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 13
+  hf_repo: google/shieldgemma-9B-it
+  ollama_tag: shieldgemma:9b
+  path: safety/shieldgemma-9b-it.yaml
+- slug: wildguard-7b
+  name: WildGuard 7B
+  family: WildGuard
+  publisher: AI2
+  category: safety
+  task: text-classification
+  params_b: 7.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - moderation
+  - safety-classifier
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 10
+  hf_repo: allenai/wildguard
+  ollama_tag: wildguard:7b
+  path: safety/wildguard-7b.yaml
+- slug: bark-1.2b
+  name: Bark 1.2B
+  family: Bark
+  publisher: Suno
+  category: tts
+  task: text-to-speech
+  params_b: 1.2
+  context_window: 512
+  license: cc-by-nc-4.0
+  capabilities:
+  - tts
+  - sound-effects
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: suno/bark
+  ollama_tag: bark:1.2b
+  path: tts/bark-1.2b.yaml
+- slug: f5-tts-335m
+  name: F5 TTS 335M
+  family: F5-TTS
+  publisher: SWivid
+  category: tts
+  task: text-to-speech
+  params_b: 0.335
+  context_window: 512
+  license: cc-by-nc-4.0
+  capabilities:
+  - tts
+  - voice-cloning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: SWivid/F5-TTS
+  ollama_tag: f5-tts:335m
+  path: tts/f5-tts-335m.yaml
+- slug: fish-speech-1.5b
+  name: Fish Speech 1.5B
+  family: Fish-Speech
+  publisher: Fish Audio
+  category: tts
+  task: text-to-speech
+  params_b: 1.5
+  context_window: 512
+  license: cc-by-nc-sa-4.0
+  capabilities:
+  - tts
+  - voice-cloning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: fishaudio/fish-speech-1.5
+  ollama_tag: fish-speech:1.5b
+  path: tts/fish-speech-1.5b.yaml
+- slug: kokoro-82m
+  name: Kokoro 82M
+  family: Kokoro
+  publisher: hexgrad
+  category: tts
+  task: text-to-speech
+  params_b: 0.082
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - tts
+  - voice-cloning-lite
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: hexgrad/Kokoro-82M
+  ollama_tag: kokoro:82m
+  path: tts/kokoro-82m.yaml
+- slug: mms-tts-deu
+  name: MMS-TTS (deu)
+  family: MMS-TTS
+  publisher: Facebook
+  category: tts
+  task: text-to-speech
+  params_b: 0.12
+  context_window: 512
+  license: cc-by-nc-4.0
+  capabilities:
+  - tts
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: facebook/mms-tts-deu
+  ollama_tag: ''
+  path: tts/mms-tts-deu.yaml
+- slug: mms-tts-eng
+  name: MMS-TTS (eng)
+  family: MMS-TTS
+  publisher: Facebook
+  category: tts
+  task: text-to-speech
+  params_b: 0.12
+  context_window: 512
+  license: cc-by-nc-4.0
+  capabilities:
+  - tts
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: facebook/mms-tts-eng
+  ollama_tag: ''
+  path: tts/mms-tts-eng.yaml
+- slug: mms-tts-fra
+  name: MMS-TTS (fra)
+  family: MMS-TTS
+  publisher: Facebook
+  category: tts
+  task: text-to-speech
+  params_b: 0.12
+  context_window: 512
+  license: cc-by-nc-4.0
+  capabilities:
+  - tts
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: facebook/mms-tts-fra
+  ollama_tag: ''
+  path: tts/mms-tts-fra.yaml
+- slug: mms-tts-spa
+  name: MMS-TTS (spa)
+  family: MMS-TTS
+  publisher: Facebook
+  category: tts
+  task: text-to-speech
+  params_b: 0.12
+  context_window: 512
+  license: cc-by-nc-4.0
+  capabilities:
+  - tts
+  - multilingual
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: facebook/mms-tts-spa
+  ollama_tag: ''
+  path: tts/mms-tts-spa.yaml
+- slug: mms-tts-vie
+  name: MMS-TTS (vie)
+  family: MMS-TTS
+  publisher: Facebook
+  category: tts
+  task: text-to-speech
+  params_b: 0.12
+  context_window: 512
+  license: cc-by-nc-4.0
+  capabilities:
+  - tts
+  - multilingual
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: facebook/mms-tts-vie
+  ollama_tag: ''
+  path: tts/mms-tts-vie.yaml
+- slug: orpheus-tts-3b
+  name: Orpheus TTS 3B
+  family: Orpheus-TTS
+  publisher: CanopyAI
+  category: tts
+  task: text-to-speech
+  params_b: 3.0
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - tts
+  - voice-cloning
+  - emotive
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 6
+  hf_repo: canopyai/Orpheus-TTS-0.1-Fast
+  ollama_tag: orpheus:3b
+  path: tts/orpheus-tts-3b.yaml
+- slug: parler-tts-2.2b
+  name: Parler TTS 2.2B
+  family: Parler-TTS
+  publisher: huggingface
+  category: tts
+  task: text-to-speech
+  params_b: 2.2
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - tts
+  - voice-description
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 5
+  hf_repo: parler-tts/parler-tts-large-v1
+  ollama_tag: parler-tts:2.2b
+  path: tts/parler-tts-2.2b.yaml
+- slug: parler-tts-880m
+  name: Parler TTS 880M
+  family: Parler-TTS
+  publisher: huggingface
+  category: tts
+  task: text-to-speech
+  params_b: 0.88
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - tts
+  - voice-description
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: parler-tts/parler-tts-mini-v1
+  ollama_tag: parler-tts:880m
+  path: tts/parler-tts-880m.yaml
+- slug: styletts2-250m
+  name: StyleTTS2 250M
+  family: StyleTTS2
+  publisher: yl4579
+  category: tts
+  task: text-to-speech
+  params_b: 0.25
+  context_window: 512
+  license: mit
+  capabilities:
+  - tts
+  - voice-cloning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: yl4579/StyleTTS2
+  ollama_tag: styletts2:250m
+  path: tts/styletts2-250m.yaml
+- slug: xtts-v2-467m
+  name: XTTS v2 467M
+  family: XTTS-v2
+  publisher: Coqui
+  category: tts
+  task: text-to-speech
+  params_b: 0.467
+  context_window: 512
+  license: cpml
+  capabilities:
+  - tts
+  - voice-cloning
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-audio-speech
+  min_gpu_ram_gb: 4
+  hf_repo: coqui/XTTS-v2
+  ollama_tag: xtts:467m
+  path: tts/xtts-v2-467m.yaml
+- slug: bartpho-syllable
+  name: BARTpho Syllable
+  family: BARTpho
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - summarization
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: vinai/bartpho-syllable
+  ollama_tag: bartpho:syllable
+  path: vietnamese/bartpho-syllable.yaml
+- slug: bartpho-word
+  name: BARTpho Word
+  family: BARTpho
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - summarization
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: vinai/bartpho-word
+  ollama_tag: bartpho:word
+  path: vietnamese/bartpho-word.yaml
+- slug: phobert-base
+  name: PhoBERT Base
+  family: PhoBERT
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: null
+  context_window: 256
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - classification
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: vinai/phobert-base
+  ollama_tag: phobert:base
+  path: vietnamese/phobert-base.yaml
+- slug: phobert-large
+  name: PhoBERT Large
+  family: PhoBERT
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: null
+  context_window: 256
+  license: apache-2.0
+  capabilities:
+  - embedding
+  - classification
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-embeddings
+  - mteb
+  min_gpu_ram_gb: 4
+  hf_repo: vinai/phobert-large
+  ollama_tag: phobert:large
+  path: vietnamese/phobert-large.yaml
+- slug: phogpt-4b-instruct
+  name: PhoGPT 4B Instruct
+  family: PhoGPT
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: 4.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vi
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 7
+  hf_repo: vinai/PhoGPT--4B-Context-Instruct
+  ollama_tag: phogpt:4b
+  path: vietnamese/phogpt-4b-instruct.yaml
+- slug: phogpt-7b-instruct
+  name: PhoGPT 7B Instruct
+  family: PhoGPT
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vi
+  - json-mode
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-structured-output
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: vinai/PhoGPT--7B-Instruct
+  ollama_tag: phogpt:7b
+  path: vietnamese/phogpt-7b-instruct.yaml
+- slug: villama-7b-chat
+  name: ViLLaMA 7B chat
+  family: ViLLaMA
+  publisher: Vietnamese community
+  category: vietnamese
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: Viet-Mistral/ViMistral-7B-Instruct
+  ollama_tag: vimistral:7b
+  path: vietnamese/villama-7b-chat.yaml
+- slug: vinallama-7b-chat
+  name: VinaLLaMA 7B Chat
+  family: VinaLLaMA
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: 7.0
+  context_window: 4096
+  license: llama2
+  capabilities:
+  - chat
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  min_gpu_ram_gb: 10
+  hf_repo: vinai/VinaLLaMA-7b-chat
+  ollama_tag: vinallama:7b
+  path: vietnamese/vinallama-7b-chat.yaml
+- slug: vit5-base
+  name: ViT5 Base
+  family: ViT5
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - summarization
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: vinai/vit5-base
+  ollama_tag: vit5:base
+  path: vietnamese/vit5-base.yaml
+- slug: vit5-large
+  name: ViT5 Large
+  family: ViT5
+  publisher: VinAI
+  category: vietnamese
+  task: text-generation
+  params_b: null
+  context_window: 512
+  license: apache-2.0
+  capabilities:
+  - summarization
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  min_gpu_ram_gb: 4
+  hf_repo: vinai/vit5-large
+  ollama_tag: vit5:large
+  path: vietnamese/vit5-large.yaml
+- slug: aria-25b-moe
+  name: Aria 25B MoE
+  family: Aria
+  publisher: Rhymes AI
+  category: vision
+  task: image-text-to-text
+  params_b: 25.3
+  context_window: 65536
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - video
+  - long-context
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 32
+  hf_repo: rhymes-ai/Aria
+  ollama_tag: aria:25b
+  path: vision/aria-25b-moe.yaml
+- slug: deepseek-vl2-small
+  name: DeepSeek VL2 Small
+  family: DeepSeek-VL2
+  publisher: DeepSeek
+  category: vision
+  task: image-text-to-text
+  params_b: null
+  context_window: 4096
+  license: deepseek
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: deepseek-ai/deepseek-vl2-small
+  ollama_tag: deepseek-vl2:small
+  path: vision/deepseek-vl2-small.yaml
+- slug: deepseek-vl2-tiny
+  name: DeepSeek VL2 Tiny
+  family: DeepSeek-VL2
+  publisher: DeepSeek
+  category: vision
+  task: image-text-to-text
+  params_b: null
+  context_window: 4096
+  license: deepseek
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: deepseek-ai/deepseek-vl2-tiny
+  ollama_tag: deepseek-vl2:tiny
+  path: vision/deepseek-vl2-tiny.yaml
+- slug: florence-2-230m
+  name: Florence 2 230M
+  family: Florence-2
+  publisher: Microsoft
+  category: vision
+  task: image-text-to-text
+  params_b: 0.23
+  context_window: 4096
+  license: mit
+  capabilities:
+  - vision
+  - ocr
+  - captioning
+  - detection
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: microsoft/Florence-2-base-ft
+  ollama_tag: florence2:230m
+  path: vision/florence-2-230m.yaml
+- slug: florence-2-770m
+  name: Florence 2 770M
+  family: Florence-2
+  publisher: Microsoft
+  category: vision
+  task: image-text-to-text
+  params_b: 0.77
+  context_window: 4096
+  license: mit
+  capabilities:
+  - vision
+  - ocr
+  - captioning
+  - detection
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: microsoft/Florence-2-large-ft
+  ollama_tag: florence2:770m
+  path: vision/florence-2-770m.yaml
+- slug: gemma-3-vision-12b-it
+  name: Gemma 3 Vision 12B it
+  family: Gemma-3-Vision
+  publisher: Google
+  category: vision
+  task: image-text-to-text
+  params_b: 12.0
+  context_window: 131072
+  license: gemma
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 16
+  hf_repo: google/gemma-3-12B-it
+  ollama_tag: gemma3:12b
+  path: vision/gemma-3-vision-12b-it.yaml
+- slug: gemma-3-vision-27b-it
+  name: Gemma 3 Vision 27B it
+  family: Gemma-3-Vision
+  publisher: Google
+  category: vision
+  task: image-text-to-text
+  params_b: 27.0
+  context_window: 131072
+  license: gemma
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 34
+  hf_repo: google/gemma-3-27B-it
+  ollama_tag: gemma3:27b
+  path: vision/gemma-3-vision-27b-it.yaml
+- slug: gemma-3-vision-4b-it
+  name: Gemma 3 Vision 4B it
+  family: Gemma-3-Vision
+  publisher: Google
+  category: vision
+  task: image-text-to-text
+  params_b: 4.0
+  context_window: 131072
+  license: gemma
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 7
+  hf_repo: google/gemma-3-4B-it
+  ollama_tag: gemma3:4b
+  path: vision/gemma-3-vision-4b-it.yaml
+- slug: internvl2-1b
+  name: InternVL2 1B
+  family: InternVL2
+  publisher: Shanghai AI Lab
+  category: vision
+  task: image-text-to-text
+  params_b: 1.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: OpenGVLab/InternVL2-1B
+  ollama_tag: internvl2:1b
+  path: vision/internvl2-1b.yaml
+- slug: internvl2-26b
+  name: InternVL2 26B
+  family: InternVL2
+  publisher: Shanghai AI Lab
+  category: vision
+  task: image-text-to-text
+  params_b: 26.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 33
+  hf_repo: OpenGVLab/InternVL2-26B
+  ollama_tag: internvl2:26b
+  path: vision/internvl2-26b.yaml
+- slug: internvl2-2b
+  name: InternVL2 2B
+  family: InternVL2
+  publisher: Shanghai AI Lab
+  category: vision
+  task: image-text-to-text
+  params_b: 2.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: OpenGVLab/InternVL2-2B
+  ollama_tag: internvl2:2b
+  path: vision/internvl2-2b.yaml
+- slug: internvl2-40b
+  name: InternVL2 40B
+  family: InternVL2
+  publisher: Shanghai AI Lab
+  category: vision
+  task: image-text-to-text
+  params_b: 40.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 50
+  hf_repo: OpenGVLab/InternVL2-40B
+  ollama_tag: internvl2:40b
+  path: vision/internvl2-40b.yaml
+- slug: internvl2-4b
+  name: InternVL2 4B
+  family: InternVL2
+  publisher: Shanghai AI Lab
+  category: vision
+  task: image-text-to-text
+  params_b: 4.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 7
+  hf_repo: OpenGVLab/InternVL2-4B
+  ollama_tag: internvl2:4b
+  path: vision/internvl2-4b.yaml
+- slug: internvl2-76b
+  name: InternVL2 76B
+  family: InternVL2
+  publisher: Shanghai AI Lab
+  category: vision
+  task: image-text-to-text
+  params_b: 76.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 93
+  hf_repo: OpenGVLab/InternVL2-76B
+  ollama_tag: internvl2:76b
+  path: vision/internvl2-76b.yaml
+- slug: internvl2-8b
+  name: InternVL2 8B
+  family: InternVL2
+  publisher: Shanghai AI Lab
+  category: vision
+  task: image-text-to-text
+  params_b: 8.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 12
+  hf_repo: OpenGVLab/InternVL2-8B
+  ollama_tag: internvl2:8b
+  path: vision/internvl2-8b.yaml
+- slug: llama-3.2-vision-11b-instruct
+  name: Llama 3.2 Vision 11B Instruct
+  family: Llama-3.2-Vision
+  publisher: Meta
+  category: vision
+  task: image-text-to-text
+  params_b: 11.0
+  context_window: 131072
+  license: llama3.2
+  capabilities:
+  - chat
+  - vision
+  - image-qna
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 15
+  hf_repo: meta-llama/Llama-3.2-11B-Instruct-Vision
+  ollama_tag: llama3.2-vision:11b
+  path: vision/llama-3.2-vision-11b-instruct.yaml
+- slug: llama-3.2-vision-90b-instruct
+  name: Llama 3.2 Vision 90B Instruct
+  family: Llama-3.2-Vision
+  publisher: Meta
+  category: vision
+  task: image-text-to-text
+  params_b: 90.0
+  context_window: 131072
+  license: llama3.2
+  capabilities:
+  - chat
+  - vision
+  - image-qna
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 110
+  hf_repo: meta-llama/Llama-3.2-90B-Instruct-Vision
+  ollama_tag: llama3.2-vision:90b
+  path: vision/llama-3.2-vision-90b-instruct.yaml
+- slug: llava-1.6-13b
+  name: LLaVA 1.6 13B
+  family: LLaVA-1.6
+  publisher: LLaVA
+  category: vision
+  task: image-text-to-text
+  params_b: 13.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 18
+  hf_repo: llava-hf/llava-v1.6-vicuna-13b-hf
+  ollama_tag: llava:13b
+  path: vision/llava-1.6-13b.yaml
+- slug: llava-1.6-34b
+  name: LLaVA 1.6 34B
+  family: LLaVA-1.6
+  publisher: LLaVA
+  category: vision
+  task: image-text-to-text
+  params_b: 34.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 43
+  hf_repo: llava-hf/llava-v1.6-34b-hf
+  ollama_tag: llava:34b
+  path: vision/llava-1.6-34b.yaml
+- slug: llava-1.6-7b
+  name: LLaVA 1.6 7B
+  family: LLaVA-1.6
+  publisher: LLaVA
+  category: vision
+  task: image-text-to-text
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 10
+  hf_repo: llava-hf/llava-v1.6-mistral-7b-hf
+  ollama_tag: llava:7b
+  path: vision/llava-1.6-7b.yaml
+- slug: llava-next-13b
+  name: LLaVA NeXT 13B
+  family: LLaVA-NeXT
+  publisher: LLaVA
+  category: vision
+  task: image-text-to-text
+  params_b: 13.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 18
+  hf_repo: llava-hf/llava-next-vicuna-13b-hf
+  ollama_tag: llava-next:13b
+  path: vision/llava-next-13b.yaml
+- slug: llava-next-34b
+  name: LLaVA NeXT 34B
+  family: LLaVA-NeXT
+  publisher: LLaVA
+  category: vision
+  task: image-text-to-text
+  params_b: 34.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 43
+  hf_repo: llava-hf/llava-next-34b-hf
+  ollama_tag: llava-next:34b
+  path: vision/llava-next-34b.yaml
+- slug: llava-next-72b
+  name: LLaVA NeXT 72B
+  family: LLaVA-NeXT
+  publisher: LLaVA
+  category: vision
+  task: image-text-to-text
+  params_b: 72.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 88
+  hf_repo: llava-hf/llava-next-72b-hf
+  ollama_tag: llava-next:72b
+  path: vision/llava-next-72b.yaml
+- slug: llava-next-7b
+  name: LLaVA NeXT 7B
+  family: LLaVA-NeXT
+  publisher: LLaVA
+  category: vision
+  task: image-text-to-text
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 10
+  hf_repo: llava-hf/llava-next-mistral-7b-hf
+  ollama_tag: llava-next:7b
+  path: vision/llava-next-7b.yaml
+- slug: minicpm-v-2_6
+  name: MiniCPM-V 2.6
+  family: MiniCPM-V
+  publisher: OpenBMB
+  category: vision
+  task: image-text-to-text
+  params_b: 8.0
+  context_window: 8192
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - video
+  - ocr
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 12
+  hf_repo: openbmb/MiniCPM-V-2_6
+  ollama_tag: minicpm-v:2.6
+  path: vision/minicpm-v-2_6.yaml
+- slug: molmo-72b-d
+  name: Molmo 72B D
+  family: Molmo
+  publisher: AI2
+  category: vision
+  task: image-text-to-text
+  params_b: 72.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - pointing
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 88
+  hf_repo: allenai/Molmo-7B-D-0924
+  ollama_tag: molmo:7b-d
+  path: vision/molmo-72b-d.yaml
+- slug: molmo-7b-d
+  name: Molmo 7B D
+  family: Molmo
+  publisher: AI2
+  category: vision
+  task: image-text-to-text
+  params_b: 7.0
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - pointing
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 10
+  hf_repo: allenai/Molmo-7B-D-0924
+  ollama_tag: molmo:7b-d
+  path: vision/molmo-7b-d.yaml
+- slug: moondream2-2b
+  name: Moondream2 2B
+  family: Moondream2
+  publisher: vikhyatk
+  category: vision
+  task: image-text-to-text
+  params_b: 2.0
+  context_window: 2048
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - detection
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: vikhyatk/moondream2
+  ollama_tag: moondream:2b
+  path: vision/moondream2-2b.yaml
+- slug: pixtral-124b-instruct
+  name: Pixtral 124B Instruct
+  family: Pixtral
+  publisher: Mistral AI
+  category: vision
+  task: image-text-to-text
+  params_b: 124.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 151
+  hf_repo: mistralai/Pixtral--Large-2411-Instruct
+  ollama_tag: pixtral:124b
+  path: vision/pixtral-124b-instruct.yaml
+- slug: pixtral-12b-instruct
+  name: Pixtral 12B Instruct
+  family: Pixtral
+  publisher: Mistral AI
+  category: vision
+  task: image-text-to-text
+  params_b: 12.0
+  context_window: 131072
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 16
+  hf_repo: mistralai/Pixtral--12B-2409-Instruct
+  ollama_tag: pixtral:12b
+  path: vision/pixtral-12b-instruct.yaml
+- slug: qwen2-vl-2b-instruct
+  name: Qwen2 VL 2B Instruct
+  family: Qwen2-VL
+  publisher: Qwen
+  category: vision
+  task: image-text-to-text
+  params_b: 2.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: Qwen/Qwen2-VL-2B-Instruct
+  ollama_tag: qwen2-vl:2b
+  path: vision/qwen2-vl-2b-instruct.yaml
+- slug: qwen2-vl-72b-instruct
+  name: Qwen2 VL 72B Instruct
+  family: Qwen2-VL
+  publisher: Qwen
+  category: vision
+  task: image-text-to-text
+  params_b: 72.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 88
+  hf_repo: Qwen/Qwen2-VL-72B-Instruct
+  ollama_tag: qwen2-vl:72b
+  path: vision/qwen2-vl-72b-instruct.yaml
+- slug: qwen2-vl-7b-instruct
+  name: Qwen2 VL 7B Instruct
+  family: Qwen2-VL
+  publisher: Qwen
+  category: vision
+  task: image-text-to-text
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2-VL-7B-Instruct
+  ollama_tag: qwen2-vl:7b
+  path: vision/qwen2-vl-7b-instruct.yaml
+- slug: qwen2.5-vl-32b-instruct
+  name: Qwen2.5 VL 32B Instruct
+  family: Qwen2.5-VL
+  publisher: Qwen
+  category: vision
+  task: image-text-to-text
+  params_b: 32.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 40
+  hf_repo: Qwen/Qwen2.5-VL-32B-Instruct
+  ollama_tag: qwen2.5vl:32b
+  path: vision/qwen2.5-vl-32b-instruct.yaml
+- slug: qwen2.5-vl-3b-instruct
+  name: Qwen2.5 VL 3B Instruct
+  family: Qwen2.5-VL
+  publisher: Qwen
+  category: vision
+  task: image-text-to-text
+  params_b: 3.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 6
+  hf_repo: Qwen/Qwen2.5-VL-3B-Instruct
+  ollama_tag: qwen2.5vl:3b
+  path: vision/qwen2.5-vl-3b-instruct.yaml
+- slug: qwen2.5-vl-72b-instruct
+  name: Qwen2.5 VL 72B Instruct
+  family: Qwen2.5-VL
+  publisher: Qwen
+  category: vision
+  task: image-text-to-text
+  params_b: 72.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 88
+  hf_repo: Qwen/Qwen2.5-VL-72B-Instruct
+  ollama_tag: qwen2.5vl:72b
+  path: vision/qwen2.5-vl-72b-instruct.yaml
+- slug: qwen2.5-vl-7b-instruct
+  name: Qwen2.5 VL 7B Instruct
+  family: Qwen2.5-VL
+  publisher: Qwen
+  category: vision
+  task: image-text-to-text
+  params_b: 7.0
+  context_window: 32768
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  - video
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 10
+  hf_repo: Qwen/Qwen2.5-VL-7B-Instruct
+  ollama_tag: qwen2.5vl:7b
+  path: vision/qwen2.5-vl-7b-instruct.yaml
+- slug: vintern-1b-vietnamese-vision
+  name: Vintern 1B Vietnamese Vision
+  family: Vintern
+  publisher: VietAI
+  category: vision
+  task: image-text-to-text
+  params_b: 1.9
+  context_window: 4096
+  license: apache-2.0
+  capabilities:
+  - chat
+  - vision
+  - ocr
+  - vi
+  standards:
+  - huggingface
+  - gguf
+  - safetensors
+  - mcp
+  - openai-api
+  - chatml
+  - openai-vision
+  min_gpu_ram_gb: 4
+  hf_repo: 5CD-AI/Vintern-1B-v2
+  ollama_tag: vintern:1b
+  path: vision/vintern-1b-vietnamese-vision.yaml

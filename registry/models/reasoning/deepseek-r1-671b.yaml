@@ -1,0 +1,52 @@
+schema_version: 1
+slug: deepseek-r1-671b
+name: DeepSeek R1 671B
+family: DeepSeek-R1
+publisher: DeepSeek
+category: reasoning
+task: text-generation
+params_b: 671.0
+context_window: 65536
+license: mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: deepseek-ai/DeepSeek-R1
+hf_repo_gguf: bartowski/DeepSeek-R1-GGUF
+ollama_tag: deepseek-r1:671b
+capabilities:
+- chat
+- reasoning
+- math
+- code
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 807
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- litellm-proxy
+description: 'DeepSeek R1 671B — Reasoning-tuned model with long chain-of-thought
+  for math, science and planning. Family: DeepSeek-R1, 671B parameters.'
+description_vi: 'DeepSeek R1 671B — Mô hình tinh chỉnh suy luận chuỗi tư duy dài cho
+  toán, khoa học và lập kế hoạch. Họ: DeepSeek-R1, 671B tham số.'
+upstream: https://huggingface.co/deepseek-ai/DeepSeek-R1

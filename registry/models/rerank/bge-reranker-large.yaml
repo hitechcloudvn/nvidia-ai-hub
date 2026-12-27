@@ -1,0 +1,47 @@
+schema_version: 1
+slug: bge-reranker-large
+name: BGE Reranker Large
+family: BGE-Reranker
+publisher: BAAI
+category: rerank
+task: text-ranking
+params_b: null
+context_window: 512
+license: mit
+languages:
+- en
+- zh
+- multilingual
+formats:
+- safetensors
+quants:
+- Q4_K_M
+- Q8_0
+hf_repo: BAAI/bge-reranker-large
+hf_repo_gguf: ''
+ollama_tag: bge-reranker:large
+capabilities:
+- rerank
+- retrieval
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-rerank
+- tei-rerank
+api_compat:
+- ollama
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- haystack-studio
+- llamaindex-starter
+description: 'BGE Reranker Large — Reranking model to improve retrieval precision
+  in RAG pipelines. Family: BGE-Reranker, Large parameters.'
+description_vi: 'BGE Reranker Large — Mô hình rerank tăng độ chính xác truy vấn trong
+  pipeline RAG. Họ: BGE-Reranker, Large tham số.'
+upstream: https://huggingface.co/BAAI/bge-reranker-large

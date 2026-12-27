@@ -1,0 +1,48 @@
+schema_version: 1
+slug: biomistral-7b
+name: BioMistral 7B
+family: BioMistral
+publisher: BioMistral
+category: domain
+task: text-generation
+params_b: 7.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: BioMistral/BioMistral-7B
+hf_repo_gguf: bartowski/BioMistral-7B-GGUF
+ollama_tag: biomistral:7b
+capabilities:
+- chat
+- medical
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+description: 'BioMistral 7B — Domain-specialized model (medical, finance, legal, science).
+  Family: BioMistral, 7B parameters.'
+description_vi: 'BioMistral 7B — Mô hình chuyên ngành (y tế, tài chính, pháp lý, khoa
+  học). Họ: BioMistral, 7B tham số.'
+upstream: https://huggingface.co/BioMistral/BioMistral-7B

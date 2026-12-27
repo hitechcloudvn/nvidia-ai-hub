@@ -1,0 +1,48 @@
+schema_version: 1
+slug: codegemma-2b-it
+name: CodeGemma 2B it
+family: CodeGemma
+publisher: Google
+category: code
+task: code-generation
+params_b: 2.0
+context_window: 8192
+license: gemma
+languages:
+- en
+- multilingual-code
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: google/codegemma-2B-it
+hf_repo_gguf: bartowski/codegemma-2B-it-GGUF
+ollama_tag: codegemma:2b
+capabilities:
+- code
+- fill-in-middle
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- llamacpp-server
+- litellm-proxy
+- open-webui
+description: 'CodeGemma 2B it — Code-focused model for generation, completion, refactoring
+  and debugging. Family: CodeGemma, 2B parameters.'
+description_vi: 'CodeGemma 2B it — Mô hình chuyên về sinh code, hoàn thiện, tái cấu
+  trúc và gỡ lỗi. Họ: CodeGemma, 2B tham số.'
+upstream: https://huggingface.co/google/codegemma-2B-it

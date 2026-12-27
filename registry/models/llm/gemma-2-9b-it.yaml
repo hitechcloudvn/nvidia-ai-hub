@@ -1,0 +1,50 @@
+schema_version: 1
+slug: gemma-2-9b-it
+name: Gemma 2 9B it
+family: Gemma-2
+publisher: Google
+category: llm
+task: text-generation
+params_b: 9.0
+context_window: 8192
+license: gemma
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: google/gemma-2-9B-it
+hf_repo_gguf: bartowski/gemma-2-9B-it-GGUF
+ollama_tag: gemma2:9b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 13
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Gemma 2 9B it — General-purpose large language model for chat, summarization
+  and reasoning. Family: Gemma-2, 9B parameters.'
+description_vi: 'Gemma 2 9B it — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Họ: Gemma-2, 9B tham số.'
+upstream: https://huggingface.co/google/gemma-2-9B-it

@@ -1,0 +1,50 @@
+schema_version: 1
+slug: gemma-2-27b-it
+name: Gemma 2 27B it
+family: Gemma-2
+publisher: Google
+category: llm
+task: text-generation
+params_b: 27.0
+context_window: 8192
+license: gemma
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: google/gemma-2-27B-it
+hf_repo_gguf: bartowski/gemma-2-27B-it-GGUF
+ollama_tag: gemma2:27b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 34
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Gemma 2 27B it — General-purpose large language model for chat, summarization
+  and reasoning. Family: Gemma-2, 27B parameters.'
+description_vi: 'Gemma 2 27B it — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Họ: Gemma-2, 27B tham số.'
+upstream: https://huggingface.co/google/gemma-2-27B-it

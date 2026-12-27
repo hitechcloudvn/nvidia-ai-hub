@@ -1,0 +1,44 @@
+schema_version: 1
+slug: shieldgemma-9b-it
+name: ShieldGemma 9B it
+family: ShieldGemma
+publisher: Google
+category: safety
+task: text-classification
+params_b: 9.0
+context_window: 8192
+license: gemma
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: google/shieldgemma-9B-it
+hf_repo_gguf: bartowski/shieldgemma-9B-it-GGUF
+ollama_tag: shieldgemma:9b
+capabilities:
+- moderation
+- safety-classifier
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+api_compat:
+- ollama
+min_gpu_ram_gb: 13
+recommended_recipes:
+- ollama-runtime
+- litellm-proxy
+description: 'ShieldGemma 9B it — Guardrail model for prompt safety, content moderation
+  and policy checks. Family: ShieldGemma, 9B parameters.'
+description_vi: 'ShieldGemma 9B it — Mô hình guardrail kiểm duyệt nội dung, an toàn
+  prompt và chính sách. Họ: ShieldGemma, 9B tham số.'
+upstream: https://huggingface.co/google/shieldgemma-9B-it

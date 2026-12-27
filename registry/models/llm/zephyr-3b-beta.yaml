@@ -1,0 +1,49 @@
+schema_version: 1
+slug: zephyr-3b-beta
+name: Zephyr 3B beta
+family: Zephyr
+publisher: Hugging Face
+category: llm
+task: text-generation
+params_b: 3.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: HuggingFaceH4/zephyr-3b-beta
+hf_repo_gguf: bartowski/zephyr-3b-beta-GGUF
+ollama_tag: zephyr:3b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 6
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Zephyr 3B beta — General-purpose large language model for chat, summarization
+  and reasoning. Family: Zephyr, 3B parameters.'
+description_vi: 'Zephyr 3B beta — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Họ: Zephyr, 3B tham số.'
+upstream: https://huggingface.co/HuggingFaceH4/zephyr-3b-beta

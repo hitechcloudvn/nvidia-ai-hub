@@ -1,0 +1,49 @@
+schema_version: 1
+slug: llama-2-7b-chat
+name: Llama 2 7B chat
+family: Llama-2
+publisher: Meta
+category: llm
+task: text-generation
+params_b: 7.0
+context_window: 4096
+license: llama2
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: meta-llama/Llama-2-7B-chat-hf
+hf_repo_gguf: bartowski/Llama-2-7B-chat-GGUF
+ollama_tag: llama2:7b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: 'Llama 2 7B chat — General-purpose large language model for chat, summarization
+  and reasoning. Family: Llama-2, 7B parameters.'
+description_vi: 'Llama 2 7B chat — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm
+  tắt và suy luận. Họ: Llama-2, 7B tham số.'
+upstream: https://huggingface.co/meta-llama/Llama-2-7B-chat-hf

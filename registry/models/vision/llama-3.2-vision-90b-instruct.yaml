@@ -1,0 +1,51 @@
+schema_version: 1
+slug: llama-3.2-vision-90b-instruct
+name: Llama 3.2 Vision 90B Instruct
+family: Llama-3.2-Vision
+publisher: Meta
+category: vision
+task: image-text-to-text
+params_b: 90.0
+context_window: 131072
+license: llama3.2
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: meta-llama/Llama-3.2-90B-Instruct-Vision
+hf_repo_gguf: bartowski/Llama-3.2-90B-Instruct-Vision-GGUF
+ollama_tag: llama3.2-vision:90b
+capabilities:
+- chat
+- vision
+- image-qna
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+- openai-vision
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 110
+recommended_recipes:
+- ollama-runtime
+- live-vlm-webui
+- open-webui
+description: 'Llama 3.2 Vision 90B Instruct — Vision-language model for image understanding,
+  OCR and visual Q&A. Family: Llama-3.2-Vision, 90B parameters.'
+description_vi: 'Llama 3.2 Vision 90B Instruct — Mô hình thị giác-ngôn ngữ cho hiểu
+  ảnh, OCR và hỏi đáp hình ảnh. Họ: Llama-3.2-Vision, 90B tham số.'
+upstream: https://huggingface.co/meta-llama/Llama-3.2-90B-Instruct-Vision

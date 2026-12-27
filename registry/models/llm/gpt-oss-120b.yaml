@@ -1,0 +1,54 @@
+schema_version: 1
+slug: gpt-oss-120b
+name: GPT-OSS 120B
+family: GPT-OSS
+publisher: OpenAI
+category: llm
+task: text-generation
+params_b: 117.0
+context_window: 131072
+license: apache-2.0
+languages:
+- en
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q2_K
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- fp16
+hf_repo: openai/gpt-oss-120b
+hf_repo_gguf: bartowski/openai_gpt-oss-120b-GGUF
+ollama_tag: gpt-oss:120b
+capabilities:
+- chat
+- tools
+- reasoning
+- hybrid-thinking
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-function-calling
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 142
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: GPT-OSS 120B — General-purpose large language model for chat, summarization
+  and reasoning. From OpenAI.
+description_vi: GPT-OSS 120B — Mô hình ngôn ngữ lớn đa dụng cho hội thoại, tóm tắt
+  và suy luận. Từ OpenAI.
+upstream: https://huggingface.co/openai/gpt-oss-120b

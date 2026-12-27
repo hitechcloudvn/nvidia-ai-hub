@@ -1,0 +1,49 @@
+schema_version: 1
+slug: neural-chat-7b-v3.3
+name: Neural Chat 7B v3.3
+family: NeuralChat
+publisher: Intel
+category: llm
+task: text-generation
+params_b: 7.0
+context_window: 8192
+license: apache-2.0
+languages:
+- en
+formats:
+- safetensors
+- gguf
+quants:
+- Q3_K_M
+- Q4_K_M
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Intel/neural-chat-7b-v3-3
+hf_repo_gguf: bartowski/neural-chat-7b-v3-3-GGUF
+ollama_tag: neural-chat:7b
+capabilities:
+- chat
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- chatml
+api_compat:
+- ollama
+- openai
+- litellm
+min_gpu_ram_gb: 10
+recommended_recipes:
+- ollama-runtime
+- open-webui
+- anythingllm
+- litellm-proxy
+- llamacpp-server
+description: Neural Chat 7B v3.3 — General-purpose large language model for chat,
+  summarization and reasoning. From Intel.
+description_vi: Neural Chat 7B v3.3 — Mô hình ngôn ngữ lớn đa dụng cho hội thoại,
+  tóm tắt và suy luận. Từ Intel.
+upstream: https://huggingface.co/Intel/neural-chat-7b-v3-3

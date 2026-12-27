@@ -1,0 +1,49 @@
+schema_version: 1
+slug: qwen3-reranker-0.6b
+name: Qwen3 Reranker 0.6B
+family: Qwen3-Reranker
+publisher: Qwen
+category: rerank
+task: text-ranking
+params_b: 0.6
+context_window: 32768
+license: apache-2.0
+languages:
+- multilingual
+formats:
+- safetensors
+- gguf
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: Qwen/Qwen3-Reranker-0.6B
+hf_repo_gguf: Qwen/Qwen3-Reranker-0.6B-GGUF
+ollama_tag: qwen3-reranker:0.6b
+capabilities:
+- rerank
+- retrieval
+- long-context
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-rerank
+- tei-rerank
+api_compat:
+- ollama
+- tei
+- infinity
+min_gpu_ram_gb: 4
+recommended_recipes:
+- infinity-embeddings-runtime
+- haystack-studio
+- llamaindex-starter
+description: 'Qwen3 Reranker 0.6B — Reranking model to improve retrieval precision
+  in RAG pipelines. Family: Qwen3-Reranker, 0.6B parameters.'
+description_vi: 'Qwen3 Reranker 0.6B — Mô hình rerank tăng độ chính xác truy vấn trong
+  pipeline RAG. Họ: Qwen3-Reranker, 0.6B tham số.'
+upstream: https://huggingface.co/Qwen/Qwen3-Reranker-0.6B

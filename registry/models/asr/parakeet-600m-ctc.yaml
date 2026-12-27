@@ -1,0 +1,43 @@
+schema_version: 1
+slug: parakeet-600m-ctc
+name: Parakeet 600M ctc
+family: Parakeet
+publisher: NVIDIA
+category: asr
+task: automatic-speech-recognition
+params_b: 0.6
+context_window: 448
+license: cc-by-4.0
+languages:
+- en
+formats:
+- safetensors
+quants:
+- Q4_0
+- Q5_K_M
+- Q8_0
+- fp16
+hf_repo: nvidia/parakeet-tdt_ctc-0.6b-ctc
+hf_repo_gguf: ''
+ollama_tag: parakeet:600m
+capabilities:
+- asr
+- timestamps
+standards:
+- huggingface
+- gguf
+- safetensors
+- mcp
+- openai-api
+- openai-audio-transcriptions
+api_compat:
+- ollama
+min_gpu_ram_gb: 4
+recommended_recipes:
+- ollama-runtime
+- whisper-starter
+description: 'Parakeet 600M ctc — Speech-to-text model for transcription and voice
+  pipelines. Family: Parakeet, 600M parameters.'
+description_vi: 'Parakeet 600M ctc — Mô hình chuyển giọng nói thành văn bản cho bản
+  ghi và pipeline giọng nói. Họ: Parakeet, 600M tham số.'
+upstream: https://huggingface.co/nvidia/parakeet-tdt_ctc-0.6b-ctc
